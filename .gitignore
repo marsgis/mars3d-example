@@ -1,0 +1,32 @@
+# =========================================================
+# .gitignore · mars3d-vue-example
+# 结构：按产物类型分类，统一忽略项已并入对应分类
+# =========================================================
+
+# ---------- 编辑器+缓存+日志 相关 -----
+/.vscode
+/.cache
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+/.idea
+.history/
+*.sublime-workspace
+
+
+# ---------- 依赖 ----------
+node_modules
+package-lock.json
+yarn.lock
+mars*d-*src.*
+public/lib/CesiumUnminified/
+
+# ---------- 构建与缓存产物 ----------
+/dist
+coverage/
+
+# ---------- 本地测试 ----------
+src/example/a-test
