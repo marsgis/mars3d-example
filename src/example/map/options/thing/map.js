@@ -7,11 +7,11 @@ function initMap() {
     scene: {
       center: { lat: 30.827414, lng: 116.378229, alt: 16933, heading: 360, pitch: -56 }
     },
-    terrain: { url: "https://data.mars3d.cn/terrain", show: true },
+    terrain: { url: "https://server.mars3d.cn/mars3d-server/terrain/dem12/?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd", show: true },
     basemaps: [
       {
         name: "天地图影像",
-        icon: "https://data.mars3d.cn/img/thumbnail/basemap/tdt_img.png",
+        icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/tdt_img.png",
         type: "group",
         layers: [
           { name: "底图", type: "tdt", layer: "img_d" },
@@ -23,8 +23,8 @@ function initMap() {
     thing: {
       terrainClip: {
         diffHeight: 50,
-        image: "https://data.mars3d.cn/img/textures/poly-stone.jpg",
-        imageBottom: "https://data.mars3d.cn/img/textures/poly-soil.jpg",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-stone.jpg",
+        imageBottom: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-soil.jpg",
         splitNum: 100, // 当显示开挖区域的井时，井墙面每两点之间插值个数(概略值，有经纬网网格来插值)
         repeatX: 50, // 当显示开挖区域的井时，井四周墙横方向重复次数，同repeat
         repeatY: 10, // 当显示开挖区域的井时，井四周墙纵方向重复次数，同repeat

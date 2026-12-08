@@ -15,7 +15,7 @@ export const mapOptions = {
   basemaps: [
     {
       name: "3857地图",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/google_vec.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/google_vec.png",
       type: "xyz",
       url: `http://support.supermap.com:8090/iserver/services/map-china/rest/maps/China/tileImage.webp?transparent=true&cacheEnabled=true&_cache=true&width=256&height=256&redirect=false&overlapDisplayed=false&origin={origin}&x={x}&y={y}&scale={scale}`,
       show: true,
@@ -23,14 +23,14 @@ export const mapOptions = {
     },
     {
       name: "ChinaLight",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/bd-c-grayscale.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/bd_img.png",
       type: "xyz",
       url: `http://support.supermap.com:8090/iserver/services/map-china/rest/maps/ChinaLight/tileImage.webp?transparent=true&cacheEnabled=true&_cache=true&width=256&height=256&redirect=false&overlapDisplayed=false&origin={origin}&x={x}&y={y}&scale={scale}`,
       credit: creditHtml
     },
     {
       name: "EPSG4326地图",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/bd-c-grassgreen.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/bd_img.png",
       type: "xyz",
       url: `http://support.supermap.com:8090/iserver/services/map-china/rest/maps/China_4326/tileImage.webp?transparent=true&cacheEnabled=true&_cache=true&width=256&height=256&redirect=false&overlapDisplayed=false&origin={origin}&x={x}&y={y}&scale={scale}`,
       crs: "EPSG:4326",

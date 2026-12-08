@@ -22,7 +22,7 @@ export function onMounted(mapInstance) {
   // 添加参考三维模型
   const tiles3dLayer = new mars3d.layer.TilesetLayer({
     name: "县城社区",
-    url: "https://data.mars3d.cn/3dtiles/qx-shequ/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/qx-shequ/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     position: { alt: 148.2 },
     maximumScreenSpaceError: 1
   })
@@ -63,7 +63,7 @@ function createVideoDom() {
   videoElement.style.display = "none"
 
   const mp4Source = mars3d.DomUtil.create("source", "", videoElement)
-  mp4Source.setAttribute("src", "https://data.mars3d.cn/file/video/lukou.mp4")
+  mp4Source.setAttribute("src", "https://server.mars3d.cn/mars3d-server/file/video/lukou.mp4")
   mp4Source.setAttribute("type", "video/mp4")
 
   // const webmSource = mars3d.DomUtil.create("source", "", videoElement)

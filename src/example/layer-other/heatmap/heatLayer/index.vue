@@ -37,7 +37,7 @@
   </mars-dialog>
 
   <div class="divPanel">
-    <img src="https://data.mars3d.cn/img/busines/legend-heatmap.png" />
+    <img src="https://server.mars3d.cn/mars3d-server/file/image/busines/legend-heatmap.png" />
   </div>
 </template>
 

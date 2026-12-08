@@ -18,7 +18,7 @@ export const mapOptions = {
     {
       name: "文庙",
       type: "3dtiles",
-      url: "https://data.mars3d.cn/3dtiles/qx-simiao/tileset.json",
+      url: "https://server.mars3d.cn/mars3d-server/tileset/qx-simiao/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       position: { alt: 120 },
       maximumScreenSpaceError: 2,
       maxMemory: 1024, // 最大缓存内存大小(MB)
@@ -69,7 +69,7 @@ export function onMounted(mapInstance) {
   for (let i = 0; i < 20; i++) {
     const graphic = new mars3d.graphic.Route({
       model: {
-        url: "https://data.mars3d.cn/gltf/mars/qiche.gltf",
+        url: "https://server.mars3d.cn/mars3d-server/model/vehicle/car.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
         scale: 0.1,
         roll: 0,
         pitch: 0

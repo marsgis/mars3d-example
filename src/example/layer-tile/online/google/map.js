@@ -11,7 +11,7 @@ export const mapOptions = {
   basemaps: [
     {
       name: "谷歌影像",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/google_img.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/google_img.png",
       type: "google",
       // layer: "img_d", //内置的URL失效时，可以按下面类似自定义其他URL的谷歌服务
       url: "https://cbk.8ditu.com/maps/vt?lyrs=s&v=982&gl=cn&x={x}&y={y}&z={z}",
@@ -20,14 +20,14 @@ export const mapOptions = {
     },
     {
       name: "谷歌电子",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/google_vec.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/google_vec.png",
       type: "google",
       layer: "vec",
       chinaCRS: mars3d.ChinaCRS.GCJ02
     },
     {
       name: "谷歌地形",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/google_ter.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/google_ter.png",
       type: "google",
       layer: "ter",
       chinaCRS: mars3d.ChinaCRS.GCJ02

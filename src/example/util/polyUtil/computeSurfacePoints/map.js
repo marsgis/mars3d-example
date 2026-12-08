@@ -29,7 +29,7 @@ export function onMounted(mapInstance) {
   graphic1 = new mars3d.graphic.ModelPrimitive({
     position: point,
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/dikuai/c1.gltf"
+      url: "https://server.mars3d.cn/mars3d-server/model/building/cityblockc1.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
     },
     attr: { remark: "c1" }
   })
@@ -38,7 +38,7 @@ export function onMounted(mapInstance) {
   graphic2 = new mars3d.graphic.ModelPrimitive({
     position: point,
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/dikuai/c2.gltf"
+      url: "https://server.mars3d.cn/mars3d-server/model/building/cityblockc2.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
     },
     attr: { remark: "c2" }
   })
@@ -47,7 +47,7 @@ export function onMounted(mapInstance) {
   graphic3 = new mars3d.graphic.ModelPrimitive({
     position: point,
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/dikuai/c3.gltf"
+      url: "https://server.mars3d.cn/mars3d-server/model/building/cityblockc3.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
     },
     attr: { remark: "c3" }
   })
@@ -205,7 +205,7 @@ export function showTipMarker(point, z, inthtml) {
       name: "当前点",
       position: _position_draw,
       style: {
-        image: "https://data.mars3d.cn/img/marker/mark-blue.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-blue.png",
         scale: 1,
         horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
         verticalOrigin: Cesium.VerticalOrigin.BOTTOM,

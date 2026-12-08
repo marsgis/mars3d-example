@@ -64,7 +64,7 @@ function addGraphicLayer() {
     //   // 判断时间范围，返回对应自定义坐标， 不返回值时使用内部tle计算
     // },
     model: {
-      url: "https://data.mars3d.cn/gltf/mars/weixin.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/satellite.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 1,
       minimumPixelSize: 90,
       silhouette: false
@@ -106,7 +106,7 @@ function addGraphicLayer() {
     //   width: 2,
     //   materialType: mars3d.MaterialType.Image2,
     //   materialOptions: {
-    //     image: "https://data.mars3d.cn/img/textures/line-gradient.png"
+    //     image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-gradient.png"
     //   },
     //   closure: true
     // },

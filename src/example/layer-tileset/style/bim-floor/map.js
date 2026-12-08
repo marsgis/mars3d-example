@@ -21,7 +21,7 @@ export function onMounted(mapInstance) {
   tiles3dLayer = new mars3d.layer.TilesetLayer({
     name: "教学楼",
     type: "3dtiles",
-    url: "https://data.mars3d.cn/3dtiles/bim-daxue/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/bim-daxue/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     position: { lng: 117.251229, lat: 31.844015, alt: 31.2 },
     maximumScreenSpaceError: 16,
     highlight: {

@@ -42,7 +42,7 @@ export function onUnmounted() {
 // 取数据方法
 async function loadRouteDemoData() {
   // 取数据
-  const arrPnts = await mars3d.Util.fetchJson({ url: "https://data.mars3d.cn/file/apidemo/uav-route.json" })
+  const arrPnts = await mars3d.Util.fetchJson({ url: "https://server.mars3d.cn/mars3d-server/file/vector/apidata/uav-route.json" })
 
   addRoute(arrPnts)
 }
@@ -121,7 +121,7 @@ function addRoute(arrPnts) {
       visibleDepth: false
     },
     model: {
-      url: "https://data.mars3d.cn/gltf/mars/dajiang/dajiang.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/multirotordrone.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 1,
       minimumPixelSize: 100,
       pitch: 0 // 固定角度
@@ -133,7 +133,7 @@ function addRoute(arrPnts) {
       // materialType: mars3d.MaterialType.LineFlow,
       // materialOptions: {
       //   color: "#ffffff",
-      //   image: "https://data.mars3d.cn/img/textures/arrow-small.png",
+      //   image: "https://server.mars3d.cn/mars3d-server/file/image/textures/arrow-small.png",
       //   repeat: new Cesium.Cartesian2(500, 1),
       //   speed: 10,
       //   bgColor: "rgba(52, 187, 212, 0.6)"
@@ -293,7 +293,7 @@ function addVideo2D() {
       return fixedRoute.position
     }, false),
     style: {
-      url: "https://data.mars3d.cn/file/video/lukou.mp4",
+      url: "https://server.mars3d.cn/mars3d-server/file/video/lukou.mp4",
       angle: 40,
       angle2: 20,
       heading: 0,
@@ -335,7 +335,7 @@ async function addIndexNumPoint(arr) {
 let indexMark
 async function getMarkerImg(num) {
   if (!indexMark) {
-    indexMark = await Cesium.Resource.fetchImage({ url: "https://data.mars3d.cn/img/marker/bg/poi-num.png" })
+    indexMark = await Cesium.Resource.fetchImage({ url: "https://server.mars3d.cn/mars3d-server/file/image/marker/bg/poi-num.png" })
   }
 
   const canvas = document.createElement("canvas")

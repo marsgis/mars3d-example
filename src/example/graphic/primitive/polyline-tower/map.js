@@ -33,7 +33,7 @@ export function onMounted(mapInstance) {
     console.log("监听layer，单击了矢量对象", event)
   })
 
-  mars3d.Util.fetchJson({ url: "https://data.mars3d.cn/file/apidemo/tower-taihu.json" })
+  mars3d.Util.fetchJson({ url: "https://server.mars3d.cn/mars3d-server/file/vector/apidata/tower-taihu.json" })
     .then(function (res) {
       showData(res)
     })
@@ -41,7 +41,7 @@ export function onMounted(mapInstance) {
       console.log("加载JSON出错", error)
     })
 
-  mars3d.Util.fetchJson({ url: "https://data.mars3d.cn/file/apidemo/tower-taihu-tree.json" })
+  mars3d.Util.fetchJson({ url: "https://server.mars3d.cn/mars3d-server/file/vector/apidata/tower-taihu-tree.json" })
     .then(function (res) {
       showTreeData(res)
     })
@@ -188,7 +188,7 @@ function drawWireTowerModel(position, degree, scale, item) {
   const graphic = new mars3d.graphic.ModelPrimitive({
     position,
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/tower/tower-500kV.glb",
+      url: "https://server.mars3d.cn/mars3d-server/model/energy/transmissiontower500kv.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       heading: degree,
       scale: scale,
       distanceDisplayCondition: new Cesium.DistanceDisplayCondition(0, 4000.0)
@@ -202,7 +202,7 @@ function drawWireTowerJYZModel(position, degree) {
   const graphic2 = new mars3d.graphic.ModelPrimitive({
     position,
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/tower/tower-jyz.glb",
+      url: "https://server.mars3d.cn/mars3d-server/model/energy/transmissiontowerjyz.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       heading: degree,
       pitch: 90, // 模型本身不是竖直，需要加pitch纠正
       scale: 1,
@@ -281,7 +281,7 @@ function showTreeData(arrdata) {
     const graphic = new mars3d.graphic.ModelPrimitive({
       position,
       style: {
-        url: "https://data.mars3d.cn/gltf/imap/de07d417d587494291daccb7670609fb/gltf/gltf2.gltf",
+        url: "https://server.mars3d.cn/mars3d-server/model/plant/tree5.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
         scale: scale,
         distanceDisplayCondition: new Cesium.DistanceDisplayCondition(0, 4000.0)
       },

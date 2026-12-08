@@ -134,7 +134,7 @@ interface FormState {
 }
 
 const formState = reactive<FormState>({
-  txtModel: "https://data.mars3d.cn/3dtiles/max-fsdzm/tileset.json",
+  txtModel: "https://server.mars3d.cn/mars3d-server/tileset/max-fsdzm/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
   chkProxy: false,
   txtX: 0,
   txtY: 0,
@@ -234,7 +234,7 @@ const formStateChange = () => {
       z: formState.rotationZ
     },
     axis: formState.axis ? formState.axis : undefined,
-    proxy: formState.chkProxy ? "//server.mars3d.cn/proxy/" : undefined,
+    proxy: formState.chkProxy ? "https://server.mars3d.cn/mars3d-server/proxy/" : undefined,
     opacity: formState.opacity,
     highlight: formState.highlightEnable
       ? {

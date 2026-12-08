@@ -93,7 +93,7 @@ function addDemoGraphic3(graphicLayer) {
   const graphic = new mars3d.graphic.ModelPrimitive({
     position,
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/feiji.glb",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/airplane.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 1,
       minimumPixelSize: 50
     },
@@ -149,7 +149,7 @@ function addDemoGraphic4(graphicLayer) {
       ]
     },
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/zhanji.glb",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/fighter.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 0.3,
       minimumPixelSize: 30
     },
@@ -178,7 +178,7 @@ function addDemoGraphic4(graphicLayer) {
       leadTime: 0
     },
     model: {
-      url: "https://data.mars3d.cn/gltf/mars/qiche.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/vehicle/car.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 0.5,
       minimumPixelSize: 50
     }

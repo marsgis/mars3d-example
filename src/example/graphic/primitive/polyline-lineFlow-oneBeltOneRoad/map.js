@@ -18,7 +18,7 @@ export function onMounted(mapInstance) {
   map.basemap = 2017 // 蓝色底图
 
   // 加载数据
-  mars3d.Util.fetchJson({ url: "https://data.mars3d.cn/file/apidemo/oneBeltOneRoad.json" })
+  mars3d.Util.fetchJson({ url: "https://server.mars3d.cn/mars3d-server/file/vector/apidata/oneBeltOneRoad.json" })
     .then(function (res) {
       showRoad(res.data.land, {
         name: "丝绸之路经济带",
@@ -60,7 +60,7 @@ function showRoad(arr, options) {
         name: item.name,
         position,
         style: {
-          image: "https://data.mars3d.cn/img/marker/country/" + item.icon,
+          image: "https://server.mars3d.cn/mars3d-server/file/image/marker/country/" + item.icon,
           scale: 0.7,
           horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
           verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
@@ -97,7 +97,7 @@ function showRoad(arr, options) {
       width: 4,
       materialType: mars3d.MaterialType.LineFlow,
       materialOptions: {
-        image: "https://data.mars3d.cn/img/textures/line-pulse.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-pulse.png",
         color: options.color,
         repeat: new Cesium.Cartesian2(10.0, 1.0),
         speed: 2

@@ -36,7 +36,7 @@ function addDemoGraphic1(graphicLayer) {
       height: 6000,
       materialType: mars3d.MaterialType.RectSlide,
       materialOptions: {
-        image: "https://data.mars3d.cn/img/map/world/cloud.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/map/world/cloud.png",
         color: Cesium.Color.WHITE.withAlpha(0.6),
         speed: 0.5,
         pure: true
@@ -53,8 +53,8 @@ function addDemoGraphic2(graphicLayer) {
     style: {
       materialType: mars3d.MaterialType.Water,
       materialOptions: {
-        specularMap: "https://data.mars3d.cn/img/textures/water-specularMap.jpg",
-        normalMap: "https://data.mars3d.cn/img/textures/waterNormals.jpg", // 水正常扰动的法线图
+        specularMap: "https://server.mars3d.cn/mars3d-server/file/image/textures/water-specularMap.jpg",
+        normalMap: "https://server.mars3d.cn/mars3d-server/file/image/textures/waterNormals.jpg", // 水正常扰动的法线图
         frequency: 1000.0, // 控制波数的数字。
         animationSpeed: 0.01, // 控制水的动画速度的数字。
         amplitude: 10, // 控制水波振幅的数字。

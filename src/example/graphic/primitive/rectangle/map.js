@@ -157,7 +157,7 @@ function addDemoGraphic3(graphicLayer) {
     ],
     style: {
       height: 100,
-      image: "https://data.mars3d.cn/img/map/gugong.jpg"
+      image: "https://server.mars3d.cn/mars3d-server/file/image/map/gugong.jpg"
     },
     attr: { remark: "示例3" }
   })
@@ -173,7 +173,7 @@ function addDemoGraphic4(graphicLayer) {
     style: {
       materialType: mars3d.MaterialType.RectSlide,
       materialOptions: {
-        image: "https://data.mars3d.cn/img/map/world/world.jpg",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/map/world/world.jpg",
         color: Cesium.Color.WHITE.withAlpha(0.7),
         speed: 2
       }

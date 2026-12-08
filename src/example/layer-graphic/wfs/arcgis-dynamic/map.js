@@ -11,7 +11,7 @@ export const mapOptions = {
   // basemaps: [
   //   {
   //     name: "ArcGIS影像",
-  //     icon: "https://data.mars3d.cn/img/thumbnail/basemap/arcgis_img.png",
+  //     icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/arcgis_img.png",
   //     type: "arcgis",
   //     url: "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
   //     enablePickFeatures: false,
@@ -19,21 +19,21 @@ export const mapOptions = {
   //   },
   //   {
   //     name: "ArcGIS电子街道",
-  //     icon: "https://data.mars3d.cn/img/thumbnail/basemap/arcgis_vec.png",
+  //     icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/arcgis_vec.png",
   //     type: "arcgis",
   //     url: "https://services.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer",
   //     enablePickFeatures: false
   //   },
   //   {
   //     name: "ArcGIS NatGeo",
-  //     icon: "https://data.mars3d.cn/img/thumbnail/basemap/google_vec.png",
+  //     icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/google_vec.png",
   //     type: "arcgis",
   //     url: "https://services.arcgisonline.com/ArcGIS/rest/services/NatGeo_World_Map/MapServer",
   //     enablePickFeatures: false
   //   },
   //   {
   //     name: "蓝色底图",
-  //     icon: "https://data.mars3d.cn/img/thumbnail/basemap/my_blue.png",
+  //     icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/my_blue.png",
   //     type: "arcgis",
   //     url: "https://services.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer",
   //     enablePickFeatures: false,
@@ -48,7 +48,7 @@ export const mapOptions = {
   //   },
   //   {
   //     name: "灰色底图",
-  //     icon: "https://data.mars3d.cn/img/thumbnail/basemap/my_dark.png",
+  //     icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/my_dark.png",
   //     type: "arcgis",
   //     url: "https://services.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer",
   //     enablePickFeatures: false,
@@ -87,7 +87,7 @@ export function addLayer() {
   // 方式2：在创建地球后调用addLayer添加图层(直接new对应type类型的图层类)
   arcGisLayer = new mars3d.layer.ArcGisLayer({
     name: "合肥建筑物",
-    url: "//server.mars3d.cn/arcgis/rest/services/mars/guihua/MapServer",
+    url: "https://server.mars3d.cn/mars3d-server/arcgis/hefei/guihua/MapServer?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     // usePreCachedTilesIfAvailable: false, // 非标准瓦片 或 大地2000高斯投影坐标系时，请打开此参数
     // layerDefs: `{ 0: "用地编号 = 'R2'" }`,
 

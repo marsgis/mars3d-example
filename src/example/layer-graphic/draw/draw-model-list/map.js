@@ -34,7 +34,7 @@ export function onMounted(mapInstance) {
   graphicLayer.on(mars3d.EventType.removeGraphic, removeFun)
 
   // 加载模型列表
-  const configUrl = "https://data.mars3d.cn/gltf/list.json"
+  const configUrl = "https://server.mars3d.cn/mars3d-server/model/?f=tree&key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
   mars3d.Util.fetchJson({ url: configUrl })
     .then(function (data) {
       eventTarget.fire("loadModelList", { data })

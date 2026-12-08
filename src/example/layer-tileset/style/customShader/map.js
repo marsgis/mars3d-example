@@ -17,7 +17,7 @@ export function onMounted(mapInstance) {
 
   tiles3dLayer = new mars3d.layer.TilesetLayer({
     name: "合肥市建筑物",
-    url: "https://data.mars3d.cn/3dtiles/jzw-hefei/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/jzw-hefei/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     maximumScreenSpaceError: 1,
     popup: "all"
   })
@@ -91,7 +91,7 @@ export function setStyle3() {
     uniforms: {
       u_mars3d_texture: {
         value: new Cesium.TextureUniform({
-          url: "https://data.mars3d.cn/img/textures/buildings.png"
+          url: "https://server.mars3d.cn/mars3d-server/file/image/textures/buildings.png"
         }),
         type: Cesium.UniformType.SAMPLER_2D
       }
@@ -133,13 +133,13 @@ export function setStyle4() {
       u_build0: {
         type: Cesium.UniformType.SAMPLER_2D,
         value: new Cesium.TextureUniform({
-          url: "https://data.mars3d.cn/img/textures/buildings-blue.png"
+          url: "https://server.mars3d.cn/mars3d-server/file/image/textures/buildings-blue.png"
         })
       },
       u_build1: {
         type: Cesium.UniformType.SAMPLER_2D,
         value: new Cesium.TextureUniform({
-          url: "https://data.mars3d.cn/img/textures/buildings-colors.png"
+          url: "https://server.mars3d.cn/mars3d-server/file/image/textures/buildings-colors.png"
         })
       }
     },

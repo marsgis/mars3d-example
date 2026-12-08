@@ -31,7 +31,7 @@ export function onMounted(mapInstance) {
   runModel = new RunModelPrimitive({
     position: [117.154908, 31.853166, 40.3],
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/man/running.glb",
+      url: "https://server.mars3d.cn/mars3d-server/model/people/runningperson.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       minimumPixelSize: 100,
       animation: "run"
     },

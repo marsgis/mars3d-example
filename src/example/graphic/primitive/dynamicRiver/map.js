@@ -52,7 +52,7 @@ function addDemoGraphic1() {
       [115.850741, 30.438108, 189.9]
     ],
     style: {
-      image: "https://data.mars3d.cn/img/textures/poly-rivers.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-rivers.png",
       width: 280,
       height: 30,
       speed: 10
@@ -80,7 +80,7 @@ export function addRandomGraphicByCount(count) {
     const graphic = new mars3d.graphic.DynamicRiver({
       positions: [pt1, position, pt2],
       style: {
-        image: "https://data.mars3d.cn/img/textures/poly-rivers.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-rivers.png",
         width: 280,
         height: 30,
         speed: 10
@@ -99,7 +99,7 @@ export async function startDrawGraphic() {
   const graphic = await graphicLayer.startDraw({
     type: "dynamicRiver",
     style: {
-      image: "https://data.mars3d.cn/img/textures/poly-rivers.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-rivers.png",
       width: 280,
       height: 30,
       speed: 10

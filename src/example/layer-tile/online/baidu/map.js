@@ -17,7 +17,7 @@ export const mapOptions = {
   basemaps: [
     {
       name: "百度电子",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/gaode_vec.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/gaode_vec.png",
       type: "baidu",
       layer: "vec",
       credit: creditHtml,
@@ -25,7 +25,7 @@ export const mapOptions = {
     },
     {
       name: "百度影像",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/gaode_img.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/gaode_img.png",
       type: "group",
       layers: [
         { name: "底图", type: "baidu", layer: "img_d" },
@@ -35,7 +35,7 @@ export const mapOptions = {
     },
     {
       name: "百度深蓝色",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/my_blue.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/my_blue.png",
       type: "baidu",
       layer: "custom",
       style: "midnight",
@@ -43,7 +43,7 @@ export const mapOptions = {
     },
     {
       name: "百度黑色",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/my_dark.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/my_dark.png",
       type: "baidu",
       layer: "custom",
       style: "dark",
@@ -51,9 +51,9 @@ export const mapOptions = {
     },
     {
       name: "离线百度瓦片(示例)",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/arcgis.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/arcgis_img.png",
       type: "baidu",
-      url: "https://data.mars3d.cn/tile/baiduVec/{z}/{x}/{y}.jpg",
+      url: "https://server.mars3d.cn/mars3d-server/xyz/img/{z}/{x}/{y}?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       maximumLevel: 12
     }
   ]

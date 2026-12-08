@@ -42,90 +42,90 @@ const posArr = [
   {
     name: "中国资源卫星应用中心",
     pos: [116.240032464881, 40.0797910765005, 0],
-    model: "https://data.mars3d.cn/gltf/mars/leida.glb"
+    model: "https://server.mars3d.cn/mars3d-server/model/aircraft/satelliteradarstation.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
   },
 
   {
     name: "自然资源部",
     pos: [116.364862, 39.922346, 0],
-    model: "https://data.mars3d.cn/gltf/imap/171112f22bf34b09a80dfe36b7a2c3ce/gltf/gltf2.gltf"
+    model: "https://server.mars3d.cn/mars3d-server/model/building/commercialbuilding39.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
   },
   {
     name: "生态环境部",
     pos: [116.352146287861, 39.9315519489232, 0],
-    model: "https://data.mars3d.cn/gltf/imap/171112f22bf34b09a80dfe36b7a2c3ce/gltf/gltf2.gltf"
+    model: "https://server.mars3d.cn/mars3d-server/model/building/commercialbuilding39.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
   },
   {
     name: "农业农村部",
     pos: [116.457555, 39.932756, 0],
-    model: "https://data.mars3d.cn/gltf/imap/171112f22bf34b09a80dfe36b7a2c3ce/gltf/gltf2.gltf"
+    model: "https://server.mars3d.cn/mars3d-server/model/building/commercialbuilding39.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
   },
   {
     name: "水利部",
     pos: [116.352155, 39.884728, 0],
-    model: "https://data.mars3d.cn/gltf/imap/171112f22bf34b09a80dfe36b7a2c3ce/gltf/gltf2.gltf"
+    model: "https://server.mars3d.cn/mars3d-server/model/building/commercialbuilding39.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
   },
   {
     name: "国家发展改革委",
     pos: [116.331546, 39.912456, 0],
-    model: "https://data.mars3d.cn/gltf/imap/171112f22bf34b09a80dfe36b7a2c3ce/gltf/gltf2.gltf"
+    model: "https://server.mars3d.cn/mars3d-server/model/building/commercialbuilding39.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
   },
 
   {
     name: "住建部",
     pos: [116.326609, 39.930379, 0],
-    model: "https://data.mars3d.cn/gltf/imap/171112f22bf34b09a80dfe36b7a2c3ce/gltf/gltf2.gltf"
+    model: "https://server.mars3d.cn/mars3d-server/model/building/commercialbuilding39.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
   },
   {
     name: "国家林业草原局",
     pos: [116.419465, 39.954384, 0],
-    model: "https://data.mars3d.cn/gltf/imap/171112f22bf34b09a80dfe36b7a2c3ce/gltf/gltf2.gltf"
+    model: "https://server.mars3d.cn/mars3d-server/model/building/commercialbuilding39.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
   },
   {
     name: "交通运输部",
     pos: [116.419109, 39.908169, 0],
-    model: "https://data.mars3d.cn/gltf/imap/171112f22bf34b09a80dfe36b7a2c3ce/gltf/gltf2.gltf"
+    model: "https://server.mars3d.cn/mars3d-server/model/building/commercialbuilding39.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
   },
   {
     name: "中国地震局",
     pos: [116.284736, 39.906494, 0],
-    model: "https://data.mars3d.cn/gltf/imap/171112f22bf34b09a80dfe36b7a2c3ce/gltf/gltf2.gltf"
+    model: "https://server.mars3d.cn/mars3d-server/model/building/commercialbuilding39.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
   },
   {
     name: "西安卫星测控中心",
     pos: [109.023912, 34.250872, 0],
-    model: "https://data.mars3d.cn/gltf/mars/leida.glb"
+    model: "https://server.mars3d.cn/mars3d-server/model/aircraft/satelliteradarstation.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
   },
   {
     name: "中国科学院遥感与数字地球研究所",
     pos: [116.276306422658, 40.0706289383518, 0],
-    model: "https://data.mars3d.cn/gltf/mars/leida.glb"
+    model: "https://server.mars3d.cn/mars3d-server/model/aircraft/satelliteradarstation.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
   },
 
   {
     name: "密云站",
     pos: [116.858716105082, 40.452385253501, 0],
-    model: "https://data.mars3d.cn/gltf/mars/leida.glb"
+    model: "https://server.mars3d.cn/mars3d-server/model/aircraft/satelliteradarstation.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
   },
   {
     name: "喀什站",
     pos: [75.93105, 39.505111, 0],
-    model: "https://data.mars3d.cn/gltf/mars/leida.glb"
+    model: "https://server.mars3d.cn/mars3d-server/model/aircraft/satelliteradarstation.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
   },
   {
     name: "北极站",
     pos: [20.186391, 67.8537518, 0],
-    model: "https://data.mars3d.cn/gltf/mars/leida.glb"
+    model: "https://server.mars3d.cn/mars3d-server/model/aircraft/satelliteradarstation.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
   },
   {
     name: "三亚站",
     pos: [109.311472012774, 18.312718489265, 0],
-    model: "https://data.mars3d.cn/gltf/mars/leida.glb"
+    model: "https://server.mars3d.cn/mars3d-server/model/aircraft/satelliteradarstation.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
   },
   {
     name: "昆明站",
     pos: [102.372779, 25.532377, 0],
-    model: "https://data.mars3d.cn/gltf/mars/leida.glb"
+    model: "https://server.mars3d.cn/mars3d-server/model/aircraft/satelliteradarstation.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
   }
 ]
 
@@ -397,7 +397,7 @@ function addSatelliteGrahic() {
       tle1: "1 39150U 13018A   19351.75901006  .00000041  00000-0  13118-4 0  9991",
       tle2: "2 39150  97.8876  68.0565 0018875 352.9713   7.1223 14.76542863358056",
       model: {
-        url: "https://data.mars3d.cn/gltf/mars/weixin.gltf",
+        url: "https://server.mars3d.cn/mars3d-server/model/aircraft/satellite.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
         scale: 1,
         minimumPixelSize: 90
       },

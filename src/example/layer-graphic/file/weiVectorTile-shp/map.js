@@ -1,4 +1,5 @@
 import * as mars3d from "mars3d"
+import "../../../../../public/lib/geojson/shp-geojson.js"
 import { WeiVectorTileLayer } from "../../../../../public/lib/czmThirdParty/weiVectorTile/WeiVectorTileLayer.js"
 
 export let map // mars3d.Map三维地图对象
@@ -18,7 +19,7 @@ export function onMounted(mapInstance) {
   turf.polygonToLineString = turf.polygonToLine
   turf.within = turf.pointsWithinPolygon
 
-  showWeiVectorTileLayer()
+  return showWeiVectorTileLayer(mapInstance)
 }
 
 // 释放当前地图业务的生命周期函数,具体项目中时必须写onMounted的反向操作（如解绑事件、对象销毁、变量置空）
@@ -31,67 +32,63 @@ export function onUnmounted() {
  *
  * @returns {void}
  */
-function showWeiVectorTileLayer() {
+async function showWeiVectorTileLayer(currentMap) {
   // shp 国界线
 
-  Promise.all([
-    Cesium.Resource.fetchBlob({ url: "https://data.mars3d.cn/file/shp/hefei_xz.shp" }),
-    Cesium.Resource.fetchBlob({ url: "https://data.mars3d.cn/file/shp/hefei_xz.dbf" }),
-    Cesium.Resource.fetchBlob({ url: "https://data.mars3d.cn/file/shp/hefei_xz.prj" })
-  ]).then(function (files) {
-    files[0].name = "hefei.shp"
-    files[1].name = "hefei.dbf"
-    files[2].name = "hefei.prj"
+  const zip = await Cesium.Resource.fetchBlob({ url: "https://server.mars3d.cn/mars3d-server/file/archive/shp/hefei_xz.zip" })
+  const geojson = await window.shpUtil.parseZip(await zip.arrayBuffer())
+  if (map !== currentMap) {
+    return
+  }
 
-    const tileLayer = new WeiVectorTileLayer({
-      source: files,
-      removeDuplicate: false,
-      zIndex: 20,
-      encoding: "utf-8",
-      defaultStyle: {
-        // 参考api文档的Cesium.VectorStyle类
-        tileCacheSize: 200,
+  const tileLayer = new WeiVectorTileLayer({
+    source: geojson,
+    removeDuplicate: false,
+    zIndex: 20,
+    encoding: "utf-8",
+    defaultStyle: {
+      // 参考api文档的Cesium.VectorStyle类
+      tileCacheSize: 200,
 
-        fill: true, // 是否填充，仅面数据有效。
-        fillColor: "rgba(255,255,255,0.01)",
+      fill: true, // 是否填充，仅面数据有效。
+      fillColor: "rgba(255,255,255,0.01)",
 
-        outline: true, // 是否显示边，仅面数据有效。
-        outlineColor: "rgba(209,204,226,1)",
-        // lineDash: [3, 10],
-        lineWidth: 2,
+      outline: true, // 是否显示边，仅面数据有效。
+      outlineColor: "rgba(209,204,226,1)",
+      // lineDash: [3, 10],
+      lineWidth: 2,
 
-        showMaker: false, // 点状的时候需要打开
-        // markerImage: "https://data.mars3d.cn/img/marker/lace-red.png",
+      showMaker: false, // 点状的时候需要打开
+      // markerImage: "https://server.mars3d.cn/mars3d-server/file/image/marker/lace-red.png",
 
-        showCenterLabel: false
-        // showCenterLabel: true, // 是否显示文本，仅对线和面数据有效
-        // centerLabelPropertyName: "name",
-        // fontColor: "rgba(255,255,255,0.8)",
-        // fontSize: 16,
-        // fontFamily: "楷体",
-        // labelOffsetX: -10,
-        // labelOffsetY: -5
-      },
-      maximumLevel: 20,
-      minimumLevel: 1,
-      simplify: false,
-      allowPick: true, // 允许单击
-      // 以下为mars3d参数,API参考http://mars3d.cn/api/BaseTileLayer.html#.ConstructorOptions
-      maxLength: -1,
-      popup: "all",
-      flyTo: true
-    })
-    map.addLayer(tileLayer)
+      showCenterLabel: false
+      // showCenterLabel: true, // 是否显示文本，仅对线和面数据有效
+      // centerLabelPropertyName: "name",
+      // fontColor: "rgba(255,255,255,0.8)",
+      // fontSize: 16,
+      // fontFamily: "楷体",
+      // labelOffsetX: -10,
+      // labelOffsetY: -5
+    },
+    maximumLevel: 20,
+    minimumLevel: 1,
+    simplify: false,
+    allowPick: true, // 允许单击
+    // 以下为mars3d参数,API参考http://mars3d.cn/api/BaseTileLayer.html#.ConstructorOptions
+    maxLength: -1,
+    popup: "all",
+    flyTo: true
+  })
+  map.addLayer(tileLayer)
 
-    // 如果图层加 clampToTileset: true 参数存在底图异常时加下面代码
-    // map.basemap.reload()
+  // 如果图层加 clampToTileset: true 参数存在底图异常时加下面代码
+  // map.basemap.reload()
 
-    tileLayer.on(mars3d.EventType.load, function (event) {
-      console.log("加载完成", event)
-    })
+  tileLayer.on(mars3d.EventType.load, function (event) {
+    console.log("加载完成", event)
+  })
 
-    tileLayer.on(mars3d.EventType.click, function (event) {
-      console.log("单击了图层", event)
-    })
+  tileLayer.on(mars3d.EventType.click, function (event) {
+    console.log("单击了图层", event)
   })
 }

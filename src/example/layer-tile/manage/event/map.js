@@ -38,8 +38,8 @@ function addLayer() {
 
   // wms、arcgis等矢量发布类型图层支持click事件
   wmsLayer = new mars3d.layer.WmsLayer({
-    url: "//server.mars3d.cn/geoserver/mars/wms",
-    layers: "mars:hf",
+    url: "https://server.mars3d.cn/mars3d-server/wms/hefei/guihua?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
+    layers: "guihua",
     crs: "EPSG:4326",
     parameters: {
       transparent: "true",

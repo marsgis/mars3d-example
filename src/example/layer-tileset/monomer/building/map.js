@@ -19,7 +19,7 @@ export function onMounted(mapInstance) {
   const tilesetLayer = new mars3d.layer.TilesetLayer({
     type: "3dtiles",
     name: "校园",
-    url: "https://data.mars3d.cn/3dtiles/qx-xuexiao/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/qx-xuexiao/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     position: { alt: 279.0 },
     maximumScreenSpaceError: 1
   })
@@ -28,7 +28,7 @@ export function onMounted(mapInstance) {
   // 单体化图层
   geoJsonLayerDTH = new mars3d.layer.GeoJsonLayer({
     name: "学校-单体化",
-    url: "https://data.mars3d.cn/file/geojson/dth-xuexiao-fd.json",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/dth-xuexiao-fd.json",
     symbol: {
       type: "polygonP",
       styleOptions: {

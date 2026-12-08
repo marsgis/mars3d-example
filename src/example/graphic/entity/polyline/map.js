@@ -376,7 +376,7 @@ function addDemoGraphic6(graphicLayer) {
       materialType: mars3d.MaterialType.LineFlow,
       materialOptions: {
         color: "#00ff00",
-        image: "https://data.mars3d.cn/img/textures/line-pulse.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-pulse.png",
         speed: 3
       }
     },
@@ -397,7 +397,7 @@ function addDemoGraphic7(graphicLayer) {
       // 动画线材质
       materialType: mars3d.MaterialType.LineFlow,
       materialOptions: {
-        image: "https://data.mars3d.cn/img/textures/line-gradual.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-gradual.png",
         color: "#66bd63",
         repeat: new Cesium.Cartesian2(2.0, 1.0),
         speed: 25
@@ -420,7 +420,7 @@ function addDemoGraphic8(graphicLayer) {
       // 动画线材质
       materialType: mars3d.MaterialType.LineFlow,
       materialOptions: {
-        image: "https://data.mars3d.cn/img/textures/line-arrow-blue.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-arrow-blue.png",
         color: "#1a9850",
         mixt: true,
         speed: 20,
@@ -466,7 +466,7 @@ function addDemoGraphic10(graphicLayer) {
       width: 10,
       materialType: mars3d.MaterialType.LineFlow,
       materialOptions: {
-        image: "https://data.mars3d.cn/img/textures/line-colour.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-colour.png",
         speed: 10
       }
     },
@@ -486,7 +486,7 @@ function addDemoGraphic11(graphicLayer) {
       materialType: mars3d.MaterialType.LineFlow,
       materialOptions: {
         color: Cesium.Color.AQUA,
-        image: "https://data.mars3d.cn/img/textures/arrow-h.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/arrow-h.png",
         repeat: new Cesium.Cartesian2(20, 1),
         speed: 30
       }
@@ -508,7 +508,7 @@ function addDemoGraphic12(graphicLayer) {
       materialOptions: {
         color: "#a6d96a",
         repeat: new Cesium.Cartesian2(4.0, 1.0),
-        image: "https://data.mars3d.cn/img/textures/line-arrow-dovetail.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-arrow-dovetail.png",
         speed: 20
       }
     },
@@ -529,7 +529,7 @@ function addDemoGraphic13(graphicLayer) {
       materialType: mars3d.MaterialType.LineFlow,
       materialOptions: {
         color: Cesium.Color.CHARTREUSE,
-        image: "https://data.mars3d.cn/img/textures/line-color-yellow.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-color-yellow.png",
         speed: 25
       }
     },
@@ -550,7 +550,7 @@ function addDemoGraphic14(graphicLayer) {
       materialType: mars3d.MaterialType.LineFlow,
       materialOptions: {
         color: "rgba(89,249,255,0.8)",
-        image: "https://data.mars3d.cn/img/textures/line-tarans.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-tarans.png",
         speed: 8
       }
     },
@@ -580,7 +580,7 @@ function addDemoGraphic15(graphicLayer) {
       width: 7,
       materialType: mars3d.MaterialType.LineFlow,
       materialOptions: {
-        image: "https://data.mars3d.cn/img/textures/line-interval.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-interval.png",
         axisY: false,
         repeat: new Cesium.Cartesian2(10.0, 1.0),
         color: "#ffffff",
@@ -602,7 +602,7 @@ function addDemoGraphic16(graphicLayer) {
     style: {
       width: 3,
       // color: "#ff0000"
-      image: "https://data.mars3d.cn/img/textures/line-gradient.png"
+      image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-gradient.png"
     },
     attr: { remark: "示例16" }
   })
@@ -685,7 +685,7 @@ function addDemoGraphic19(graphicLayer) {
       materialType: mars3d.MaterialType.LineFlow,
       materialOptions: {
         color: Cesium.Color.AQUA,
-        image: "https://data.mars3d.cn/img/textures/arrow-small.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/arrow-small.png",
         repeat: new Cesium.Cartesian2(40, 1),
         speed: 30,
         bgColor: "#0000ff"

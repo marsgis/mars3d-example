@@ -176,7 +176,7 @@ const options = ref<Option[]>([])
 
 // 读取JSON数据
 function fetchAttrJson() {
-  return fetchJson({ url: "//data.mars3d.cn/file/geojson/areas/config.json" })
+  return fetchJson({ url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/areas/config.json" })
 }
 
 onBeforeMount(async () => {

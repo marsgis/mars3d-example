@@ -600,10 +600,10 @@ const styleConfig = {
         type: "combobox",
         defval: "",
         data: [
-          { label: "红色扩散点", value: "https://data.mars3d.cn/img/marker/point-red.png" },
-          { label: "蓝色环绕", value: "https://data.mars3d.cn/img/marker/mark-blue.png" },
-          { label: "蓝色人员", value: "https://data.mars3d.cn/img/marker/lace-blue.png" },
-          { label: "黄色禁止", value: "https://data.mars3d.cn/img/marker/lace-yellow.png" }
+          { label: "红色扩散点", value: "https://server.mars3d.cn/mars3d-server/file/image/marker/point-red.png" },
+          { label: "蓝色环绕", value: "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-blue.png" },
+          { label: "蓝色人员", value: "https://server.mars3d.cn/mars3d-server/file/image/marker/lace-blue.png" },
+          { label: "黄色禁止", value: "https://server.mars3d.cn/mars3d-server/file/image/marker/lace-yellow.png" }
         ],
         show({ parentType }) {
           return parentType
@@ -1253,11 +1253,11 @@ const styleConfig = {
         type: "combobox",
         defval: "",
         data: [
-          { label: "行人", value: "https://data.mars3d.cn/gltf/mars/man/walk.gltf" },
-          { label: "小汽车", value: "https://data.mars3d.cn/gltf/mars/qiche.gltf" },
-          { label: "民航飞机", value: "https://data.mars3d.cn/gltf/mars/feiji.glb" },
-          { label: "军用飞机", value: "https://data.mars3d.cn/gltf/mars/zhanji.glb" },
-          { label: "航天卫星", value: "https://data.mars3d.cn/gltf/mars/weixin.gltf" }
+          { label: "行人", value: "https://server.mars3d.cn/mars3d-server/model/people/pedestrian.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd" },
+          { label: "小汽车", value: "https://server.mars3d.cn/mars3d-server/model/vehicle/car.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd" },
+          { label: "民航飞机", value: "https://server.mars3d.cn/mars3d-server/model/aircraft/airplane.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd" },
+          { label: "军用飞机", value: "https://server.mars3d.cn/mars3d-server/model/aircraft/fighter.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd" },
+          { label: "航天卫星", value: "https://server.mars3d.cn/mars3d-server/model/aircraft/satellite.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd" }
         ],
         show({ parentType }) {
           return parentType
@@ -1419,8 +1419,8 @@ const styleConfig = {
         data: [
           { label: "纯色", value: "Color", defval: { color: "#fafafa" } },
           { label: "随机色", value: "RandomColor" },
-          { label: "图片", value: "Image", defval: { image: "https://data.mars3d.cn/img/map/gugong.jpg" } },
-          { label: "图片2", value: "Image2", defval: { image: "https://data.mars3d.cn/img/map/gugong.jpg" } },
+          { label: "图片", value: "Image", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/map/gugong.jpg" } },
+          { label: "图片2", value: "Image2", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/map/gugong.jpg" } },
           { label: "网格", value: "Grid" },
           { label: "条纹", value: "Stripe" },
           { label: "棋盘", value: "Checkerboard" },
@@ -1507,14 +1507,14 @@ const styleConfig = {
         data: [
           { label: "纯色", value: "Color", contant: "outlineColor", defval: { color: "#FFFFFF" } },
           { label: "十字间隔", value: "LineCross" },
-          { label: "图片", value: "Image", defval: { image: "https://data.mars3d.cn/img/map/gugong.jpg" } },
+          { label: "图片", value: "Image", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/map/gugong.jpg" } },
           { label: "衬色线", value: "PolylineOutline" },
           { label: "光晕", value: "PolylineGlow" },
           { label: "泛光线", value: "LineBloom" },
           { label: "流动颜色", value: "LineFlowColor" },
 
-          { label: "流动line", value: "LineFlow", defval: { image: "https://data.mars3d.cn/img/textures/fence-line.png", repeat_x: 10 } },
-          { label: "流动fence", value: "LineFlow-1", defval: { image: "https://data.mars3d.cn/img/textures/fence.png", repeat_x: 10 } }
+          { label: "流动line", value: "LineFlow", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/fence-line.png", repeat_x: 10 } },
+          { label: "流动fence", value: "LineFlow-1", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/fence.png", repeat_x: 10 } }
         ],
         show({ style }) {
           return style?.outline && !style?.diffHeight && !style?.outlineColor && (style?.outlineStyle?.color || style?.outlineStyle?.materialType)
@@ -1626,7 +1626,7 @@ const styleConfig = {
         data: [
           { label: "纯色", value: "Color" },
           { label: "随机色", value: "RandomColor" },
-          { label: "图片", value: "Image", defval: { image: "https://data.mars3d.cn/img/map/gugong.jpg" } },
+          { label: "图片", value: "Image", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/map/gugong.jpg" } },
           { label: "网格", value: "Grid" },
           { label: "条纹", value: "Stripe" },
           { label: "棋盘", value: "Checkerboard" },
@@ -1703,14 +1703,14 @@ const styleConfig = {
         data: [
           { label: "纯色", value: "Color", contant: "outlineColor", defval: { color: "#FFFFFF" } },
           { label: "十字间隔", value: "LineCross" },
-          { label: "图片", value: "Image", defval: { image: "https://data.mars3d.cn/img/map/gugong.jpg" } },
+          { label: "图片", value: "Image", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/map/gugong.jpg" } },
           { label: "衬色线", value: "PolylineOutline" },
           { label: "光晕", value: "PolylineGlow" },
           { label: "泛光线", value: "LineBloom" },
           { label: "流动颜色", value: "LineFlowColor" },
 
-          { label: "流动line", value: "LineFlow", defval: { image: "https://data.mars3d.cn/img/textures/fence-line.png", repeat_x: 10 } },
-          { label: "流动fence", value: "LineFlow-1", defval: { image: "https://data.mars3d.cn/img/textures/fence.png", repeat_x: 10 } }
+          { label: "流动line", value: "LineFlow", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/fence-line.png", repeat_x: 10 } },
+          { label: "流动fence", value: "LineFlow-1", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/fence.png", repeat_x: 10 } }
         ],
         show({ style }) {
           return style?.outline && !style?.diffHeight && !style?.outlineColor && (style?.outlineStyle?.color || style?.outlineStyle?.materialType)
@@ -2087,7 +2087,7 @@ const styleConfig = {
         data: [
           { label: "纯色", value: "Color" },
           { label: "随机色", value: "RandomColor" },
-          { label: "图片", value: "Image", defval: { image: "https://data.mars3d.cn/img/map/gugong.jpg" } },
+          { label: "图片", value: "Image", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/map/gugong.jpg" } },
           { label: "网格", value: "Grid" },
           { label: "条纹", value: "Stripe" },
           { label: "棋盘", value: "Checkerboard" }
@@ -2194,7 +2194,7 @@ const styleConfig = {
         type: "combobox",
         defval: "Image2",
         data: [
-          { label: "图片", value: "Image2", defval: { image: "https://data.mars3d.cn/img/textures/wzplane.png" } },
+          { label: "图片", value: "Image2", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/wzplane.png" } },
           { label: "文本", value: "Text" },
           { label: "纯色", value: "Color" },
           { label: "网格", value: "Grid" },
@@ -2238,7 +2238,7 @@ const styleConfig = {
         data: [
           { label: "纯色", value: "Color" },
           { label: "随机色", value: "RandomColor" },
-          { label: "图片", value: "Image", defval: { image: "https://data.mars3d.cn/img/map/gugong.jpg" } },
+          { label: "图片", value: "Image", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/map/gugong.jpg" } },
           { label: "网格", value: "Grid" },
           { label: "条纹", value: "Stripe" },
           { label: "棋盘", value: "Checkerboard" }
@@ -2679,7 +2679,7 @@ const styleConfig = {
           {
             label: "虚线箭头2",
             value: "LineFlow-dashArrow",
-            defval: { image: "https://data.mars3d.cn/img/textures/line-dashArrow.png", speed: 0, repeat_x: 10 }
+            defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-dashArrow.png", speed: 0, repeat_x: 10 }
           },
           { label: "衬色线", value: "PolylineOutline" },
           { label: "箭头", value: "PolylineArrow" },
@@ -2691,51 +2691,51 @@ const styleConfig = {
           { label: "泛光线", value: "LineBloom" },
           { label: "流动颜色", value: "LineFlowColor" },
 
-          { label: "流动blue", value: "LineFlow", defval: { image: "https://data.mars3d.cn/img/textures/line-arrow-blue.png", repeat_x: 10 } },
+          { label: "流动blue", value: "LineFlow", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-arrow-blue.png", repeat_x: 10 } },
           {
             label: "流动dovetail",
             value: "LineFlow-2",
-            defval: { image: "https://data.mars3d.cn/img/textures/line-arrow-dovetail.png", repeat_x: 10 }
+            defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-arrow-dovetail.png", repeat_x: 10 }
           },
-          { label: "流动arrow", value: "LineFlow-3", defval: { image: "https://data.mars3d.cn/img/textures/line-arrow-right.png", repeat_x: 10 } },
-          { label: "流动aqua", value: "LineFlow-4", defval: { image: "https://data.mars3d.cn/img/textures/line-color-aqua.png", repeat_x: 10 } },
-          { label: "流动azure", value: "LineFlow-5", defval: { image: "https://data.mars3d.cn/img/textures/line-color-azure.png", repeat_x: 10 } },
+          { label: "流动arrow", value: "LineFlow-3", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-arrow-right.png", repeat_x: 10 } },
+          { label: "流动aqua", value: "LineFlow-4", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-color-aqua.png", repeat_x: 10 } },
+          { label: "流动azure", value: "LineFlow-5", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-color-azure.png", repeat_x: 10 } },
           {
             label: "流动red",
             value: "LineFlow-6",
-            defval: { image: "https://data.mars3d.cn/img/textures/line-color-red.png", color: "#ff0000", repeat_x: 10 }
+            defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-color-red.png", color: "#ff0000", repeat_x: 10 }
           },
           {
             label: "流动yellow",
             value: "LineFlow-7",
-            defval: { image: "https://data.mars3d.cn/img/textures/line-color-yellow.png", color: "#ffff00", repeat_x: 10 }
+            defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-color-yellow.png", color: "#ffff00", repeat_x: 10 }
           },
-          { label: "流动colour", value: "LineFlow-8", defval: { image: "https://data.mars3d.cn/img/textures/line-colour.png", repeat_x: 10 } },
-          { label: "流动gradual", value: "LineFlow-9", defval: { image: "https://data.mars3d.cn/img/textures/line-gradual.png", repeat_x: 10 } },
-          { label: "流动pulse", value: "LineFlow-10", defval: { image: "https://data.mars3d.cn/img/textures/line-pulse.png" } },
-          { label: "流动sprite", value: "LineFlow-11", defval: { image: "https://data.mars3d.cn/img/textures/line-sprite.png", repeat_x: 10 } },
-          { label: "流动tarans", value: "LineFlow-13", defval: { image: "https://data.mars3d.cn/img/textures/line-tarans.png" } },
-          { label: "流动vertebral", value: "LineFlow-14", defval: { image: "https://data.mars3d.cn/img/textures/line-vertebral.png", repeat_x: 10 } },
+          { label: "流动colour", value: "LineFlow-8", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-colour.png", repeat_x: 10 } },
+          { label: "流动gradual", value: "LineFlow-9", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-gradual.png", repeat_x: 10 } },
+          { label: "流动pulse", value: "LineFlow-10", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-pulse.png" } },
+          { label: "流动sprite", value: "LineFlow-11", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-sprite.png", repeat_x: 10 } },
+          { label: "流动tarans", value: "LineFlow-13", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-tarans.png" } },
+          { label: "流动vertebral", value: "LineFlow-14", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-vertebral.png", repeat_x: 10 } },
           {
             label: "流动vertebral-blue",
             value: "LineFlow-15",
-            defval: { image: "https://data.mars3d.cn/img/textures/line-vertebral-blue.png", repeat_x: 10 }
+            defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-vertebral-blue.png", repeat_x: 10 }
           },
-          { label: "流动fence-line", value: "LineFlow-16", defval: { image: "https://data.mars3d.cn/img/textures/fence-line.png", repeat_x: 10 } },
+          { label: "流动fence-line", value: "LineFlow-16", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/fence-line.png", repeat_x: 10 } },
           {
             label: "流动transarrow",
             value: "LineFlow-17",
-            defval: { image: "https://data.mars3d.cn/img/textures/line-arrow-trans.png", repeat_x: 10 }
+            defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-arrow-trans.png", repeat_x: 10 }
           },
           {
             label: "流动天青",
             value: "LineFlow-18",
-            defval: { image: "https://data.mars3d.cn/img/textures/line-color-yellow.png", color: "#33e8df", repeat_x: 1 }
+            defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-color-yellow.png", color: "#33e8df", repeat_x: 1 }
           },
           {
             label: "天青pulse",
             value: "LineFlow-19",
-            defval: { image: "https://data.mars3d.cn/img/textures/line-color-yellow.png", color: "#33e8df", width: 8 }
+            defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-color-yellow.png", color: "#33e8df", width: 8 }
           }
         ],
         show({ style }) {
@@ -2914,8 +2914,8 @@ const styleConfig = {
           { label: "泛光线", value: "LineBloom" },
           { label: "流动颜色", value: "LineFlowColor" },
 
-          { label: "流动line", value: "LineFlow", defval: { image: "https://data.mars3d.cn/img/textures/fence-line.png", repeat_x: 10 } },
-          { label: "流动fence", value: "LineFlow-1", defval: { image: "https://data.mars3d.cn/img/textures/fence.png", repeat_x: 10 } }
+          { label: "流动line", value: "LineFlow", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/fence-line.png", repeat_x: 10 } },
+          { label: "流动fence", value: "LineFlow-1", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/fence.png", repeat_x: 10 } }
         ],
         show({ style }) {
           return style?.materialType ? this.data?.some((item) => item.value === style?.materialType) : true
@@ -3014,7 +3014,7 @@ const styleConfig = {
         data: [
           { label: "纯色", value: "Color", defval: { color: "#fafafa" } },
           { label: "随机色", value: "RandomColor" },
-          { label: "图片", value: "Image", defval: { image: "https://data.mars3d.cn/img/map/gugong.jpg" } },
+          { label: "图片", value: "Image", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/map/gugong.jpg" } },
           { label: "网格", value: "Grid" },
           { label: "条纹", value: "Stripe" },
           { label: "棋盘", value: "Checkerboard" },
@@ -3022,18 +3022,18 @@ const styleConfig = {
 
           { label: "走马灯", value: "WallScroll" },
 
-          { label: "流动arrow", value: "LineFlow", defval: { image: "https://data.mars3d.cn/img/textures/arrow.png", repeat_x: 10 } },
-          { label: "流动arrowh", value: "LineFlow-1", defval: { image: "https://data.mars3d.cn/img/textures/arrow-h.png", repeat_x: 10 } },
-          { label: "流动fence", value: "LineFlow-2", defval: { image: "https://data.mars3d.cn/img/textures/fence.png", axisY: true } },
-          { label: "流动line", value: "LineFlow-3", defval: { image: "https://data.mars3d.cn/img/textures/fence-line.png", axisY: true } },
+          { label: "流动arrow", value: "LineFlow", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/arrow.png", repeat_x: 10 } },
+          { label: "流动arrowh", value: "LineFlow-1", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/arrow-h.png", repeat_x: 10 } },
+          { label: "流动fence", value: "LineFlow-2", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/fence.png", axisY: true } },
+          { label: "流动line", value: "LineFlow-3", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/fence-line.png", axisY: true } },
           {
             label: "图片fence",
             value: "LineFlow-4",
             defval: {
-              image: "https://data.mars3d.cn/img/textures/fence.png",
+              image: "https://server.mars3d.cn/mars3d-server/file/image/textures/fence.png",
               axisY: true,
               color: "#ff0000",
-              image2: "https://data.mars3d.cn/img/textures/tanhao.png",
+              image2: "https://server.mars3d.cn/mars3d-server/file/image/textures/tanhao.png",
               color2: "#FFFF00",
               outline: false,
               diffHeight: 1000,
@@ -3233,51 +3233,51 @@ const styleConfig = {
           { label: "泛光线", value: "LineBloom" },
           { label: "流动颜色", value: "LineFlowColor" },
 
-          { label: "流动blue", value: "LineFlow", defval: { image: "https://data.mars3d.cn/img/textures/line-arrow-blue.png", repeat_x: 10 } },
+          { label: "流动blue", value: "LineFlow", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-arrow-blue.png", repeat_x: 10 } },
           {
             label: "流动dovetail",
             value: "LineFlow-2",
-            defval: { image: "https://data.mars3d.cn/img/textures/line-arrow-dovetail.png", repeat_x: 10 }
+            defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-arrow-dovetail.png", repeat_x: 10 }
           },
-          { label: "流动arrow", value: "LineFlow-3", defval: { image: "https://data.mars3d.cn/img/textures/line-arrow-right.png", repeat_x: 10 } },
-          { label: "流动aqua", value: "LineFlow-4", defval: { image: "https://data.mars3d.cn/img/textures/line-color-aqua.png", repeat_x: 10 } },
-          { label: "流动azure", value: "LineFlow-5", defval: { image: "https://data.mars3d.cn/img/textures/line-color-azure.png", repeat_x: 10 } },
+          { label: "流动arrow", value: "LineFlow-3", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-arrow-right.png", repeat_x: 10 } },
+          { label: "流动aqua", value: "LineFlow-4", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-color-aqua.png", repeat_x: 10 } },
+          { label: "流动azure", value: "LineFlow-5", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-color-azure.png", repeat_x: 10 } },
           {
             label: "流动red",
             value: "LineFlow-6",
-            defval: { image: "https://data.mars3d.cn/img/textures/line-color-red.png", color: "#ff0000", repeat_x: 10 }
+            defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-color-red.png", color: "#ff0000", repeat_x: 10 }
           },
           {
             label: "流动yellow",
             value: "LineFlow-7",
-            defval: { image: "https://data.mars3d.cn/img/textures/line-color-yellow.png", color: "#ffff00", repeat_x: 10 }
+            defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-color-yellow.png", color: "#ffff00", repeat_x: 10 }
           },
-          { label: "流动colour", value: "LineFlow-8", defval: { image: "https://data.mars3d.cn/img/textures/line-colour.png", repeat_x: 10 } },
-          { label: "流动gradual", value: "LineFlow-9", defval: { image: "https://data.mars3d.cn/img/textures/line-gradual.png", repeat_x: 10 } },
-          { label: "流动pulse", value: "LineFlow-10", defval: { image: "https://data.mars3d.cn/img/textures/line-pulse.png" } },
-          { label: "流动sprite", value: "LineFlow-11", defval: { image: "https://data.mars3d.cn/img/textures/line-sprite.png", repeat_x: 10 } },
-          { label: "流动tarans", value: "LineFlow-13", defval: { image: "https://data.mars3d.cn/img/textures/line-tarans.png" } },
-          { label: "流动vertebral", value: "LineFlow-14", defval: { image: "https://data.mars3d.cn/img/textures/line-vertebral.png", repeat_x: 10 } },
+          { label: "流动colour", value: "LineFlow-8", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-colour.png", repeat_x: 10 } },
+          { label: "流动gradual", value: "LineFlow-9", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-gradual.png", repeat_x: 10 } },
+          { label: "流动pulse", value: "LineFlow-10", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-pulse.png" } },
+          { label: "流动sprite", value: "LineFlow-11", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-sprite.png", repeat_x: 10 } },
+          { label: "流动tarans", value: "LineFlow-13", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-tarans.png" } },
+          { label: "流动vertebral", value: "LineFlow-14", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-vertebral.png", repeat_x: 10 } },
           {
             label: "流动vertebral-blue",
             value: "LineFlow-15",
-            defval: { image: "https://data.mars3d.cn/img/textures/line-vertebral-blue.png", repeat_x: 10 }
+            defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-vertebral-blue.png", repeat_x: 10 }
           },
-          { label: "流动fence-line", value: "LineFlow-16", defval: { image: "https://data.mars3d.cn/img/textures/fence-line.png", repeat_x: 10 } },
+          { label: "流动fence-line", value: "LineFlow-16", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/fence-line.png", repeat_x: 10 } },
           {
             label: "流动transarrow",
             value: "LineFlow-17",
-            defval: { image: "https://data.mars3d.cn/img/textures/line-arrow-trans.png", repeat_x: 10 }
+            defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-arrow-trans.png", repeat_x: 10 }
           },
           {
             label: "流动天青",
             value: "LineFlow-18",
-            defval: { image: "https://data.mars3d.cn/img/textures/line-color-yellow.png", color: "#33e8df", repeat_x: 1 }
+            defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-color-yellow.png", color: "#33e8df", repeat_x: 1 }
           },
           {
             label: "天青pulse",
             value: "LineFlow-19",
-            defval: { image: "https://data.mars3d.cn/img/textures/line-color-yellow.png", color: "#33e8df", width: 8 }
+            defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-color-yellow.png", color: "#33e8df", width: 8 }
           }
         ],
         show({ style }) {
@@ -3432,7 +3432,7 @@ const styleConfig = {
         data: [
           { label: "纯色", value: "Color" },
           { label: "随机色", value: "RandomColor" },
-          { label: "图片", value: "Image", defval: { image: "https://data.mars3d.cn/img/map/gugong.jpg" } },
+          { label: "图片", value: "Image", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/map/gugong.jpg" } },
           { label: "网格", value: "Grid" },
           { label: "条纹", value: "Stripe" },
           { label: "棋盘", value: "Checkerboard" },
@@ -3494,14 +3494,14 @@ const styleConfig = {
         data: [
           { label: "纯色", value: "Color", contant: "outlineColor", defval: { color: "#FFFFFF" } },
           { label: "十字间隔", value: "LineCross" },
-          { label: "图片", value: "Image", defval: { image: "https://data.mars3d.cn/img/map/gugong.jpg" } },
+          { label: "图片", value: "Image", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/map/gugong.jpg" } },
           { label: "衬色线", value: "PolylineOutline" },
           { label: "光晕", value: "PolylineGlow" },
           { label: "泛光线", value: "LineBloom" },
           { label: "流动颜色", value: "LineFlowColor" },
 
-          { label: "流动line", value: "LineFlow", defval: { image: "https://data.mars3d.cn/img/textures/fence-line.png", repeat_x: 10 } },
-          { label: "流动fence", value: "LineFlow-1", defval: { image: "https://data.mars3d.cn/img/textures/fence.png", repeat_x: 10 } }
+          { label: "流动line", value: "LineFlow", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/fence-line.png", repeat_x: 10 } },
+          { label: "流动fence", value: "LineFlow-1", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/fence.png", repeat_x: 10 } }
         ],
         show({ style }) {
           return style?.outline && !style?.diffHeight && !style?.outlineColor && (style?.outlineStyle?.color || style?.outlineStyle?.materialType)
@@ -3654,7 +3654,7 @@ const styleConfig = {
         data: [
           { label: "纯色", value: "Color" },
           { label: "随机色", value: "RandomColor" },
-          { label: "图片", value: "Image", defval: { image: "https://data.mars3d.cn/img/map/gugong.jpg" } },
+          { label: "图片", value: "Image", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/map/gugong.jpg" } },
           { label: "网格", value: "Grid" },
           { label: "条纹", value: "Stripe" },
           { label: "棋盘", value: "Checkerboard" },
@@ -3747,14 +3747,14 @@ const styleConfig = {
         data: [
           { label: "纯色", value: "Color", contant: "outlineColor", defval: { color: "#FFFFFF" } },
           { label: "十字间隔", value: "LineCross" },
-          { label: "图片", value: "Image", defval: { image: "https://data.mars3d.cn/img/map/gugong.jpg" } },
+          { label: "图片", value: "Image", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/map/gugong.jpg" } },
           { label: "衬色线", value: "PolylineOutline" },
           { label: "光晕", value: "PolylineGlow" },
           { label: "泛光线", value: "LineBloom" },
           { label: "流动颜色", value: "LineFlowColor" },
 
-          { label: "流动line", value: "LineFlow", defval: { image: "https://data.mars3d.cn/img/textures/fence-line.png", repeat_x: 10 } },
-          { label: "流动fence", value: "LineFlow-1", defval: { image: "https://data.mars3d.cn/img/textures/fence.png", repeat_x: 10 } }
+          { label: "流动line", value: "LineFlow", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/fence-line.png", repeat_x: 10 } },
+          { label: "流动fence", value: "LineFlow-1", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/fence.png", repeat_x: 10 } }
         ],
         show({ style, allStyle }) {
           return (
@@ -3913,7 +3913,7 @@ const styleConfig = {
         data: [
           { label: "纯色", value: "Color" },
           { label: "随机色", value: "RandomColor" },
-          { label: "图片", value: "Image", defval: { image: "https://data.mars3d.cn/img/map/gugong.jpg" } },
+          { label: "图片", value: "Image", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/map/gugong.jpg" } },
           { label: "网格", value: "Grid" },
           { label: "条纹", value: "Stripe" },
           { label: "棋盘", value: "Checkerboard" },
@@ -3992,14 +3992,14 @@ const styleConfig = {
         data: [
           { label: "纯色", value: "Color", contant: "outlineColor", defval: { color: "#FFFFFF" } },
           { label: "十字间隔", value: "LineCross" },
-          { label: "图片", value: "Image", defval: { image: "https://data.mars3d.cn/img/map/gugong.jpg" } },
+          { label: "图片", value: "Image", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/map/gugong.jpg" } },
           { label: "衬色线", value: "PolylineOutline" },
           { label: "光晕", value: "PolylineGlow" },
           { label: "泛光线", value: "LineBloom" },
           { label: "流动颜色", value: "LineFlowColor" },
 
-          { label: "流动line", value: "LineFlow", defval: { image: "https://data.mars3d.cn/img/textures/fence-line.png", repeat_x: 10 } },
-          { label: "流动fence", value: "LineFlow-1", defval: { image: "https://data.mars3d.cn/img/textures/fence.png", repeat_x: 10 } }
+          { label: "流动line", value: "LineFlow", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/fence-line.png", repeat_x: 10 } },
+          { label: "流动fence", value: "LineFlow-1", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/textures/fence.png", repeat_x: 10 } }
         ],
         show({ style }) {
           return style?.outline && !style?.diffHeight && !style?.outlineColor && (style?.outlineStyle?.color || style?.outlineStyle?.materialType)
@@ -4090,7 +4090,7 @@ const styleConfig = {
 
       { name: "baseWaterColor", label: "基础颜色", type: "color", defval: "#123e59" },
       { name: "blendColor", label: "混合颜色", type: "color", defval: "#123e59" },
-      { name: "normalMap", label: "反射图片", type: "label", defval: "https://data.mars3d.cn/img/textures/waterNormals.jpg" },
+      { name: "normalMap", label: "反射图片", type: "label", defval: "https://server.mars3d.cn/mars3d-server/file/image/textures/waterNormals.jpg" },
       { name: "frequency", label: "波数", type: "number", min: 1, max: 100000, step: 1, defval: 9000 },
       { name: "amplitude", label: "水波振幅", type: "number", min: 0, max: 100, step: 1, defval: 5.0 },
       { name: "animationSpeed", label: "动画速度", type: "slider", min: 0, max: 1, step: 0.01, defval: 0.03 },
@@ -4248,7 +4248,7 @@ const styleConfig = {
     style: [
       { name: "color", label: "水面颜色", type: "color", defval: "#7badd0" },
       { name: "opacity", label: "透明度", type: "slider", min: 0.0, max: 1.0, step: 0.1, defval: 0.9 },
-      { name: "normalMap", label: "水扰动的法线图", type: "label", defval: "https://data.mars3d.cn/img/textures/waterNormals.jpg" },
+      { name: "normalMap", label: "水扰动的法线图", type: "label", defval: "https://server.mars3d.cn/mars3d-server/file/image/textures/waterNormals.jpg" },
       { name: "reflectivity", label: "反射率", type: "slider", min: 0.0, max: 1.0, step: 0.1, defval: 0.5 },
       { name: "ripple", label: "波纹大小", type: "number", min: 0.0, max: 1000.0, step: 1, defval: 50.0 },
       { name: "shiny", label: "光照强度", type: "number", min: 1.0, max: 1000.0, step: 1.0, defval: 100.0 },
@@ -4875,7 +4875,7 @@ const styleConfig = {
         defval: "Color",
         data: [
           { label: "纯色", value: "Color" },
-          { label: "图片", value: "Image", defval: { image: "https://data.mars3d.cn/img/map/gugong.jpg" } },
+          { label: "图片", value: "Image", defval: { image: "https://server.mars3d.cn/mars3d-server/file/image/map/gugong.jpg" } },
           { label: "网格", value: "Grid" },
           { label: "条纹", value: "Stripe" },
           { label: "棋盘", value: "Checkerboard" },

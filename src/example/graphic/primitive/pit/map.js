@@ -49,8 +49,8 @@ function addDemoGraphic1(graphicLayer) {
     ],
     style: {
       diffHeight: 300, // 井的深度
-      image: "https://data.mars3d.cn/img/textures/poly-stone.jpg",
-      imageBottom: "https://data.mars3d.cn/img/textures/poly-soil.jpg",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-stone.jpg",
+      imageBottom: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-soil.jpg",
       label: {
         text: "欢迎使用Mars3D平台",
         font_size: 18,
@@ -134,9 +134,9 @@ function addDemoGraphic2(graphicLayer) {
     ],
     style: {
       diffHeight: 200, // 井的深度
-      image: "https://data.mars3d.cn/img/textures/mining.jpg",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/textures/mining.jpg",
       repeatX: 1, // 贴图X方向重复次数
-      imageBottom: "https://data.mars3d.cn/img/textures/poly-soil.jpg",
+      imageBottom: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-soil.jpg",
       splitNum: 50 // 井边界插值数
     },
     attr: { remark: "示例2" }
@@ -157,8 +157,8 @@ function addDemoGraphic3(graphicLayer) {
     ],
     style: {
       diffHeight: 200, // 井的深度
-      image: "https://data.mars3d.cn/img/textures/poly-stone.jpg",
-      imageBottom: "https://data.mars3d.cn/img/textures/poly-sand.jpg",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-stone.jpg",
+      imageBottom: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-sand.jpg",
       splitNum: 50 // 井边界插值数
     },
     attr: { remark: "示例3" }
@@ -190,8 +190,8 @@ export function addRandomGraphicByCount(count) {
       positions: [pt1, pt2, pt3, pt4, pt5],
       style: {
         diffHeight: radius * 0.5, // 井的深度
-        image: "https://data.mars3d.cn/img/textures/poly-stone.jpg",
-        imageBottom: "https://data.mars3d.cn/img/textures/poly-soil.jpg"
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-stone.jpg",
+        imageBottom: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-soil.jpg"
       },
       attr: { index }
     })
@@ -208,8 +208,8 @@ export async function startDrawGraphic(height) {
     type: "pit",
     style: {
       diffHeight: height || 50, // 井的深度
-      image: "https://data.mars3d.cn/img/textures/poly-stone.jpg",
-      imageBottom: "https://data.mars3d.cn/img/textures/poly-soil.jpg",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-stone.jpg",
+      imageBottom: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-soil.jpg",
       splitNum: 50 // 井边界插值数
     }
   })

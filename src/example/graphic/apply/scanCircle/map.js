@@ -17,7 +17,7 @@ export function onMounted(mapInstance) {
 
   const tiles3dLayer = new mars3d.layer.TilesetLayer({
     name: "上海市建筑物",
-    url: "https://data.mars3d.cn/3dtiles/jzw-shanghai/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/jzw-shanghai/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     maximumScreenSpaceError: 8,
     marsJzwStyle: true,
     style: {
@@ -108,7 +108,7 @@ function addDemoGraphic4(graphicLayer) {
       radius: 700.0,
       materialType: mars3d.MaterialType.Image2,
       materialOptions: {
-        image: "https://data.mars3d.cn/img/textures/circle-scan.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/circle-scan.png",
         noWhite: false,
         color: "#00ff00"
       },
@@ -133,7 +133,7 @@ function addDemoGraphic5(graphicLayer) {
       radius: 700.0,
       materialType: mars3d.MaterialType.Image2,
       materialOptions: {
-        image: "https://data.mars3d.cn/img/textures/circle-two.png"
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/circle-two.png"
         // color: "#5fc4ee"
       },
       // 扫描的实现

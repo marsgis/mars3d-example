@@ -15,7 +15,7 @@ export function onMounted(mapInstance) {
   map = mapInstance // 记录map
 
   // 方式2：在创建地球后按需调用addControl添加(直接new对应type类型的控件)
-  // const imgDivString = '<img src="https://data.mars3d.cn/img/control/homeButton.svg" alt="">'
+  // const imgDivString = '<img src="https://server.mars3d.cn/mars3d-server/file/image/control/homeButton.svg" alt="">'
   const compass = new mars3d.control.Compass({
     top: "10px",
     left: "5px"

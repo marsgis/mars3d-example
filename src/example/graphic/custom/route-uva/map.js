@@ -48,7 +48,7 @@ export function onUnmounted() {
 
 // 取数据方法只是用于当前示例模拟实时数据，真实项目直接取数据调用addRoute方法
 async function loadRouteDemoData() {
-  const arrPnts = await mars3d.Util.fetchJson({ url: "https://data.mars3d.cn/file/apidemo/uav-route.json" })
+  const arrPnts = await mars3d.Util.fetchJson({ url: "https://server.mars3d.cn/mars3d-server/file/vector/apidata/uav-route.json" })
 
   // 为了播放动画，修改当前时间回退1秒，因为数据永远是当前时间之前的
   const date = new Date(arrPnts[0].time)
@@ -79,7 +79,7 @@ function addRoute(item) {
     route = new mars3d.graphic.Route({
       id: graphicId,
       model: {
-        url: "https://data.mars3d.cn/gltf/mars/dajiang/dajiang.gltf",
+        url: "https://server.mars3d.cn/mars3d-server/model/aircraft/multirotordrone.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
         scale: 1,
         minimumPixelSize: 100,
         pitch: 0 // 固定角度

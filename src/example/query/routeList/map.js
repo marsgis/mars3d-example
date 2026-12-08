@@ -96,7 +96,7 @@ export function startPoint() {
     .startDraw({
       type: "billboard",
       style: {
-        image: "https://data.mars3d.cn/img/marker/route-start.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/marker/route-start.png",
         horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
         verticalOrigin: Cesium.VerticalOrigin.BOTTOM
       }
@@ -231,7 +231,7 @@ function addEndPointEntity(arr) {
     const graphic = new mars3d.graphic.BillboardEntity({
       position: Cesium.Cartesian3.fromDegrees(item.lng, item.lat),
       style: {
-        image: "https://data.mars3d.cn/img/marker/route-end.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/marker/route-end.png",
         scale: 1,
         clampToGround: true, // 贴地
         label: {
@@ -267,7 +267,7 @@ export function centerAtRoute(id) {
   graphic.entityGraphic.width = 5
   graphic.entityGraphic.material = mars3d.MaterialUtil.createMaterialProperty(mars3d.MaterialType.LineFlow, {
     color: Cesium.Color.CHARTREUSE,
-    image: "https://data.mars3d.cn/img/textures/line-color-yellow.png",
+    image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-color-yellow.png",
     speed: 20
   })
 

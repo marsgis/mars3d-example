@@ -11,17 +11,17 @@ export const mapOptions = {
   basemaps: [
     // {
     //   name: "TMS影像地图",
-    //   icon: "https://data.mars3d.cn/img/thumbnail/basemap/tdt_img.png",
+    //   icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/tdt_img.png",
     //   type: "tms", // tms类型
-    //   url: "https://data.mars3d.cn/tile/tms",
+    //   url: "https://server.mars3d.cn/mars3d-server/tms/china/dizhi/{z}/{x}/{y}?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     //   show: false
     // },
     // {
     //   name: "TMS影像地图2",
-    //   icon: "https://data.mars3d.cn/img/thumbnail/basemap/tdt_img.png",
+    //   icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/tdt_img.png",
     //   type: "xyz", // xyz类型+tms参数
     //   tms: true,
-    //   url: "https://data.mars3d.cn/tile/tms/{z}/{x}/{y}.png"
+    //   url: "https://server.mars3d.cn/mars3d-server/tms/china/dizhi/{z}/{x}/{y}?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
     // }
   ]
 }
@@ -46,7 +46,7 @@ export function addTileLayer() {
   // 方式2：在创建地球后调用addLayer添加图层(直接new对应type类型的图层类)
   tileLayer = new mars3d.layer.TmsLayer({
     name: "TMS瓦片",
-    url: "https://data.mars3d.cn/tile/tms"
+    url: "https://server.mars3d.cn/mars3d-server/tms/china/dizhi/{z}/{x}/{y}?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
   })
   map.addLayer(tileLayer)
 }

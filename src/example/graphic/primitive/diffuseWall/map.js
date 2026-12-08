@@ -18,7 +18,7 @@ export function onMounted(mapInstance) {
 
   const tiles3dLayer = new mars3d.layer.TilesetLayer({
     name: "上海市建筑物",
-    url: "https://data.mars3d.cn/3dtiles/jzw-shanghai/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/jzw-shanghai/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     maximumScreenSpaceError: 8,
     marsJzwStyle: true,
     style: {

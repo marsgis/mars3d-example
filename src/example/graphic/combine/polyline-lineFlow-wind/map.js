@@ -26,7 +26,7 @@ export function onMounted(mapInstance) {
   bindLayerPopup() // 在图层上绑定popup,对所有加到这个图层的矢量数据都生效
 
   // 加载气象
-  mars3d.Util.fetchJson({ url: "https://data.mars3d.cn/file/apidemo/windpoint.json" })
+  mars3d.Util.fetchJson({ url: "https://server.mars3d.cn/mars3d-server/file/vector/apidata/windpoint.json" })
     .then(function (res) {
       showWindLine(res.data)
     })
@@ -60,7 +60,7 @@ function showWindLine(arr) {
         width: 8,
         materialType: mars3d.MaterialType.LineFlow,
         materialOptions: {
-          image: "https://data.mars3d.cn/img/textures/line-arrow-right.png",
+          image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-arrow-right.png",
           color: "#00ff00",
           speed: 30
         }
@@ -83,7 +83,7 @@ function showWindLine(arr) {
   map.addLayer(graphicLayer)
 
   let lineMaterial = mars3d.MaterialUtil.createMaterial(mars3d.MaterialType.LineFlow, {
-    image: "https://data.mars3d.cn/img/textures/line-arrow-right.png",
+    image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-arrow-right.png",
     color: "#00ff00",
     speed: 30
   })

@@ -23,7 +23,7 @@ export const mapOptions = {
   basemaps: [
     {
       name: "天地图影像(EPSG:3857)",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/tdt_img.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/tdt_img.png",
       type: "tdt",
       layer: "img_d",
       key: mars3d.Token.tiandituArr,
@@ -32,7 +32,7 @@ export const mapOptions = {
     },
     {
       name: "天地图电子(EPSG:3857)",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/tdt_vec.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/tdt_vec.png",
       type: "group",
       layers: [
         { name: "底图", type: "tdt", layer: "vec_d", key: mars3d.Token.tiandituArr },
@@ -42,7 +42,7 @@ export const mapOptions = {
     },
     {
       name: "天地图地形(EPSG:3857)",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/tdt_ter.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/tdt_ter.png",
       type: "group",
       layers: [
         { name: "底图", type: "tdt", layer: "ter_d", key: mars3d.Token.tiandituArr },
@@ -60,7 +60,7 @@ export const mapOptions = {
     },
     {
       name: "天地图影像(EPSG:4326)",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/tdt_img.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/tdt_img.png",
       type: "group",
       layers: [
         {
@@ -82,7 +82,7 @@ export const mapOptions = {
     },
     {
       name: "天地图电子(EPSG:4326)",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/tdt_vec.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/tdt_vec.png",
       type: "group",
       layers: [
         {
@@ -104,7 +104,7 @@ export const mapOptions = {
     },
     {
       name: "天地图地形(EPSG:4326)",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/tdt_ter.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/tdt_ter.png",
       type: "group",
       layers: [
         {
@@ -127,7 +127,7 @@ export const mapOptions = {
 
     {
       name: "天地图影像(英文)",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/tdt_img.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/tdt_img.png",
       type: "group",
       layers: [
         { name: "底图", type: "tdt", layer: "img_d", key: mars3d.Token.tiandituArr },
@@ -137,7 +137,7 @@ export const mapOptions = {
     },
     {
       name: "天地图电子(英文)",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/tdt_vec.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/tdt_vec.png",
       type: "group",
       layers: [
         { name: "底图", type: "tdt", layer: "vec_d", key: mars3d.Token.tiandituArr },

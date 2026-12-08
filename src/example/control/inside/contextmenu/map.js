@@ -33,7 +33,7 @@ export function onMounted(mapInstance) {
   // 为了演示图层上绑定方式
   graphicLayer = new mars3d.layer.GeoJsonLayer({
     name: "标绘示例数据",
-    url: "https://data.mars3d.cn/file/geojson/mars3d-draw.json"
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/graphic/mars3d-draw.json"
   })
   map.addLayer(graphicLayer)
 
@@ -134,7 +134,7 @@ export function bindMapDemo() {
     },
     {
       text: "开启深度监测",
-      icon: "https://data.mars3d.cn/img/marker/square.png", // 支持base64或url图片
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/marker/square.png", // 支持base64或url图片
       show: function () {
         return !map.scene.globe.depthTestAgainstTerrain
       },

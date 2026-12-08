@@ -29,7 +29,7 @@ export function onMounted(mapInstance) {
   // 加个模型
   const tiles3dLayer = new mars3d.layer.TilesetLayer({
     name: "地下管网",
-    url: "https://data.mars3d.cn/3dtiles/max-piping/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/max-piping/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     position: { lng: 117.215457, lat: 31.843363, alt: -3.6 },
     rotation: { z: 336.7 },
     maximumScreenSpaceError: 2,
@@ -99,8 +99,8 @@ export function terrainClips(heightVal) {
   terrainPlanClip = new mars3d.thing.TerrainClip({
     exact: true,
     stylePit: {
-      image: "https://data.mars3d.cn/img/textures/poly-stone.jpg",
-      imageBottom: "https://data.mars3d.cn/img/textures/poly-soil.jpg",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-stone.jpg",
+      imageBottom: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-soil.jpg",
       diffHeight: heightVal, // 高度
       splitNum: 50 // 井边界插值数
     }

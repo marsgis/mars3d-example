@@ -13,7 +13,7 @@ export const mapOptions = {
   //   {
   //     name: "高程点",
   //     type: "geojson_shp",
-  //     url: "http://data.mars3d.cn/file/shp/yuexi_point.zip",
+  //     url: "https://server.mars3d.cn/mars3d-server/file/archive/shp/yuexi_point.zip",
   //     symbol: {
   //       type: "pointP",
   //       merge: true,
@@ -60,7 +60,7 @@ export function shoXZM() {
   removeLayer()
 
   graphicLayer = new Shp2JsonLayer({
-    url: "http://data.mars3d.cn/file/shp/hefei_xz.zip",
+    url: "https://server.mars3d.cn/mars3d-server/file/archive/shp/hefei_xz.zip",
     encoding: "utf-8",
     simplify: { tolerance: 0.0001 },
     symbol: {
@@ -107,7 +107,7 @@ export function shoGCD() {
   removeLayer()
 
   graphicLayer = new Shp2JsonLayer({
-    url: "http://data.mars3d.cn/file/shp/yuexi_point.zip",
+    url: "https://server.mars3d.cn/mars3d-server/file/archive/shp/yuexi_point.zip",
     symbol: {
       type: "pointP",
       merge: true,

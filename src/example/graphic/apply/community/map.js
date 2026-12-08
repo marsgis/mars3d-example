@@ -28,7 +28,7 @@ export function onUnmounted() {
 function addTilesetLayer() {
   const tiles3dLayer = new mars3d.layer.TilesetLayer({
     name: "合肥市建筑物",
-    url: "https://data.mars3d.cn/3dtiles/jzw-hefei/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/jzw-hefei/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     maximumScreenSpaceError: 1,
     marsJzwStyle: true, // 打开建筑物特效（内置Shader代码）
     style: {
@@ -55,7 +55,7 @@ function addGraphics() {
   const graphicLayer = new mars3d.layer.GraphicLayer()
   map.addLayer(graphicLayer)
 
-  mars3d.Util.fetchJson({ url: "https://data.mars3d.cn/file/geojson/hefei-shequ.json" })
+  mars3d.Util.fetchJson({ url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/hefei-shequ.json" })
     .then(function (geojson) {
       const arr = mars3d.Util.geoJsonToGraphics(geojson) // 解析geojson
 

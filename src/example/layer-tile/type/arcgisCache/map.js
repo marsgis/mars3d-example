@@ -11,9 +11,9 @@ export const mapOptions = {
   basemaps: [
     {
       name: "ArcGIS影像",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/arcgis_img.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/arcgis_img.png",
       type: "arcgis_cache",
-      url: "https://data.mars3d.cn/arcgis_cache/googleVec/_alllayers/{z}/{y}/{x}.jpg",
+      url: "https://server.mars3d.cn/mars3d-server/file/image/arcgis-cache/googleVec/_alllayers/{z}/{y}/{x}.jpg",
       upperCase: true, // 标识图片名称是否大写
       minimumLevel: 0,
       maximumLevel: 4,
@@ -41,7 +41,7 @@ export function addTileLayer() {
 
   // 方式2：在创建地球后调用addLayer添加图层(直接new对应type类型的图层类)
   tileLayer = new mars3d.layer.ArcGisCacheLayer({
-    url: "https://data.mars3d.cn/arcgis_cache/hfgh/_alllayers/{z}/{y}/{x}.png",
+    url: "https://server.mars3d.cn/mars3d-server/file/image/arcgis-cache/hfgh/_alllayers/{z}/{y}/{x}.png",
     upperCase: false,
     minimumLevel: 1,
     minimumTerrainLevel: 1,

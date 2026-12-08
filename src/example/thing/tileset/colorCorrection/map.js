@@ -19,7 +19,7 @@ export function onMounted(mapInstance) {
   map = mapInstance // 记录map
 
   tiles3dLayer = new mars3d.layer.TilesetLayer({
-    url: "https://data.mars3d.cn/3dtiles/qx-simiao/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/qx-simiao/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     position: { alt: 38.8 },
     maximumScreenSpaceError: 1,
     cullWithChildrenBounds: false,

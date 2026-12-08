@@ -19,7 +19,7 @@ export function onMounted(mapInstance) {
   const tilesetLayer = new mars3d.layer.TilesetLayer({
     name: "合肥天鹅湖",
     type: "3dtiles",
-    url: "https://data.mars3d.cn/3dtiles/qx-teh/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/qx-teh/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     position: { lng: 117.218434, lat: 31.81807, alt: 163 },
     maximumScreenSpaceError: 16,
     maxMemory: 2048, // 最大缓存内存大小(MB)
@@ -54,7 +54,7 @@ function addDemoGraphic1() {
       [117.214681, 31.81402, 32.97]
     ],
     style: {
-      normalMap: "https://data.mars3d.cn/img/textures/waterNormals.jpg", // 水正常扰动的法线图
+      normalMap: "https://server.mars3d.cn/mars3d-server/file/image/textures/waterNormals.jpg", // 水正常扰动的法线图
       ripple: 100,
       reflectivity: 0.8,
       farDistance: 10000 // 指定相机距离超过指定距离时，不进行反射(考虑效率增加的)
@@ -87,7 +87,7 @@ export function addRandomGraphicByCount(count) {
     const graphic = new mars3d.graphic.ReflectionWater({
       positions: [pt1, pt2, pt3, pt4, pt5],
       style: {
-        normalMap: "https://data.mars3d.cn/img/textures/waterNormals.jpg", // 水正常扰动的法线图
+        normalMap: "https://server.mars3d.cn/mars3d-server/file/image/textures/waterNormals.jpg", // 水正常扰动的法线图
         ripple: 100,
         reflectivity: 0.8
       },
@@ -107,7 +107,7 @@ export async function startDrawGraphic() {
   const graphic = await graphicLayer.startDraw({
     type: "reflectionWater",
     style: {
-      normalMap: "https://data.mars3d.cn/img/textures/waterNormals.jpg", // 水正常扰动的法线图
+      normalMap: "https://server.mars3d.cn/mars3d-server/file/image/textures/waterNormals.jpg", // 水正常扰动的法线图
       ripple: 100,
       reflectivity: 0.9
     }

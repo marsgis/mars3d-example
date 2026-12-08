@@ -19,7 +19,7 @@ export function onMounted(mapInstance) {
   // 显示边界
   const geoJsonLayer = new mars3d.layer.GeoJsonLayer({
     name: "南京市",
-    url: "https://data.mars3d.cn/file/geojson/areas/320100_full.json",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/areas/320100_full.json",
     symbol: {
       type: "wall",
       styleOptions: {
@@ -28,7 +28,7 @@ export function onMounted(mapInstance) {
         materialType: mars3d.MaterialType.LineFlow,
         materialOptions: {
           speed: 10, // 速度
-          image: "https://data.mars3d.cn/img/textures/fence.png", // 图片
+          image: "https://server.mars3d.cn/mars3d-server/file/image/textures/fence.png", // 图片
           repeatX: 1, // 重复数量
           axisY: true, // 竖直方向
           color: "#00ffff", // 颜色
@@ -75,7 +75,7 @@ export function onUnmounted() {
 // 显示高校点
 function addDemoGraphic1() {
   const pointColorArr = ["#f33349", "#f79a2c", "#f2fa19", "#95e40c", "#1ffee6"]
-  mars3d.Util.fetchJson({ url: "https://data.mars3d.cn/file/apidemo/gaoxiao.json" })
+  mars3d.Util.fetchJson({ url: "https://server.mars3d.cn/mars3d-server/file/vector/apidata/gaoxiao.json" })
     .then(function (arr) {
       for (let i = 0, len = arr.length; i < len; i++) {
         const item = arr[i]
@@ -114,7 +114,7 @@ function addDemoGraphic1() {
 // BusineDataLayer 业务数据(通过API接口获取)图层
 // function addDemoGraphic2() {
 //   const dataLayer = new mars3d.layer.BusineDataLayer({
-//     url: "https://data.mars3d.cn/file/apidemo/gaoxiao.json",
+//     url: "https://server.mars3d.cn/mars3d-server/file/vector/apidata/gaoxiao.json",
 //     symbol: {
 //       type: "divLightPoint",
 //       styleOptions: {

@@ -27,7 +27,7 @@
     <div class="canvas-container">
       <canvas class="drawCanvas" width="300" height="170" id="drawVideo">不支持canvas</canvas>
       <video muted class="video_test" autoplay loop width="300" height="170" id="videotest"
-        src="https://data.mars3d.cn/file/video/lukou.mp4"></video>
+        src="https://server.mars3d.cn/mars3d-server/file/video/lukou.mp4"></video>
     </div>
   </mars-dialog>
 </template>

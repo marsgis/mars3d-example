@@ -35,13 +35,13 @@ function initMap() {
       contextmenu: { hasDefault: true } // 右键菜单
     },
     terrain: {
-      url: "https://data.mars3d.cn/terrain",
+      url: "https://server.mars3d.cn/mars3d-server/terrain/dem12/?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       show: true
     },
     basemaps: [
       {
         name: "天地图影像",
-        icon: "https://data.mars3d.cn/img/thumbnail/basemap/tdt_img.png",
+        icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/tdt_img.png",
         type: "tdt",
         layer: "img_d",
         show: true

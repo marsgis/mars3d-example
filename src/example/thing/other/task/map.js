@@ -29,7 +29,7 @@ export function onMounted(mapInstance) {
   // 演示数据
   const graphicLayer = new mars3d.layer.GeoJsonLayer({
     id: "20241101",
-    url: "https://data.mars3d.cn/file/geojson/mars3d-draw.json",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/graphic/mars3d-draw.json",
     popup: "all"
   })
   map.addLayer(graphicLayer)
@@ -96,7 +96,7 @@ export function onMounted(mapInstance) {
             type: "billboardP",
             position: [117.171218, 31.841133, 253.6],
             style: {
-              image: "https://data.mars3d.cn/img/marker/mark-blue.png",
+              image: "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-blue.png",
               horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
               verticalOrigin: Cesium.VerticalOrigin.BOTTOM
             },
@@ -155,7 +155,7 @@ export function onMounted(mapInstance) {
             clampToGround: true
           },
           model: {
-            url: "https://data.mars3d.cn/gltf/mars/man/walk.gltf",
+            url: "https://server.mars3d.cn/mars3d-server/model/people/pedestrian.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
             scale: 5,
             minimumPixelSize: 50,
             clampToGround: true

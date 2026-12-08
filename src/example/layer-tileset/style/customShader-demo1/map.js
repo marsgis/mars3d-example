@@ -24,21 +24,21 @@ export function onMounted(mapInstance) {
   // 白膜建筑
   tiles3dLayer = new mars3d.layer.TilesetLayer({
     name: "上海市建筑物",
-    url: "https://data.mars3d.cn/3dtiles/jzw-shanghai/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/jzw-shanghai/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     maximumScreenSpaceError: 1,
     popup: "all",
     customShader: new Cesium.CustomShader({
       uniforms: {
         u_envTexture: {
           value: new Cesium.TextureUniform({
-            url: "https://data.mars3d.cn/img/textures/buildings-kj.jpg"
+            url: "https://server.mars3d.cn/mars3d-server/file/image/textures/buildings-kj.jpg"
           }),
           type: Cesium.UniformType.SAMPLER_2D
         },
         u_build1: {
           type: Cesium.UniformType.SAMPLER_2D,
           value: new Cesium.TextureUniform({
-            url: "https://data.mars3d.cn/img/textures/buildings-colors.png"
+            url: "https://server.mars3d.cn/mars3d-server/file/image/textures/buildings-colors.png"
           })
         },
         u_lerp: {
@@ -176,7 +176,7 @@ export function onMounted(mapInstance) {
   // 白膜建筑线框渲染
   tiles3dLayerOutline = new mars3d.layer.TilesetLayer({
     name: "上海市建筑物",
-    url: "https://data.mars3d.cn/3dtiles/jzw-shanghai/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/jzw-shanghai/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     maximumScreenSpaceError: 1,
     debugWireframe: true,
     enableDebugWireframe: true,

@@ -61,7 +61,7 @@ function addRockets() {
   graphic = new mars3d.graphic.ModelPrimitive({
     position: [113.693, 31.243, 220000],
     style: {
-      url: "https://data.mars3d.cn/gltf/sample/launchvehicle/launchvehicle.glb",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/launchvehicle.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 20,
       minimumPixelSize: 128,
       heading: 0,

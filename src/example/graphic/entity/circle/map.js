@@ -234,7 +234,7 @@ function addDemoGraphic5(graphicLayer) {
       // 扫描材质
       materialType: mars3d.MaterialType.Image2,
       materialOptions: {
-        image: "https://data.mars3d.cn/img/textures/circle-scan.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/circle-scan.png",
         noWhite: false,
         color: "#5fc4ee"
       },
@@ -258,7 +258,7 @@ function addDemoGraphic6(graphicLayer) {
       // 扫描材质
       materialType: mars3d.MaterialType.Image2,
       materialOptions: {
-        image: "https://data.mars3d.cn/img/textures/circle-two.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/circle-two.png",
         color: "#00ffff"
       },
       stRotation: new Cesium.CallbackProperty(function (e) {
@@ -293,7 +293,7 @@ function addDemoGraphic7(graphicLayer) {
       // 扫描材质
       materialType: mars3d.MaterialType.Image2,
       materialOptions: {
-        image: "https://data.mars3d.cn/img/textures/poly-hexa.png"
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-hexa.png"
       }
     },
     attr: { remark: "示例7" }
@@ -574,7 +574,7 @@ function addDemoGraphic12(graphicLayer) {
         }
         // materialType: mars3d.MaterialType.Image2,
         // materialOptions: {
-        //   image: "https://data.mars3d.cn/img/textures/line-air.svg",
+        //   image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-air.svg",
         //   repeat: new mars3d.Cesium.Cartesian2(500, 1)
         // }
       }

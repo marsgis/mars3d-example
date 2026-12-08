@@ -98,8 +98,8 @@ function addDemoGraphic2(graphicLayer) {
       [117.183832, 31.814237, 38.76]
     ],
     style: {
-      image: "https://data.mars3d.cn/img/textures/poly-soil.jpg",
-      // image: "https://data.mars3d.cn/img/map/gugong.jpg",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-soil.jpg",
+      // image: "https://server.mars3d.cn/mars3d-server/file/image/map/gugong.jpg",
       vertexFormat: Cesium.MaterialAppearance.MaterialSupport.TEXTURED.vertexFormat,
       textureCoordinates: {
         positions: [new Cesium.Cartesian2(0, 1), new Cesium.Cartesian2(0, 0), new Cesium.Cartesian2(0.5, 0), new Cesium.Cartesian2(0.5, 1)] // 矩形平铺
@@ -134,7 +134,7 @@ function addDemoGraphic3(graphicLayer) {
     style: {
       materialType: mars3d.MaterialType.Water,
       materialOptions: {
-        normalMap: "https://data.mars3d.cn/img/textures/waterNormals.jpg", // 水正常扰动的法线图
+        normalMap: "https://server.mars3d.cn/mars3d-server/file/image/textures/waterNormals.jpg", // 水正常扰动的法线图
         frequency: 1000.0, // 控制波数的数字。
         animationSpeed: 0.01, // 控制水的动画速度的数字。
         amplitude: 10, // 控制水波振幅的数字。
@@ -366,7 +366,7 @@ function addDemoGraphic11(graphicLayer) {
     style: {
       materialType: mars3d.MaterialType.WaterLight,
       materialOptions: {
-        specularMap: "https://data.mars3d.cn/img/textures/poly-stone.jpg",
+        specularMap: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-stone.jpg",
         alpha: 0.6
       },
       clampToGround: true

@@ -45,13 +45,13 @@
       "position": "left-bottom"
     },
     "homeButton": {
-      "icon": "https://data.mars3d.cn/img/control/homeButton.svg"
+      "icon": "https://server.mars3d.cn/mars3d-server/file/image/control/homeButton.svg"
     },
     "fullscreenButton": {
-      "icon": "https://data.mars3d.cn/img/control/fullscreenButton.svg"
+      "icon": "https://server.mars3d.cn/mars3d-server/file/image/control/fullscreenButton.svg"
     },
     "navigationHelpButton": {
-      "icon": "https://data.mars3d.cn/img/control/navigationHelpButton.svg"
+      "icon": "https://server.mars3d.cn/mars3d-server/file/image/control/navigationHelpButton.svg"
     },
     "baseLayerPicker": true,
     "sceneModePicker": true,
@@ -68,8 +68,8 @@
     "mouseDownView": true,
     "zoom": {
       "insertBefore": "mars3d-fullscreenButton",
-      "zoomOutIcon": "https://data.mars3d.cn/img/control/zoom-out.svg",
-      "zoomInIcon": "https://data.mars3d.cn/img/control/zoom-in.svg"
+      "zoomOutIcon": "https://server.mars3d.cn/mars3d-server/file/image/control/zoom-out.svg",
+      "zoomInIcon": "https://server.mars3d.cn/mars3d-server/file/image/control/zoom-in.svg"
     },
     "compass": {
       "style": {
@@ -88,16 +88,11 @@
     "locationBar": {
       "crs": "CGCS2000_GK_Zone_3",
       "crsDecimal": 0,
-      "template": "<div>经度:{lng}</div> <div>纬度:{lat}</div> <div class='hide1000'>横{crsx}  纵{crsy}</div> <div>大地高：{alt}米</div> <div class='hide700'>层级：{level}</div><div>方向：{heading}°</div> <div>俯仰角：{pitch}°</div><div class='hide700'>视高：{cameraHeight}米</div><div class='hide700'>帧率：{fps} FPS</div>"
-    }
-  },
-  "method": {
-    "templateValues": {
-      "mars3d_data": "//data.mars3d.cn"
+      "template": "<div>经度:{lng}</div> <div>纬度:{lat}</div> <div class='hide1000'>横{crsx}  纵{crsy}</div> <div>海拔：{alt}米</div> <div class='hide700'>层级：{level}</div><div>方向：{heading}°</div> <div>俯仰角：{pitch}°</div><div class='hide700'>视高：{cameraHeight}米</div><div class='hide700'>帧率：{fps} FPS</div>"
     }
   },
   "terrain": {
-    "url": "https://data.mars3d.cn/terrain",
+    "url": "https://server.mars3d.cn/mars3d-server/terrain/dem12/?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     "show": true
   },
   "basemaps": [
@@ -110,7 +105,7 @@
       "id": 2021,
       "pid": 10,
       "name": "天地图影像",
-      "icon": "https://data.mars3d.cn/img/thumbnail/basemap/tdt_img.png",
+      "icon": "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/tdt_img.png",
       "type": "group",
       "layers": [
         {
@@ -128,7 +123,7 @@
     {
       "pid": 10,
       "name": "天地图电子",
-      "icon": "https://data.mars3d.cn/img/thumbnail/basemap/tdt_vec.png",
+      "icon": "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/tdt_vec.png",
       "type": "group",
       "layers": [
         {
@@ -147,7 +142,7 @@
       "pid": 10,
       "name": "高德影像",
       "type": "group",
-      "icon": "https://data.mars3d.cn/img/thumbnail/basemap/gaode_img.png",
+      "icon": "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/gaode_img.png",
       "layers": [
         {
           "name": "底图",
@@ -166,14 +161,14 @@
       "pid": 10,
       "name": "高德电子",
       "type": "gaode",
-      "icon": "https://data.mars3d.cn/img/thumbnail/basemap/gaode_vec.png",
+      "icon": "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/gaode_vec.png",
       "layer": "vec"
     },
     {
       "pid": 10,
       "name": "百度影像",
       "type": "group",
-      "icon": "https://data.mars3d.cn/img/thumbnail/basemap/bd_img.png",
+      "icon": "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/bd_img.png",
       "layers": [
         {
           "name": "底图",
@@ -190,14 +185,14 @@
     {
       "pid": 10,
       "name": "百度电子",
-      "icon": "https://data.mars3d.cn/img/thumbnail/basemap/bd_vec.png",
+      "icon": "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/bd_vec.png",
       "type": "baidu",
       "layer": "vec"
     },
     {
       "pid": 10,
       "name": "腾讯影像",
-      "icon": "https://data.mars3d.cn/img/thumbnail/basemap/tencent_img.png",
+      "icon": "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/tencent_img.png",
       "type": "group",
       "layers": [
         {
@@ -215,7 +210,7 @@
     {
       "pid": 10,
       "name": "腾讯电子",
-      "icon": "https://data.mars3d.cn/img/thumbnail/basemap/tencent_vec.png",
+      "icon": "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/tencent_vec.png",
       "type": "tencent",
       "layer": "vec"
     },
@@ -223,7 +218,7 @@
       "id": 2017,
       "pid": 10,
       "name": "蓝色底图",
-      "icon": "https://data.mars3d.cn/img/thumbnail/basemap/my_blue.png",
+      "icon": "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/my_blue.png",
       "type": "gaode",
       "layer": "vec",
       "chinaCRS": "GCJ02",
@@ -238,7 +233,7 @@
     {
       "pid": 10,
       "name": "绿色底图",
-      "icon": "https://data.mars3d.cn/img/thumbnail/basemap/my_green.png",
+      "icon": "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/my_green.png",
       "type": "gaode",
       "layer": "vec",
       "chinaCRS": "GCJ02",
@@ -253,7 +248,7 @@
     {
       "pid": 10,
       "name": "黑色底图",
-      "icon": "https://data.mars3d.cn/img/thumbnail/basemap/my_dark.png",
+      "icon": "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/my_dark.png",
       "type": "gaode",
       "layer": "vec",
       "chinaCRS": "GCJ02",
@@ -269,7 +264,7 @@
     {
       "pid": 10,
       "name": "ArcGIS影像",
-      "icon": "https://data.mars3d.cn/img/thumbnail/basemap/arcgis_img.png",
+      "icon": "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/arcgis_img.png",
       "type": "xyz",
       "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
       "enablePickFeatures": false
@@ -277,31 +272,31 @@
     {
       "pid": 10,
       "name": "微软影像",
-      "icon": "https://data.mars3d.cn/img/thumbnail/basemap/bing_img.png",
+      "icon": "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/bing_img.png",
       "type": "bing",
       "layer": "Aerial"
     },
     {
       "pid": 10,
       "name": "离线影像地图 (供参考)",
-      "icon": "https://data.mars3d.cn/img/thumbnail/basemap/google_img.png",
+      "icon": "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/google_img.png",
       "type": "xyz",
-      "url": "{mars3d_data}/tile/img/{z}/{x}/{y}.jpg",
+      "url": "https://server.mars3d.cn/mars3d-server/xyz/img/{z}/{x}/{y}?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       "chinaCRS": "GCJ02",
       "maximumLevel": 13
     },
     {
       "pid": 10,
       "name": "单张图片",
-      "icon": "https://data.mars3d.cn/img/thumbnail/basemap/offline.png",
+      "icon": "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/offline.png",
       "type": "image",
-      "url": "https://data.mars3d.cn/img/map/world/world.jpg"
+      "url": "https://server.mars3d.cn/mars3d-server/file/image/map/world/world.jpg"
     },
     {
       "id": 2023,
       "pid": 10,
       "name": "无底图",
-      "icon": "https://data.mars3d.cn/img/thumbnail/basemap/null.png",
+      "icon": "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/null.png",
       "type": "grid",
       "color": "#ffffff",
       "alpha": 0.03,
@@ -333,7 +328,7 @@
       "layer": "time",
       "minimumTerrainLevel": 4,
       "minimumLevel": 4,
-      "proxy": "//server.mars3d.cn/proxy/",
+      "proxy": "https://server.mars3d.cn/mars3d-server/proxy/",
       "mapSplit": false
     },
     {
@@ -360,7 +355,7 @@
       "type": "terrain",
       "name": "Mars3D地形",
       "terrainType": "xyz",
-      "url": "{mars3d_data}/terrain",
+      "url": "https://server.mars3d.cn/mars3d-server/terrain/dem12/?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       "radio": true
     },
     {
@@ -432,8 +427,8 @@
       "pid": 4020,
       "name": "建筑物面",
       "type": "wms",
-      "url": "//server.mars3d.cn/geoserver/mars/wms",
-      "layers": "mars:hfjzw",
+      "url": "https://server.mars3d.cn/mars3d-server/wms/hefei/jianzhuwu?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
+      "layers": "jianzhuwu",
       "crs": "EPSG:4326",
       "parameters": {
         "transparent": "true",
@@ -465,8 +460,8 @@
       "pid": 4020,
       "name": "规划面",
       "type": "wms",
-      "url": "//server.mars3d.cn/geoserver/mars/wms",
-      "layers": "mars:hfgh",
+      "url": "https://server.mars3d.cn/mars3d-server/wms/hefei/guihua?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
+      "layers": "guihua",
       "crs": "EPSG:4326",
       "parameters": {
         "transparent": "true",
@@ -493,7 +488,7 @@
       "pid": 4030,
       "name": "合肥规划图",
       "type": "arcgis_cache",
-      "url": "{mars3d_data}/arcgis_cache/hfgh/_alllayers/{z}/{y}/{x}.png",
+      "url": "https://server.mars3d.cn/mars3d-server/file/image/arcgis-cache/hfgh/_alllayers/{z}/{y}/{x}.png",
       "minimumLevel": 1,
       "maximumLevel": 17,
       "minimumTerrainLevel": 1,
@@ -539,8 +534,8 @@
       "pid": 4010,
       "type": "arcgis",
       "name": "建筑物",
-      "url": "//server.mars3d.cn/arcgis/rest/services/mars/hefei/MapServer",
-      "layers": "35,36,37,39",
+      "url": "https://server.mars3d.cn/mars3d-server/arcgis/hefei/jianzhuwu/MapServer?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
+      "layers": "0",
       "highlight": {
         "fill": true,
         "color": "#2deaf7",
@@ -558,14 +553,14 @@
         "heading": 0.3,
         "pitch": -78.8
       },
-      "popup": "名称：{NAME}<br />层数：{floor}"
+      "popup": "编号：{gml_id}<br />高度：{height}"
     },
     {
       "id": 401087,
       "pid": 4010,
       "type": "arcgis",
       "name": "规划",
-      "url": "//server.mars3d.cn/arcgis/rest/services/mars/guihua/MapServer",
+      "url": "https://server.mars3d.cn/mars3d-server/arcgis/hefei/guihua/MapServer?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       "highlight": {
         "showTime": 5000,
         "fill": true,
@@ -620,7 +615,7 @@
       "pid": 3030,
       "type": "geojson",
       "name": "平台标绘",
-      "url": "{mars3d_data}/file/geojson/mars3d-draw.json",
+      "url": "https://server.mars3d.cn/mars3d-server/file/vector/graphic/mars3d-draw.json",
       "popup": "{type}{name}",
       "show": false,
       "flyTo": true
@@ -629,7 +624,7 @@
       "pid": 3030,
       "type": "geojson",
       "name": "用地规划",
-      "url": "{mars3d_data}/file/geojson/guihua.json",
+      "url": "https://server.mars3d.cn/mars3d-server/file/vector/geojson/guihua.json",
       "symbol": {
         "styleOptions": {
           "opacity": 0.6,
@@ -721,7 +716,7 @@
       "pid": 3030,
       "type": "geojson",
       "name": "建筑物面",
-      "url": "{mars3d_data}/file/geojson/buildings-demo.json",
+      "url": "https://server.mars3d.cn/mars3d-server/file/vector/geojson/buildings-demo.json",
       "symbol": {
         "styleOptions": {
           "color": "#0d3685",
@@ -730,8 +725,8 @@
         }
       },
       "buildings": {
-        "cloumn": "{floors}",
-        "height": "{flo_height}"
+        "cloumn": "floors",
+        "height": "flo_height"
       },
       "popup": "all",
       "flyTo": true,
@@ -743,7 +738,7 @@
       "pid": 3030,
       "type": "geojson",
       "name": "安徽各市",
-      "url": "{mars3d_data}/file/geojson/areas/340000_full.json",
+      "url": "https://server.mars3d.cn/mars3d-server/file/vector/geojson/areas/340000_full.json",
       "symbol": {
         "type": "polygon",
         "styleOptions": {
@@ -780,7 +775,7 @@
       "pid": 3030,
       "type": "geojson",
       "name": "中国省界",
-      "url": "{mars3d_data}/file/geojson/areas/100000_full.json",
+      "url": "https://server.mars3d.cn/mars3d-server/file/vector/geojson/areas/100000_full.json",
       "symbol": {
         "type": "polylineP",
         "styleOptions": {
@@ -811,62 +806,11 @@
     {
       "pid": 3030,
       "type": "geojson",
-      "name": "西藏垭口",
-      "url": "{mars3d_data}/file/geojson/xizangyakou.json",
-      "symbol": {
-        "styleOptions": {
-          "image": "https://data.mars3d.cn/img/marker/mark-red.png",
-          "scaleByDistance": true,
-          "scaleByDistance_far": 5000000,
-          "scaleByDistance_farValue": 0.5,
-          "scaleByDistance_near": 1000,
-          "scaleByDistance_nearValue": 1,
-          "verticalOrigin": 1,
-          "horizontalOrigin": 0,
-          "clampToGround": true,
-          "label": {
-            "text": "{NAME}",
-            "font_size": 25,
-            "color": "#ffff00",
-            "font_family": "微软雅黑",
-            "outline": true,
-            "outlineColor": "#000000",
-            "pixelOffsetY": -40,
-            "scaleByDistance": true,
-            "scaleByDistance_far": 1000000,
-            "scaleByDistance_farValue": 0.5,
-            "scaleByDistance_near": 1000,
-            "scaleByDistance_nearValue": 1,
-            "distanceDisplayCondition": true,
-            "distanceDisplayCondition_far": 1000000,
-            "distanceDisplayCondition_near": 0,
-            "visibleDepth": true
-          }
-        }
-      },
-      "popup": [
-        {
-          "field": "NAME",
-          "name": "名称"
-        },
-        {
-          "type": "details",
-          "callback": "showPopupDetails",
-          "field": "图片",
-          "className": "mars3d-popup-btn-custom"
-        }
-      ],
-      "show": false,
-      "flyTo": true
-    },
-    {
-      "pid": 3030,
-      "type": "geojson",
       "name": "体育设施点",
-      "url": "{mars3d_data}/file/geojson/hfty-point.json",
+      "url": "https://server.mars3d.cn/mars3d-server/file/vector/geojson/hfty-point.json",
       "symbol": {
         "styleOptions": {
-          "image": "https://data.mars3d.cn/img/marker/mark-red.png",
+          "image": "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-red.png",
           "scale": 1,
           "scaleByDistance": true,
           "scaleByDistance_far": 20000,
@@ -1007,8 +951,8 @@
       "pid": 3070,
       "type": "wfs",
       "name": "建筑物面",
-      "url": "//server.mars3d.cn/geoserver/mars/ows",
-      "layer": "mars:hfjzw",
+      "url": "https://server.mars3d.cn/mars3d-server/wfs/hefei/jianzhuwu?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
+      "layer": "jianzhuwu",
       "parameters": {
         "maxFeatures": 500
       },
@@ -1022,7 +966,7 @@
         }
       },
       "buildings": {
-        "cloumn": "{floor}"
+        "height": "{height}"
       },
       "center": {
         "lat": 31.818396,
@@ -1031,7 +975,7 @@
         "heading": 359.2,
         "pitch": -83.1
       },
-      "popup": "名称：{NAME}<br />层数：{floor}"
+      "popup": "编号：{gml_id}<br />高度：{height}"
     },
     {
       "pid": 3070,
@@ -1046,7 +990,7 @@
       "symbol": {
         "type": "billboardP",
         "styleOptions": {
-          "image": "https://data.mars3d.cn/img/marker/mark-red.png",
+          "image": "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-red.png",
           "scaleByDistance": true,
           "scaleByDistance_far": 20000,
           "scaleByDistance_farValue": 0.6,
@@ -1098,7 +1042,7 @@
       "symbol": {
         "type": "billboardP",
         "styleOptions": {
-          "image": "https://data.mars3d.cn/img/marker/mark-blue.png",
+          "image": "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-blue.png",
           "scaleByDistance": true,
           "scaleByDistance_far": 20000,
           "scaleByDistance_farValue": 0.6,
@@ -1120,13 +1064,13 @@
         "styleField": "address",
         "styleFieldOptions": {
           "AB03": {
-            "image": "https://data.mars3d.cn/img/marker/mark-red.png"
+            "image": "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-red.png"
           },
           "A980": {
-            "image": "https://data.mars3d.cn/img/marker/mark-blue.png"
+            "image": "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-blue.png"
           },
           "A900": {
-            "image": "https://data.mars3d.cn/img/marker/mark-green.png"
+            "image": "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-green.png"
           }
         }
       },
@@ -1179,7 +1123,7 @@
       "pid": 3010,
       "type": "arcgis_wfs",
       "name": "建筑物面",
-      "url": "//server.mars3d.cn/arcgis/rest/services/mars/hefei/MapServer/37",
+      "url": "https://server.mars3d.cn/mars3d-server/arcgis/hefei/jianzhuwu/MapServer/0?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       "minimumLevel": 15,
       "symbol": {
         "styleOptions": {
@@ -1189,7 +1133,7 @@
         }
       },
       "buildings": {
-        "cloumn": "{floor}"
+        "height": "{height}"
       },
       "debuggerTileInfo": false,
       "center": {
@@ -1199,7 +1143,7 @@
         "heading": 0.3,
         "pitch": -78.8
       },
-      "popup": "名称：{NAME}<br />层数：{floor}"
+      "popup": "编号：{gml_id}<br />高度：{height}"
     },
     {
       "id": 3060,
@@ -1212,7 +1156,7 @@
       "pid": 3060,
       "type": "czml",
       "name": "汽车",
-      "url": "{mars3d_data}/file/czml/car.czml",
+      "url": "https://server.mars3d.cn/mars3d-server/file/vector/czml/car.czml",
       "center": {
         "lat": 40.894745,
         "lng": 121.920252,
@@ -1228,47 +1172,10 @@
       "pid": 3060,
       "type": "czml",
       "name": "卫星轨道",
-      "url": "{mars3d_data}/file/czml/satellite-simple.czml",
+      "url": "https://server.mars3d.cn/mars3d-server/file/vector/czml/satellite.czml",
       "popup": "all",
       "radio": true,
       "flyTo": true
-    },
-    {
-      "id": 3050,
-      "pid": 30,
-      "name": "KML数据",
-      "type": "group"
-    },
-    {
-      "pid": 3050,
-      "type": "kml",
-      "name": "海上安全警告",
-      "url": "{mars3d_data}/file/kml/NAVWARN.kmz",
-      "popup": "all"
-    },
-    {
-      "pid": 3050,
-      "type": "kml",
-      "name": "国境线",
-      "url": "{mars3d_data}/file/kml/countryboundary.kml",
-      "symbol": {
-        "styleOptions": {
-          "color": "#FED976",
-          "width": 2
-        }
-      }
-    },
-    {
-      "pid": 3050,
-      "type": "kml",
-      "name": "省界线",
-      "url": "{mars3d_data}/file/kml/province.kml",
-      "symbol": {
-        "styleOptions": {
-          "color": "#00FF00",
-          "width": 2
-        }
-      }
     },
     {
       "id": 20,
@@ -1294,7 +1201,7 @@
             39.87
           ],
           "style": {
-            "url": "https://data.mars3d.cn/gltf/mars/fengche.gltf",
+            "url": "https://server.mars3d.cn/mars3d-server/model/energy/windturbine.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
             "scale": 50,
             "heading": -93
           }
@@ -1322,7 +1229,7 @@
             35.03
           ],
           "style": {
-            "url": "https://data.mars3d.cn/gltf/mars/jingche/jingche.gltf",
+            "url": "https://server.mars3d.cn/mars3d-server/model/vehicle/policecar.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
             "scale": 2,
             "heading": -95,
             "clampToGround": true
@@ -1348,7 +1255,7 @@
       "pid": 2040,
       "type": "tileset",
       "name": "合肥市区",
-      "url": "{mars3d_data}/3dtiles/jzw-hefei/tileset.json",
+      "url": "https://server.mars3d.cn/mars3d-server/tileset/jzw-hefei/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       "maximumScreenSpaceError": 1,
       "maxMemory": 1024,
       "style": {
@@ -1393,7 +1300,7 @@
       "pid": 2040,
       "type": "tileset",
       "name": "合肥市区-带贴图",
-      "url": "{mars3d_data}/3dtiles/jzw-hefei-cz/tileset.json",
+      "url": "https://server.mars3d.cn/mars3d-server/tileset/jzw-hefei-cz/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       "maximumScreenSpaceError": 1,
       "maxMemory": 1024,
       "marsJzwStyle": true,
@@ -1429,7 +1336,7 @@
       "pid": 2040,
       "type": "tileset",
       "name": "上海市区",
-      "url": "{mars3d_data}/3dtiles/jzw-shanghai/tileset.json",
+      "url": "https://server.mars3d.cn/mars3d-server/tileset/jzw-shanghai/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       "maximumScreenSpaceError": 4,
       "maxMemory": 2048,
       "style": {
@@ -1499,7 +1406,7 @@
       "pid": 2050,
       "type": "tileset",
       "name": "高压线塔杆",
-      "url": "{mars3d_data}/3dtiles/pnts-ganta/tileset.json",
+      "url": "https://server.mars3d.cn/mars3d-server/tileset/pnts-ganta/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       "maximumScreenSpaceError": 1,
       "position": {
         "alt": 31
@@ -1558,7 +1465,7 @@
       "pid": 2060,
       "type": "tileset",
       "name": "大学教学楼",
-      "url": "{mars3d_data}/3dtiles/bim-daxue/tileset.json",
+      "url": "https://server.mars3d.cn/mars3d-server/tileset/bim-daxue/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       "position": {
         "lng": 117.251229,
         "lat": 31.844015,
@@ -1579,39 +1486,11 @@
       }
     },
     {
-      "pid": 2060,
-      "type": "tileset",
-      "name": "轻轨地铁站",
-      "url": "{mars3d_data}/3dtiles/bim-ditiezhan/tileset.json",
-      "position": {
-        "lng": 117.203994,
-        "lat": 31.857999,
-        "alt": 28.9
-      },
-      "rotation": {
-        "z": 168.1
-      },
-      "maxMemory": 2048,
-      "highlight": {
-        "type": "click",
-        "color": "#00FF00"
-      },
-      "popup": "all",
-      "scenetree": "scenetree.json",
-      "center": {
-        "lat": 31.856125,
-        "lng": 117.204513,
-        "alt": 155,
-        "heading": 350,
-        "pitch": -31
-      }
-    },
-    {
       "id": 206012,
       "pid": 2060,
       "type": "tileset",
       "name": "桥梁",
-      "url": "{mars3d_data}/3dtiles/bim-qiaoliang/tileset.json",
+      "url": "https://server.mars3d.cn/mars3d-server/tileset/bim-qiaoliang/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       "position": {
         "lng": 117.096906,
         "lat": 31.851564,
@@ -1654,7 +1533,7 @@
       "pid": 2020,
       "type": "tileset",
       "name": "地下管网",
-      "url": "{mars3d_data}/3dtiles/max-piping/tileset.json",
+      "url": "https://server.mars3d.cn/mars3d-server/tileset/max-piping/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       "position": {
         "lng": 117.215457,
         "lat": 31.843363,
@@ -1683,7 +1562,7 @@
       "pid": 2020,
       "type": "tileset",
       "name": "石化工厂",
-      "url": "{mars3d_data}/3dtiles/max-shihua/tileset.json",
+      "url": "https://server.mars3d.cn/mars3d-server/tileset/max-shihua/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       "position": {
         "lng": 117.077158,
         "lat": 31.659116,
@@ -1732,7 +1611,7 @@
             16
           ],
           "style": {
-            "url": "https://data.mars3d.cn/gltf/mars/zhamen.glb",
+            "url": "https://server.mars3d.cn/mars3d-server/model/ship/sluicegate.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
             "heading": 105
           }
         }
@@ -1750,7 +1629,7 @@
       "pid": 202030,
       "type": "tileset",
       "name": "整体",
-      "url": "{mars3d_data}/3dtiles/max-fsdzm/tileset.json",
+      "url": "https://server.mars3d.cn/mars3d-server/tileset/max-fsdzm/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       "position": {
         "alt": 15.2
       },
@@ -1773,7 +1652,7 @@
       "pid": 2030,
       "type": "tileset",
       "name": "大雁塔",
-      "url": "{mars3d_data}/3dtiles/qx-dyt/tileset.json",
+      "url": "https://server.mars3d.cn/mars3d-server/tileset/qx-dyt/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       "position": {
         "alt": -27
       },
@@ -1808,7 +1687,7 @@
         {
           "type": "geojson",
           "name": "校园-单体化",
-          "url": "{mars3d_data}/file/geojson/dth-xuexiao-fd.json",
+          "url": "https://server.mars3d.cn/mars3d-server/file/vector/geojson/dth-xuexiao-fd.json",
           "symbol": {
             "type": "polygonP",
             "styleOptions": {
@@ -1841,7 +1720,7 @@
           "pid": 2030,
           "type": "tileset",
           "name": "校园",
-          "url": "{mars3d_data}/3dtiles/qx-xuexiao/tileset.json",
+          "url": "https://server.mars3d.cn/mars3d-server/tileset/qx-xuexiao/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
           "position": {
             "alt": 279.0
           },
@@ -1854,7 +1733,7 @@
       "pid": 2030,
       "type": "tileset",
       "name": "县城社区",
-      "url": "{mars3d_data}/3dtiles/qx-shequ/tileset.json",
+      "url": "https://server.mars3d.cn/mars3d-server/tileset/qx-shequ/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       "position": {
         "alt": 148.2
       },
@@ -1876,7 +1755,7 @@
       "pid": 2030,
       "name": "合肥天鹅湖",
       "type": "tileset",
-      "url": "{mars3d_data}/3dtiles/qx-teh/tileset.json",
+      "url": "https://server.mars3d.cn/mars3d-server/tileset/qx-teh/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       "position": {
         "lng": 117.218434,
         "lat": 31.81807,
@@ -1901,7 +1780,7 @@
       "pid": 2030,
       "type": "geojson",
       "name": "文庙-单体化",
-      "url": " {mars3d_data}/file/geojson/dth-wm.json",
+      "url": " https://server.mars3d.cn/mars3d-server/file/vector/geojson/dth-wm.json",
       "symbol": {
         "type": "polygonP",
         "styleOptions": {
@@ -1938,7 +1817,7 @@
       "pid": 2030,
       "type": "tileset",
       "name": "文庙",
-      "url": "{mars3d_data}/3dtiles/qx-simiao/tileset.json",
+      "url": "https://server.mars3d.cn/mars3d-server/tileset/qx-simiao/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       "position": {
         "alt": 38.8
       },

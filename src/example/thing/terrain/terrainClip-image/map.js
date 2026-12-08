@@ -30,9 +30,9 @@ export function onMounted(mapInstance) {
     exact: true,
     stylePit: {
       diffHeight: 1200, // 矿区深度
-      image: "https://data.mars3d.cn/img/textures/mining.jpg", // 井墙面贴图url
+      image: "https://server.mars3d.cn/mars3d-server/file/image/textures/mining.jpg", // 井墙面贴图url
       repeatX: 1, // 贴图X方向重复次数
-      imageBottom: "https://data.mars3d.cn/img/textures/poly-soil.jpg", // 井底贴图url
+      imageBottom: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-soil.jpg", // 井底贴图url
       splitNum: 2 // wall边界插值数
     }
   })
@@ -43,8 +43,8 @@ export function onMounted(mapInstance) {
   // setTimeout(() => {
   //   const pitEntity = terrainClip._areaList[0].downGraphic
   //   pitEntity.setStyle({
-  //     image: "https://data.mars3d.cn/img/textures/poly-stone.jpg",
-  //     imageBottom: "https://data.mars3d.cn/img/textures/poly-soil.jpg"
+  //     image: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-stone.jpg",
+  //     imageBottom: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-soil.jpg"
   //   })
   // }, 5000)
 }

@@ -17,7 +17,7 @@ export function onMounted(mapInstance) {
   })
 
   // 外切裁剪面：行政区划
-  // mars3d.Util.fetchJson({ url: "https://data.mars3d.cn/file/geojson/areas/340000.json" }).then(function (res) {
+  // mars3d.Util.fetchJson({ url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/areas/340000.json" }).then(function (res) {
   //   anhuiGeoJson = res.features[0]
   // })
 
@@ -39,7 +39,7 @@ export function onMounted(mapInstance) {
   // }
 
   // 加载气象
-  mars3d.Util.fetchJson({ url: "https://data.mars3d.cn/file/apidemo/windpoint.json" }).then(function (res) {
+  mars3d.Util.fetchJson({ url: "https://server.mars3d.cn/mars3d-server/file/vector/apidata/windpoint.json" }).then(function (res) {
     showWindLine(res.data)
   })
 }

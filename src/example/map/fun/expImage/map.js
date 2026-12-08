@@ -16,14 +16,14 @@ export const mapOptions = {
     {
       type: "geojson",
       name: "示例数据",
-      url: "https://data.mars3d.cn/file/geojson/mars3d-draw.json",
+      url: "https://server.mars3d.cn/mars3d-server/file/vector/graphic/mars3d-draw.json",
       popup: "{type} {name}",
       show: true
     },
     {
       type: "3dtiles",
       name: "测试模型",
-      url: "https://data.mars3d.cn/3dtiles/bim-daxue/tileset.json",
+      url: "https://server.mars3d.cn/mars3d-server/tileset/bim-daxue/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       position: { lng: 116.313536, lat: 31.217297, alt: 80 },
       scale: 100,
       show: true
@@ -39,7 +39,7 @@ export function onMounted(mapInstance) {
 
   // 三维模型
   const tilesetLayer = new mars3d.layer.TilesetLayer({
-    url: "https://data.mars3d.cn/3dtiles/qx-simiao/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/qx-simiao/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     position: { alt: 38.8 },
     maximumScreenSpaceError: 1
   })

@@ -21,7 +21,7 @@ export const mapOptions = {
       symbol: {
         type: "billboardP",
         styleOptions: {
-          image: "https://data.mars3d.cn/img/marker/mark-blue.png",
+          image: "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-blue.png",
           verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
           clampToGround: true,
           label: {
@@ -66,9 +66,9 @@ function addArcGisWFSLayer1() {
   // 瓦片图，对比参考用
   const tileLayer = new mars3d.layer.ArcGisLayer({
     name: "瓦片图层",
-    url: "//server.mars3d.cn/arcgis/rest/services/mars/hefei/MapServer",
-    layers: "37",
-    popup: "数据：瓦片图层<br />名称：{NAME}<br />层数：{floor}",
+    url: "https://server.mars3d.cn/mars3d-server/arcgis/hefei/jianzhuwu/MapServer?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
+    layers: "0",
+    popup: "数据：瓦片图层<br />编号：{gml_id}<br />高度：{height}",
     maximumLevel: changeLevel - 1,
     maximumTerrainLevel: changeLevel - 1
   })
@@ -77,8 +77,8 @@ function addArcGisWFSLayer1() {
   // 动态矢量图
   const wfsLayer = new mars3d.layer.ArcGisWfsLayer({
     name: "建筑物面矢量图层",
-    url: "//server.mars3d.cn/arcgis/rest/services/mars/hefei/MapServer/37",
-    where: " NAME like '%合肥%' ",
+    url: "https://server.mars3d.cn/mars3d-server/arcgis/hefei/jianzhuwu/MapServer/0?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
+    where: "height > 0",
     minimumLevel: changeLevel,
     symbol: {
       type: "polygonP",
@@ -89,10 +89,10 @@ function addArcGisWFSLayer1() {
       }
     },
     buildings: {
-      cloumn: "{floor}"
+      height: "{height}"
     },
     debuggerTileInfo: false,
-    popup: "数据：矢量图层<br />名称：{NAME}<br />层数：{floor}"
+    popup: "数据：矢量图层<br />编号：{gml_id}<br />高度：{height}"
   })
   map.addLayer(wfsLayer)
 

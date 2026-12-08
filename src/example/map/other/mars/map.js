@@ -42,7 +42,7 @@ export const mapOptions = {
   basemaps: [
     {
       name: "火星影像图",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/tdt_img.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/tdt_img.png",
       type: "xyz",
       url: "https://moon.bao.ac.cn/gis3globleMarsMoon/tiles/getTiles/MarsTile/1000/jpg/{z}/{reverseY}/{x}",
       crs: "EPSG:4326",
@@ -53,7 +53,7 @@ export const mapOptions = {
     {
       name: "火星地名",
       type: "geojson",
-      url: "https://data.mars3d.cn/file/geojson/mars-name.json",
+      url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/mars-name.json",
       crs: "EPSG:4326",
       symbol: {
         type: "labelP",

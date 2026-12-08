@@ -56,7 +56,7 @@ interface FileInfo {
   fileList: FileItem[]
 }
 
-const modelUrl = ref<string>("https://data.mars3d.cn/gltf/mars/feiji.glb")
+const modelUrl = ref<string>("https://server.mars3d.cn/mars3d-server/model/aircraft/airplane.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd")
 
 // 代理
 const isProxy = ref<boolean>(false)

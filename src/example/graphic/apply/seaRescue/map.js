@@ -400,7 +400,7 @@ export function addGraphics() {
   buildPositions.forEach((e) => {
     const tiles3dLayer = new mars3d.layer.TilesetLayer({
       name: e.name,
-      url: "https://data.mars3d.cn/3dtiles/bim-daxue/tileset.json",
+      url: "https://server.mars3d.cn/mars3d-server/tileset/bim-daxue/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       position: e,
       scale: 1000,
       popup: e.name
@@ -454,7 +454,7 @@ export function addGraphics() {
       name: e.name,
       position: e.position,
       style: {
-        url: "https://data.mars3d.cn/gltf/mars/leida.glb",
+        url: "https://server.mars3d.cn/mars3d-server/model/aircraft/satelliteradarstation.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
         scale: 1,
         minimumPixelSize: 40,
         clampToGround: true,
@@ -478,7 +478,7 @@ export function addGraphics() {
     name: "救援卫星",
     position: [120, 36, 550000],
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/weixin.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/satellite.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 100,
       label: {
         text: "救援卫星",
@@ -499,7 +499,7 @@ export function addGraphics() {
     name: "飞机1",
     position: [129, 36, 550000],
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/wrj.glb",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/drone.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 100
     }
   })
@@ -517,7 +517,7 @@ export function addGraphics() {
       ]
     },
     model: {
-      url: "https://data.mars3d.cn/gltf/mars/wrj.glb",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/drone.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 100,
       pitch: 15
     }
@@ -575,7 +575,7 @@ export function addGraphics() {
           ]
         },
         model: {
-          url: "https://data.mars3d.cn/gltf/imap/a64cb3926a024fd8bc2638da6f7ebe32/gltf/gltf2.gltf",
+          url: "https://server.mars3d.cn/mars3d-server/model/ship/militaryequipment8.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
           scale: 5000
         },
         label: {
@@ -604,7 +604,7 @@ export function addGraphics() {
           ]
         },
         model: {
-          url: "https://data.mars3d.cn/gltf/imap/a64cb3926a024fd8bc2638da6f7ebe32/gltf/gltf2.gltf",
+          url: "https://server.mars3d.cn/mars3d-server/model/ship/militaryequipment8.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
           scale: 5000
         },
         label: {
@@ -624,7 +624,7 @@ export function addGraphics() {
         name: e.name,
         position: e.position,
         style: {
-          url: "https://data.mars3d.cn/gltf/imap/a64cb3926a024fd8bc2638da6f7ebe32/gltf/gltf2.gltf",
+          url: "https://server.mars3d.cn/mars3d-server/model/ship/militaryequipment8.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
           scale: 5000,
           label: {
             text: e.name,
@@ -734,7 +734,7 @@ export function firstStep() {
     position: new mars3d.LngLatPoint(126.320842, 31.97364, 14000),
     id: "rescueIcon",
     style: {
-      image: "https://data.mars3d.cn/img/marker/warn.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/warn.png",
       scale: 0.5,
       horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
       verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
@@ -766,7 +766,7 @@ export function firstStep() {
       materialType: mars3d.MaterialType.LineFlow,
       materialOptions: {
         color: "rgba(255, 204, 102 , .5)",
-        image: "https://data.mars3d.cn/img/textures/line-tarans.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-tarans.png",
         speed: 8
       }
     }
@@ -813,7 +813,7 @@ export function secondStep() {
       materialType: mars3d.MaterialType.LineFlow,
       materialOptions: {
         color: "rgba(255, 204, 102 , .5)",
-        image: "https://data.mars3d.cn/img/textures/line-tarans.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-tarans.png",
         speed: 8
       }
     }
@@ -968,7 +968,7 @@ export function forthStep() {
       width: 20,
       materialType: mars3d.MaterialType.LineFlow,
       materialOptions: {
-        image: "https://data.mars3d.cn/img/textures/line-arrow-blue.png"
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-arrow-blue.png"
       }
     },
     name: "救援船救援路线",
@@ -987,7 +987,7 @@ export function forthStep() {
       width: 20,
       materialType: mars3d.MaterialType.LineFlow,
       materialOptions: {
-        image: "https://data.mars3d.cn/img/textures/line-arrow-blue.png"
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-arrow-blue.png"
       }
     },
     name: "补给船救援路线",

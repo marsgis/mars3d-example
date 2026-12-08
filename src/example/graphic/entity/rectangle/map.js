@@ -169,7 +169,7 @@ function addDemoGraphic3(graphicLayer) {
     ],
     style: {
       height: 100,
-      image: "https://data.mars3d.cn/img/map/gugong.jpg",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/map/gugong.jpg",
       rotation: new Cesium.CallbackProperty(getRotationValue, false),
       stRotation: new Cesium.CallbackProperty(getRotationValue, false)
     },
@@ -185,7 +185,7 @@ function addDemoGraphic4(graphicLayer) {
       [117.408131, 31.799931]
     ],
     style: {
-      image: "https://data.mars3d.cn/img/map/nongtian.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/map/nongtian.png",
       clampToGround: true
     },
     attr: { remark: "示例4" }
@@ -312,7 +312,7 @@ export async function startDrawPoint() {
   const rectangleEntity = new mars3d.graphic.RectangleEntity({
     positions: [positions[0], positions[2]],
     style: {
-      image: "https://data.mars3d.cn/img/textures/rect-arrow.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/textures/rect-arrow.png",
       clampToGround: true
     }
   })

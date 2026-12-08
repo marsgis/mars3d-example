@@ -171,7 +171,7 @@ function addDemoGraphic3(graphicLayer) {
     style: {
       materialType: mars3d.MaterialType.Water,
       materialOptions: {
-        normalMap: "https://data.mars3d.cn/img/textures/waterNormals.jpg", // 水正常扰动的法线图
+        normalMap: "https://server.mars3d.cn/mars3d-server/file/image/textures/waterNormals.jpg", // 水正常扰动的法线图
         frequency: 80.0, // 控制波数的数字。
         animationSpeed: 0.02, // 控制水的动画速度的数字。
         amplitude: 5.0, // 控制水波振幅的数字。
@@ -193,7 +193,7 @@ function addDemoGraphic4(graphicLayer) {
       [117.315107, 31.738031, 1.6]
     ],
     style: {
-      image: "https://data.mars3d.cn/img/map/gugong.jpg"
+      image: "https://server.mars3d.cn/mars3d-server/file/image/map/gugong.jpg"
     },
     attr: { remark: "示例4" }
   })

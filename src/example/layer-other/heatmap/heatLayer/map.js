@@ -44,7 +44,7 @@ export function onUnmounted() {
 
 let heatLayer
 async function showHeatMap() {
-  const result = await mars3d.Util.fetchJson({ url: "https://data.mars3d.cn/file/apidemo/heat-fuzhou.json" })
+  const result = await mars3d.Util.fetchJson({ url: "https://server.mars3d.cn/mars3d-server/file/vector/apidata/heat-fuzhou.json" })
 
   const arrPoints = []
   for (let i = 0; i < result.Data.length; i++) {
@@ -103,7 +103,7 @@ async function showHeatMap() {
 // 也可以使用业务图层+配置symbol方式
 async function showHeatMap2() {
   const graphicLayer = new mars3d.layer.BusineDataLayer({
-    url: "https://data.mars3d.cn/file/apidemo/heat-fuzhou.json",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/apidata/heat-fuzhou.json",
     dataColumn: "Data",
     lngColumn: "x",
     latColumn: "y",
@@ -149,7 +149,7 @@ export function setHeatOptions(options) {
 
 // 添加地形外裁剪
 async function addTerrainClip() {
-  const geojson = await mars3d.Util.fetchJson({ url: "http://data.mars3d.cn/file/geojson/areas/350100.json" })
+  const geojson = await mars3d.Util.fetchJson({ url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/areas/350100.json" })
   const arr = mars3d.Util.geoJsonToGraphics(geojson) // 解析geojson
   const options = arr[0]
 

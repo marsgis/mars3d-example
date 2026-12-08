@@ -134,7 +134,7 @@ function addDemoGraphic2(graphicLayer) {
       dimensions: new Cesium.Cartesian2(1000.0, 1000.0),
       materialType: mars3d.MaterialType.Image,
       materialOptions: {
-        image: "https://data.mars3d.cn/img/textures/poly-rivers.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-rivers.png",
         transparent: true
       }
     },
@@ -228,7 +228,7 @@ function addDemoGraphic5(graphicLayer) {
     style: {
       plane: new Cesium.Plane(Cesium.Cartesian3.UNIT_Y, 0.0),
       dimensions: new Cesium.Cartesian2(1000.0, 1000.0),
-      image: "https://data.mars3d.cn/img/textures/poly-rivers.png"
+      image: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-rivers.png"
     },
     attr: { remark: "示例5" }
   })

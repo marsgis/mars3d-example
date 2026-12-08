@@ -45,7 +45,7 @@ function addAnhui(graphicLayer) {
       height: diffHeight,
       materialType: mars3d.MaterialType.Image2,
       materialOptions: {
-        image: "https://data.mars3d.cn/img/map/anhui.png"
+        image: "https://server.mars3d.cn/mars3d-server/file/image/map/anhui.png"
       }
     }
   })
@@ -54,14 +54,14 @@ function addAnhui(graphicLayer) {
   // 安徽省边界线墙
   const anhuiWall = new mars3d.layer.GeoJsonLayer({
     name: "安徽省边界墙",
-    url: "https://data.mars3d.cn/file/geojson/areas/340000.json",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/areas/340000.json",
     symbol: {
       type: "wallP",
       styleOptions: {
         diffHeight, // 墙高
         materialType: mars3d.MaterialType.Image2,
         materialOptions: {
-          image: "https://data.mars3d.cn/img/textures/wall.png"
+          image: "https://server.mars3d.cn/mars3d-server/file/image/textures/wall.png"
         }
       }
     }
@@ -71,7 +71,7 @@ function addAnhui(graphicLayer) {
   // 安徽各市边界线和名称
   const shiLayer = new mars3d.layer.GeoJsonLayer({
     name: "安徽各市边界线",
-    url: "https://data.mars3d.cn/file/geojson/areas/340000_full.json",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/areas/340000_full.json",
     symbol: {
       type: "polyline",
       styleOptions: {
@@ -143,7 +143,7 @@ function addOutCircle(graphicLayer) {
   const arrImg = [
     {
       // 刻度
-      image: "https://data.mars3d.cn/img/textures/calib.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/textures/calib.png",
       positions: [
         [113.564329, 35.654741],
         [120.802219, 28.844016]
@@ -151,7 +151,7 @@ function addOutCircle(graphicLayer) {
     },
     {
       // 刻度尺
-      image: "https://data.mars3d.cn/img/textures/calib-value.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/textures/calib-value.png",
       positions: [
         [114.162597, 29.256489],
         [120.216593, 35.055444]
@@ -159,7 +159,7 @@ function addOutCircle(graphicLayer) {
     },
     {
       // 方向
-      image: "https://data.mars3d.cn/img/textures/calib-dir.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/textures/calib-dir.png",
       positions: [
         [114.162597, 29.256489],
         [120.216593, 35.055444]
@@ -196,7 +196,7 @@ function addOutCircle(graphicLayer) {
     style: {
       materialType: mars3d.MaterialType.Image2,
       materialOptions: {
-        image: "https://data.mars3d.cn/img/textures/calib-semicircle.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/calib-semicircle.png",
         opacity: 0.2
       },
       clampToGround: true,

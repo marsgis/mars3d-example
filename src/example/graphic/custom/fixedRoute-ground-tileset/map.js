@@ -17,7 +17,7 @@ export const mapOptions = {
     {
       name: "文庙",
       type: "3dtiles",
-      url: "https://data.mars3d.cn/3dtiles/qx-simiao/tileset.json",
+      url: "https://server.mars3d.cn/mars3d-server/tileset/qx-simiao/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       position: { alt: 120 },
       maximumScreenSpaceError: 2,
       enableCollision: true,
@@ -70,7 +70,7 @@ function addRoamLine() {
     },
     model: {
       show: true,
-      url: "https://data.mars3d.cn/gltf/mars/qiche.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/vehicle/car.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 0.1,
       minimumPixelSize: 20
     },

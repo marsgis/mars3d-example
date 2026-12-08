@@ -223,7 +223,7 @@ function addDemoGraphic5(graphicLayer) {
       maximumConeDegree: 90, // 半球
       materialType: mars3d.MaterialType.WallScroll,
       materialOptions: {
-        image: "https://data.mars3d.cn/img/textures/line-color-azure.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-color-azure.png",
         color: "#00ffff",
         count: 1.0,
         speed: 20,
@@ -262,7 +262,7 @@ function addDemoGraphic6(graphicLayer) {
       maximumConeDegree: 90,
       materialType: mars3d.MaterialType.WallScroll,
       materialOptions: {
-        image: "https://data.mars3d.cn/img/textures/poly-san.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-san.png",
         count: 1.0,
         color: "#00ffff",
         speed: 10,

@@ -19,12 +19,12 @@ export function onMounted(mapInstance) {
 
   // 显示水域
   const waterLayer = new mars3d.layer.GeoJsonLayer({
-    url: "https://data.mars3d.cn/file/geojson/wangjiaba.json",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/wangjiaba.json",
     symbol: {
       type: "waterC",
       styleOptions: {
         height: 18, // 水面高度
-        normalMap: "https://data.mars3d.cn/img/textures/waterNormals.jpg", // 水正常扰动的法线图
+        normalMap: "https://server.mars3d.cn/mars3d-server/file/image/textures/waterNormals.jpg", // 水正常扰动的法线图
         frequency: 9000.0, // 控制波数的数字。
         animationSpeed: 0.03, // 控制水的动画速度的数字。
         amplitude: 5.0, // 控制水波振幅的数字。
@@ -74,7 +74,7 @@ function addWaterGate() {
       id: i + 1,
       position: pos, // 位置
       style: {
-        image: "https://data.mars3d.cn/img/particle/smoke.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/particle/smoke.png",
         particleSize: 16, // 粒子大小（单位：像素）
         emissionRate: 100.0, // 发射速率 （单位：次/秒）
         heading: 120, // 方向角

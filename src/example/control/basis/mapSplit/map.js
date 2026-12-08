@@ -21,7 +21,7 @@ export function onMounted(mapInstance) {
 
   // 加载模型图层 [也支持setLayerSplitDirection方法来设置图层]
   // const tiles3dLayer = new mars3d.layer.TilesetLayer({
-  //   url: "https://data.mars3d.cn/3dtiles/qx-dyt/tileset.json",
+  //   url: "https://server.mars3d.cn/mars3d-server/tileset/qx-dyt/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
   //   position: { alt: -27 }
   // })
   // map.addLayer(tiles3dLayer)
@@ -45,7 +45,7 @@ export function createControl() {
       {
         name: "0918工地模型",
         type: "3dtiles",
-        url: "https://data.mars3d.cn/3dtiles/qx-gongdi-0918/tileset.json",
+        url: "https://server.mars3d.cn/mars3d-server/tileset/qx-gongdi-0918/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
         position: { alt: 26.6 },
         maximumScreenSpaceError: 1,
         popup: "我是left侧模型"
@@ -56,7 +56,7 @@ export function createControl() {
       {
         name: "1108工地模型",
         type: "3dtiles",
-        url: "https://data.mars3d.cn/3dtiles/qx-gongdi-1108/tileset.json",
+        url: "https://server.mars3d.cn/mars3d-server/tileset/qx-gongdi-1108/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
         position: { alt: 26.6 },
         maximumScreenSpaceError: 1,
         popup: "我是right侧模型"

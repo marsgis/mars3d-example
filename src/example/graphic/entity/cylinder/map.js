@@ -212,7 +212,7 @@ function addDemoGraphic5(graphicLayer) {
   const graphicModel = new mars3d.graphic.ModelEntity({
     position: point,
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/zhanji.glb",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/fighter.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 1,
       minimumPixelSize: 50
     }
@@ -247,7 +247,7 @@ function addDemoGraphic6(graphicLayer) {
   const graphicModel = new mars3d.graphic.ModelEntity({
     position: point,
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/feiji.glb",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/airplane.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 1,
       minimumPixelSize: 50
     },

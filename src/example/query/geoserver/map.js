@@ -68,22 +68,22 @@ export function query(text) {
 
 function showGeoJsonLayer() {
   queryMapserver = new mars3d.query.QueryGeoServer({
-    url: "//server.mars3d.cn/geoserver/mars/wfs",
-    layer: "mars:hfjy"
+    url: "https://server.mars3d.cn/mars3d-server/wfs/hefei/xiangmu?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
+    layer: "xiangmu"
   })
 
   // 用于显示查询结果（geojson）的图层
   geoJsonLayer = new mars3d.layer.GeoJsonLayer({
     symbol: {
       styleOptions: {
-        image: "https://data.mars3d.cn/img/marker/mark-blue.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-blue.png",
         scale: 1,
         scaleByDistance: true,
         scaleByDistance_far: 20000,
         scaleByDistance_farValue: 0.5,
         scaleByDistance_near: 1000,
         scaleByDistance_nearValue: 1,
-        highlight: { type: "click", image: "https://data.mars3d.cn/img/marker/mark-red.png" },
+        highlight: { type: "click", image: "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-red.png" },
         clampToGround: true,
         label: {
           text: "{项目名称}",

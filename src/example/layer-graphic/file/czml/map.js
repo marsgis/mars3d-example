@@ -64,7 +64,7 @@ export function showCar() {
 
   graphicLayer = new mars3d.layer.CzmlLayer({
     name: "汽车",
-    url: "https://data.mars3d.cn/file/czml/car.czml"
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/czml/car.czml"
     // flyTo: true,
   })
   map.addLayer(graphicLayer)
@@ -85,7 +85,7 @@ export function showAircraft() {
 
   graphicLayer = new mars3d.layer.CzmlLayer({
     name: "飞行编队",
-    url: "https://data.mars3d.cn/file/czml/flight2.czml",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/czml/satellite.czml",
     popup: "all"
     // flyTo: true
   })
@@ -107,7 +107,7 @@ export function showShip() {
 
   graphicLayer = new mars3d.layer.CzmlLayer({
     name: "船舶编队",
-    url: "https://data.mars3d.cn/file/czml/ship2.czml",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/czml/car.czml",
     popup: "all"
     // flyTo: true
   })
@@ -138,7 +138,7 @@ export function showBDSatellite() {
 
   graphicLayer = new mars3d.layer.CzmlLayer({
     name: "北斗卫星",
-    url: "https://data.mars3d.cn/file/czml/satellite.czml",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/czml/satellite.czml",
     center: { lng: 10, lat: 111.833884, z: 150000000, heading: 0, pitch: -90, roll: 0 }
     // flyTo: true
   })
@@ -167,7 +167,7 @@ export function showSatellite() {
 
   graphicLayer = new mars3d.layer.CzmlLayer({
     name: "卫星",
-    url: "https://data.mars3d.cn/file/czml/satellite-simple.czml",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/czml/satellite.czml",
     center: { lat: -20.236138, lng: -144.262661, alt: 41875827, heading: 339, pitch: -90 },
     flyTo: true
   })
@@ -194,7 +194,7 @@ export function showRocket() {
 
   graphicLayer = new mars3d.layer.CzmlLayer({
     name: "火箭发射",
-    url: "https://data.mars3d.cn/file/czml/space.czml",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/czml/space.czml",
     flyTo: true
   })
   map.addLayer(graphicLayer)
@@ -220,7 +220,7 @@ export function showFireDrill() {
 
   graphicLayer = new mars3d.layer.CzmlLayer({
     name: "消防演练",
-    url: "https://data.mars3d.cn/file/czml/firedrill.czml"
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/czml/firedrill.czml"
     // flyTo: true
   })
   map.addLayer(graphicLayer)

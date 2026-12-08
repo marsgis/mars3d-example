@@ -46,7 +46,7 @@ function addLayer() {
   // 加个模型
   const tiles3dLayer = new mars3d.layer.TilesetLayer({
     name: "地下管网",
-    url: "https://data.mars3d.cn/3dtiles/max-piping/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/max-piping/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     position: { lng: 117.215457, lat: 31.843363, alt: -3.6 },
     rotation: { z: 336.7 },
     maximumScreenSpaceError: 2,
@@ -76,7 +76,7 @@ function addLayer() {
   const graphicModel = new mars3d.graphic.ModelEntity({
     position: [117.214494, 31.844015, 30],
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/firedrill/xiaofangche2.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/vehicle/firetruck2.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 7,
       minimumPixelSize: 50
     }

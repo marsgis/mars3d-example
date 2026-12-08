@@ -20,7 +20,7 @@ export const mapOptions = {
     {
       type: "geojson",
       name: "全国省界",
-      url: "https://data.mars3d.cn/file/geojson/areas/100000_full.json",
+      url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/areas/100000_full.json",
       symbol: {
         type: "polylineC",
         styleOptions: {
@@ -68,7 +68,7 @@ export function addDemoGraphic1() {
 
   map.setCameraView({ lat: 28.18408, lng: 116.160667, alt: 1138597, heading: 1, pitch: -78 })
 
-  mars3d.Util.fetchJson({ url: "https://data.mars3d.cn/file/apidemo/windpoint.json" })
+  mars3d.Util.fetchJson({ url: "https://server.mars3d.cn/mars3d-server/file/vector/apidata/windpoint.json" })
     .then(function (result) {
       const arr = result.data
       globalMsg("共加载" + arr.length + "个数据")
@@ -155,65 +155,65 @@ export function bindLayerPopup() {
 }
 
 function getImageBySpeed(speed) {
-  let windVaneUrl = "https://data.mars3d.cn/img/marker/wind/01.png"
+  let windVaneUrl = "https://server.mars3d.cn/mars3d-server/file/image/marker/wind/01.png"
   if (speed >= 0 && speed <= 2) {
-    windVaneUrl = "https://data.mars3d.cn/img/marker/wind/01.png"
+    windVaneUrl = "https://server.mars3d.cn/mars3d-server/file/image/marker/wind/01.png"
   } else if (speed > 2 && speed <= 4) {
-    windVaneUrl = "https://data.mars3d.cn/img/marker/wind/02.png"
+    windVaneUrl = "https://server.mars3d.cn/mars3d-server/file/image/marker/wind/02.png"
   } else if (speed > 4 && speed <= 6) {
-    windVaneUrl = "https://data.mars3d.cn/img/marker/wind/03.png"
+    windVaneUrl = "https://server.mars3d.cn/mars3d-server/file/image/marker/wind/03.png"
   } else if (speed > 6 && speed <= 8) {
-    windVaneUrl = "https://data.mars3d.cn/img/marker/wind/04.png"
+    windVaneUrl = "https://server.mars3d.cn/mars3d-server/file/image/marker/wind/04.png"
   } else if (speed > 8 && speed <= 10) {
-    windVaneUrl = "https://data.mars3d.cn/img/marker/wind/05.png"
+    windVaneUrl = "https://server.mars3d.cn/mars3d-server/file/image/marker/wind/05.png"
   } else if (speed > 10 && speed <= 12) {
-    windVaneUrl = "https://data.mars3d.cn/img/marker/wind/06.png"
+    windVaneUrl = "https://server.mars3d.cn/mars3d-server/file/image/marker/wind/06.png"
   } else if (speed > 12 && speed <= 14) {
-    windVaneUrl = "https://data.mars3d.cn/img/marker/wind/07.png"
+    windVaneUrl = "https://server.mars3d.cn/mars3d-server/file/image/marker/wind/07.png"
   } else if (speed > 14 && speed <= 16) {
-    windVaneUrl = "https://data.mars3d.cn/img/marker/wind/08.png"
+    windVaneUrl = "https://server.mars3d.cn/mars3d-server/file/image/marker/wind/08.png"
   } else if (speed > 16 && speed <= 18) {
-    windVaneUrl = "https://data.mars3d.cn/img/marker/wind/09.png"
+    windVaneUrl = "https://server.mars3d.cn/mars3d-server/file/image/marker/wind/09.png"
   } else if (speed > 18 && speed <= 20) {
-    windVaneUrl = "https://data.mars3d.cn/img/marker/wind/10.png"
+    windVaneUrl = "https://server.mars3d.cn/mars3d-server/file/image/marker/wind/10.png"
   } else if (speed > 20 && speed <= 22) {
-    windVaneUrl = "https://data.mars3d.cn/img/marker/wind/11.png"
+    windVaneUrl = "https://server.mars3d.cn/mars3d-server/file/image/marker/wind/11.png"
   } else if (speed > 22 && speed <= 24) {
-    windVaneUrl = "https://data.mars3d.cn/img/marker/wind/12.png"
+    windVaneUrl = "https://server.mars3d.cn/mars3d-server/file/image/marker/wind/12.png"
   } else if (speed > 24 && speed <= 26) {
-    windVaneUrl = "https://data.mars3d.cn/img/marker/wind/13.png"
+    windVaneUrl = "https://server.mars3d.cn/mars3d-server/file/image/marker/wind/13.png"
   } else if (speed > 26 && speed <= 28) {
-    windVaneUrl = "https://data.mars3d.cn/img/marker/wind/14.png"
+    windVaneUrl = "https://server.mars3d.cn/mars3d-server/file/image/marker/wind/14.png"
   } else if (speed > 28 && speed <= 30) {
-    windVaneUrl = "https://data.mars3d.cn/img/marker/wind/15.png"
+    windVaneUrl = "https://server.mars3d.cn/mars3d-server/file/image/marker/wind/15.png"
   } else if (speed > 30 && speed <= 32) {
-    windVaneUrl = "https://data.mars3d.cn/img/marker/wind/16.png"
+    windVaneUrl = "https://server.mars3d.cn/mars3d-server/file/image/marker/wind/16.png"
   } else if (speed > 32 && speed <= 34) {
-    windVaneUrl = "https://data.mars3d.cn/img/marker/wind/17.png"
+    windVaneUrl = "https://server.mars3d.cn/mars3d-server/file/image/marker/wind/17.png"
   } else if (speed > 34 && speed <= 36) {
-    windVaneUrl = "https://data.mars3d.cn/img/marker/wind/18.png"
+    windVaneUrl = "https://server.mars3d.cn/mars3d-server/file/image/marker/wind/18.png"
   } else if (speed > 36 && speed <= 38) {
-    windVaneUrl = "https://data.mars3d.cn/img/marker/wind/19.png"
+    windVaneUrl = "https://server.mars3d.cn/mars3d-server/file/image/marker/wind/19.png"
   } else if (speed > 38 && speed <= 40) {
-    windVaneUrl = "https://data.mars3d.cn/img/marker/wind/20.png"
+    windVaneUrl = "https://server.mars3d.cn/mars3d-server/file/image/marker/wind/20.png"
   } else if (speed > 40 && speed <= 42) {
-    windVaneUrl = "https://data.mars3d.cn/img/marker/wind/21.png"
+    windVaneUrl = "https://server.mars3d.cn/mars3d-server/file/image/marker/wind/21.png"
   } else if (speed > 42 && speed <= 44) {
-    windVaneUrl = "https://data.mars3d.cn/img/marker/wind/22.png"
+    windVaneUrl = "https://server.mars3d.cn/mars3d-server/file/image/marker/wind/22.png"
   } else if (speed > 44 && speed <= 46) {
-    windVaneUrl = "https://data.mars3d.cn/img/marker/wind/23.png"
+    windVaneUrl = "https://server.mars3d.cn/mars3d-server/file/image/marker/wind/23.png"
   } else if (speed > 46 && speed <= 48) {
-    windVaneUrl = "https://data.mars3d.cn/img/marker/wind/24.png"
+    windVaneUrl = "https://server.mars3d.cn/mars3d-server/file/image/marker/wind/24.png"
   } else if (speed > 48 && speed <= 50) {
-    windVaneUrl = "https://data.mars3d.cn/img/marker/wind/25.png"
+    windVaneUrl = "https://server.mars3d.cn/mars3d-server/file/image/marker/wind/25.png"
   } else if (speed > 50 && speed <= 52) {
-    windVaneUrl = "https://data.mars3d.cn/img/marker/wind/26.png"
+    windVaneUrl = "https://server.mars3d.cn/mars3d-server/file/image/marker/wind/26.png"
   } else if (speed > 52 && speed <= 54) {
-    windVaneUrl = "https://data.mars3d.cn/img/marker/wind/27.png"
+    windVaneUrl = "https://server.mars3d.cn/mars3d-server/file/image/marker/wind/27.png"
   } else if (speed > 54 && speed <= 56) {
-    windVaneUrl = "https://data.mars3d.cn/img/marker/wind/28.png"
+    windVaneUrl = "https://server.mars3d.cn/mars3d-server/file/image/marker/wind/28.png"
   } else if (speed > 56) {
-    windVaneUrl = "https://data.mars3d.cn/img/marker/wind/29.png"
+    windVaneUrl = "https://server.mars3d.cn/mars3d-server/file/image/marker/wind/29.png"
   }
   return windVaneUrl
 }

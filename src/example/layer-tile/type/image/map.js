@@ -19,24 +19,24 @@ export const mapOptions = {
   basemaps: [
     {
       name: "单张图片",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/bing_img.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/bing_img.png",
       type: "image",
-      url: "https://data.mars3d.cn/img/map/world/world.jpg"
+      url: "https://server.mars3d.cn/mars3d-server/file/image/map/world/world.jpg"
     },
     {
       name: "夜晚图片",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/my_night.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/my_night.png",
       type: "image",
-      url: "https://data.mars3d.cn/img/map/world/night.jpg",
+      url: "https://server.mars3d.cn/mars3d-server/file/image/map/world/night.jpg",
       dayAlpha: 0.0,
       nightAlpha: 1.0,
       brightness: 3.5
     },
     {
       name: "蓝色底图",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/my_blue.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/my_blue.png",
       type: "image",
-      url: "https://data.mars3d.cn/img/map/world/blue.jpg",
+      url: "https://server.mars3d.cn/mars3d-server/file/image/map/world/blue.jpg",
       show: true
     }
   ]
@@ -60,7 +60,7 @@ export function addTileLayer() {
 
   // 方式2：在创建地球后调用addLayer添加图层(直接new对应type类型的图层类)
   tileLayer = new mars3d.layer.ImageLayer({
-    url: "https://data.mars3d.cn/img/map/radar/201906211112.PNG",
+    url: "https://server.mars3d.cn/mars3d-server/file/image/map/radar/201906211112.PNG",
     rectangle: { xmin: 73.16895, xmax: 134.86816, ymin: 12.2023, ymax: 54.11485 },
     alpha: 0.7
   })

@@ -218,7 +218,7 @@ function addTrainHead(positions, speed, startTime, rotatePI) {
       interpolationAlgorithm: Cesium.LinearApproximation
     },
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/train/heada.glb",
+      url: "https://server.mars3d.cn/mars3d-server/model/railway/highspeedlocomotive.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 0.001,
       minimumPixelSize: 16,
       heading: rotatePI ? 90 : -90,
@@ -245,7 +245,7 @@ function addTrainBody(positions, speed, startTime) {
       interpolationAlgorithm: Cesium.LinearApproximation
     },
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/train/body.glb",
+      url: "https://server.mars3d.cn/mars3d-server/model/railway/highspeedcarriage.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 0.001,
       minimumPixelSize: 16,
       heading: -90,
@@ -325,7 +325,7 @@ function addRailway(graphicHead, mpoints) {
         position: positions[i],
         orientation: orientations[i],
         style: {
-          url: "https://data.mars3d.cn/gltf/mars/railway/railway.glb",
+          url: "https://server.mars3d.cn/mars3d-server/model/railway/railwayembankment.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
           scale: 0.001
         }
       })
@@ -351,7 +351,7 @@ function addRailway(graphicHead, mpoints) {
           position: positions[i],
           orientation: orientations[i],
           style: {
-            url: "https://data.mars3d.cn/gltf/mars/railway/bridge.glb",
+            url: "https://server.mars3d.cn/mars3d-server/model/railway/bridgepier.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
             scale: 0.001
           }
         })
@@ -375,7 +375,7 @@ function addRailway(graphicHead, mpoints) {
           position: positions[i],
           orientation: orientations[i],
           style: {
-            url: "https://data.mars3d.cn/gltf/mars/railway/jiazi.glb",
+            url: "https://server.mars3d.cn/mars3d-server/model/railway/catenarymast.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
             scale: 0.001
           }
         })

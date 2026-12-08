@@ -43,12 +43,12 @@ function getImageryProviderArr() {
   imgModel = new Cesium.ProviderViewModel({
     name: "本地图片",
     tooltip: "本地单张图片",
-    iconUrl: "https://data.mars3d.cn/img/thumbnail/basemap/offline.png",
+    iconUrl: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/offline.png",
     category: "标准坐标系",
     creationFunction: function () {
       return mars3d.LayerUtil.createImageryProvider({
         type: "image",
-        url: "https://data.mars3d.cn/img/map/world/world.jpg"
+        url: "https://server.mars3d.cn/mars3d-server/file/image/map/world/world.jpg"
       })
     }
   })
@@ -57,7 +57,7 @@ function getImageryProviderArr() {
   imgModel = new Cesium.ProviderViewModel({
     name: "天地图影像",
     tooltip: "天地图全球影像地图服务（国家测绘局）",
-    iconUrl: "https://data.mars3d.cn/img/thumbnail/basemap/tdt_img.png",
+    iconUrl: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/tdt_img.png",
     category: "标准坐标系",
     creationFunction: function () {
       return [
@@ -78,7 +78,7 @@ function getImageryProviderArr() {
 
   imgModel = new Cesium.ProviderViewModel({
     name: "Bing影像",
-    iconUrl: "https://data.mars3d.cn/img/thumbnail/basemap/bing_img.png",
+    iconUrl: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/bing_img.png",
     tooltip: "微软提供的高清影像地图",
     category: "标准坐标系",
     creationFunction: function () {
@@ -92,7 +92,7 @@ function getImageryProviderArr() {
 
   imgModel = new Cesium.ProviderViewModel({
     name: "ESRI影像",
-    iconUrl: "https://data.mars3d.cn/img/thumbnail/basemap/arcgis_img.png",
+    iconUrl: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/arcgis_img.png",
     tooltip: "ESRI提供的高清影像地图",
     category: "标准坐标系",
     creationFunction: function () {
@@ -107,7 +107,7 @@ function getImageryProviderArr() {
   imgModel = new Cesium.ProviderViewModel({
     name: "谷歌影像",
     tooltip: "谷歌影像地图服务",
-    iconUrl: "https://data.mars3d.cn/img/thumbnail/basemap/google_img.png",
+    iconUrl: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/google_img.png",
     category: "国测局偏移坐标系",
     creationFunction: function () {
       return [
@@ -121,7 +121,7 @@ function getImageryProviderArr() {
   imgModel = new Cesium.ProviderViewModel({
     name: "高德影像",
     tooltip: "高德影像地图服务",
-    iconUrl: "https://data.mars3d.cn/img/thumbnail/basemap/gaode_img.png",
+    iconUrl: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/gaode_img.png",
     category: "国测局偏移坐标系",
     creationFunction: function () {
       return [
@@ -140,7 +140,7 @@ function getTerrainProviderViewModelsArr() {
     new Cesium.ProviderViewModel({
       name: "无地形",
       tooltip: "WGS84标准球体",
-      iconUrl: "https://data.mars3d.cn/img/thumbnail/basemap/TerrainEllipsoid.png",
+      iconUrl: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/TerrainEllipsoid.png",
       creationFunction: function () {
         return new Cesium.EllipsoidTerrainProvider({
           ellipsoid: Cesium.Ellipsoid.WGS84
@@ -150,7 +150,7 @@ function getTerrainProviderViewModelsArr() {
     new Cesium.ProviderViewModel({
       name: "全球地形",
       tooltip: "由 Cesium官方 提供的高分辨率全球地形",
-      iconUrl: "https://data.mars3d.cn/img/thumbnail/basemap/TerrainSTK.png",
+      iconUrl: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/TerrainSTK.png",
       creationFunction: function () {
         return Cesium.createWorldTerrainAsync({
           requestWaterMask: true,
@@ -161,10 +161,10 @@ function getTerrainProviderViewModelsArr() {
     new Cesium.ProviderViewModel({
       name: "中国地形",
       tooltip: "由 Mars3D 提供的中国国内地形",
-      iconUrl: "https://data.mars3d.cn/img/thumbnail/basemap/TerrainSTK.png",
+      iconUrl: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/TerrainSTK.png",
       creationFunction: function () {
         return new Cesium.CesiumTerrainProvider({
-          url: "http://data.mars3d.cn/terrain",
+          url: "https://server.mars3d.cn/mars3d-server/terrain/dem12/?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
           requestWaterMask: true,
           requestVertexNormals: true
         })

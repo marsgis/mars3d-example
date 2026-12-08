@@ -60,7 +60,7 @@ function closeGraphicOptionsWidget(e) {
 
 export async function startDrawModel(url, isProxy) {
   if (isProxy) {
-    url = "//server.mars3d.cn/proxy/" + url
+    url = "https://server.mars3d.cn/mars3d-server/proxy/" + url
   }
 
   const graphic = await graphicLayer.startDraw({

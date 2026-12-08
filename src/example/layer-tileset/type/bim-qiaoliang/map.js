@@ -28,7 +28,7 @@ export function onMounted(mapInstance) {
   const tiles3dLayer = new mars3d.layer.TilesetLayer({
     id: 1987,
     name: "桥梁",
-    url: "https://data.mars3d.cn/3dtiles/bim-qiaoliang/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/bim-qiaoliang/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     maximumScreenSpaceError: 16,
     cullWithChildrenBounds: false,
 
@@ -114,8 +114,8 @@ export function terrainClips(heightVal) {
     exact: true,
     stylePit: {
       diffHeight: heightVal, // 高度
-      image: "https://data.mars3d.cn/img/textures/poly-stone.jpg",
-      imageBottom: "https://data.mars3d.cn/img/textures/poly-soil.jpg",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-stone.jpg",
+      imageBottom: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-soil.jpg",
       splitNum: 80 // 井边界插值数
     }
   })

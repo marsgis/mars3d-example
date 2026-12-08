@@ -37,7 +37,7 @@ function addDemoGraphic1(graphicLayer) {
   const particleSystem = new mars3d.graphic.ParticleSystem({
     position: Cesium.Cartesian3.fromDegrees(117.224855, 31.815135, 28.05), // 位置
     style: {
-      image: "https://data.mars3d.cn/img/particle/penquan.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/particle/penquan.png",
       particleSize: 8, // 粒子大小（单位：像素）
       emissionRate: 100.0, // 发射速率 （单位：次/秒）
       heading: 290, // 方向角
@@ -66,7 +66,7 @@ function addDemoGraphic2(graphicLayer) {
   const particleSystem = new mars3d.graphic.ParticleSystem({
     position: Cesium.Cartesian3.fromDegrees(117.225518, 31.815549, 28.28), // 位置
     style: {
-      image: "https://data.mars3d.cn/img/particle/fire2.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/particle/fire2.png",
       particleSize: 5, // 粒子大小（单位：像素）
       emissionRate: 100, // 发射速率 （单位：次/秒）
       maxHeight: 5000, // 超出该高度后不显示粒子效果
@@ -188,7 +188,7 @@ function addDemoGraphic4(graphicLayer) {
   const particleSystem = new mars3d.graphic.ParticleSystem({
     position: [117.221721, 31.81105, 27], // 位置
     style: {
-      image: "https://data.mars3d.cn/img/particle/explot.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/particle/explot.png",
       particleSize: 25, // 粒子大小（单位：像素）
       startColor: Cesium.Color.RED.withAlpha(0.7),
       endColor: Cesium.Color.YELLOW.withAlpha(0.3),
@@ -221,7 +221,7 @@ function addDemoGraphic5(graphicLayer) {
       ]
     },
     model: {
-      url: "https://data.mars3d.cn/gltf/mars/qiche.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/vehicle/car.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 0.2
     },
     clockLoop: true // 是否循环播放
@@ -233,7 +233,7 @@ function addDemoGraphic5(graphicLayer) {
   const particleSystem = new mars3d.graphic.ParticleSystem({
     position: fixedRoute.property,
     style: {
-      image: "https://data.mars3d.cn/img/particle/smoke.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/particle/smoke.png",
       particleSize: 12, // 粒子大小（单位：像素）
       emissionRate: 30.0, // 发射速率 （单位：次/秒）
       pitch: 40, // 俯仰角
@@ -272,7 +272,7 @@ export function addRandomGraphicByCount(count) {
     const graphic = new mars3d.graphic.ParticleSystem({
       position,
       style: {
-        image: "https://data.mars3d.cn/img/particle/fire2.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/particle/fire2.png",
         particleSize: 5, // 粒子大小（单位：像素）
         emissionRate: 200, // 粒子发射器的发射速率 （单位：次/秒）
 
@@ -297,7 +297,7 @@ export async function startDrawGraphic() {
   const graphic = await graphicLayer.startDraw({
     type: "particleSystem",
     style: {
-      image: "https://data.mars3d.cn/img/particle/smoke.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/particle/smoke.png",
       particleSize: 8, // 粒子大小（单位：像素）
       emissionRate: 100.0, // 发射速率 （单位：次/秒）
       heading: 290, // 方向角
@@ -320,7 +320,7 @@ export async function startDrawGraphic2() {
   const graphic = await graphicLayer.startDraw({
     type: "particleSystem",
     style: {
-      image: "https://data.mars3d.cn/img/particle/fire2.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/particle/fire2.png",
       particleSize: 5, // 粒子大小（单位：像素）
       emissionRate: 200, //  发射速率 （单位：次/秒）
 

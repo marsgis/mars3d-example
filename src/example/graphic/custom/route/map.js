@@ -26,7 +26,7 @@ export function onMounted(mapInstance) {
 
   // 加载车辆
   mars3d.Util.fetchJson({
-    url: "https://data.mars3d.cn/file/apidemo/car-list.json"
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/apidata/car-list.json"
   })
     .then(function (res) {
       const tableData = res.data
@@ -121,13 +121,13 @@ function showCarList(arr) {
       case 1:
         modelParam = {
           scale: 2,
-          url: "https://data.mars3d.cn/gltf/mars/car/tufangche.glb"
+          url: "https://server.mars3d.cn/mars3d-server/model/vehicle/earthmover.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
         }
         break
       case 2:
         modelParam = {
           scale: 1,
-          url: "https://data.mars3d.cn/gltf/mars/car/wajueji.glb"
+          url: "https://server.mars3d.cn/mars3d-server/model/vehicle/excavator.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
         }
         break
       default:
@@ -148,7 +148,7 @@ function showCarList(arr) {
         clampToGround: true
       },
       // billboard: {
-      //   image: "https://data.mars3d.cn/img/marker/svg/huojian.svg",
+      //   image: "https://server.mars3d.cn/mars3d-server/file/image/marker/svg/huojian.svg",
       //   scale: 0.5,
       //   alignedAxis: true
       // },
@@ -221,7 +221,7 @@ function updatePath() {
 // 读取车辆gps坐标路径的接口
 function getPathList(beginTime, endTime) {
   mars3d.Util.fetchJson({
-    url: "https://data.mars3d.cn/file/apidemo/car-path.json"
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/apidata/car-path.json"
   })
     .then((res) => {
       const listALL = res.data || []

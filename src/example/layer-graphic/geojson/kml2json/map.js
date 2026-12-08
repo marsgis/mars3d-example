@@ -10,32 +10,6 @@ export const mapOptions = {
     center: { lat: 31.614035, lng: 117.292184, alt: 25686, heading: 0, pitch: -44 }
   },
   layers: [
-    {
-      name: "国境线",
-      type: "geojson_kml",
-      url: "https://data.mars3d.cn/file/kml/countryboundary.kml",
-      symbol: {
-        styleOptions: {
-          color: "#FED976",
-          width: 2
-        }
-      },
-      popup: "all",
-      show: true
-    },
-    {
-      name: "省界线",
-      type: "geojson_kml",
-      url: "https://data.mars3d.cn/file/kml/province.kml",
-      symbol: {
-        styleOptions: {
-          color: "#00FF00",
-          width: 2
-        }
-      },
-      popup: "all",
-      show: true
-    }
   ]
 }
 
@@ -65,7 +39,7 @@ export function shoRailway() {
   removeLayer()
 
   graphicLayer = new Kml2JsonLayer({
-    url: "https://data.mars3d.cn/file/kml/hftl.kml",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/kml/hftl.kml",
     symbol: function (attr, style, featue) {
       return {
         color: "#00ffff",
@@ -117,7 +91,7 @@ export function showExpressway() {
 
   graphicLayer = new Kml2JsonLayer({
     name: "路线",
-    url: "https://data.mars3d.cn/file/kml/bslx.kmz",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/kml/bslx.kmz",
     popup: "all",
     flyTo: true
   })
@@ -143,7 +117,7 @@ export function showSafetyNotice() {
       const geoType = featue.geometry?.type
       if (geoType === "Point") {
         return {
-          image: "https://data.mars3d.cn/img/marker/point-red.png",
+          image: "https://server.mars3d.cn/mars3d-server/file/image/marker/point-red.png",
           verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
           label: {
             text: attr.name,
@@ -185,7 +159,7 @@ export function showMeteorological() {
 
   graphicLayer = new Kml2JsonLayer({
     name: "气象数据",
-    url: "https://data.mars3d.cn/file/kml/dg8.kml",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/kml/dg8.kml",
     opacity: 0.7,
     popup: "all",
     flyTo: true
@@ -208,7 +182,7 @@ export function showGDP() {
 
   graphicLayer = new Kml2JsonLayer({
     name: "全球各国GDP",
-    url: "https://data.mars3d.cn/file/kml/gdpPerCapita2008.kmz",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/kml/gdpPerCapita2008.kmz",
     symbol: function (attr, style, featue) {
       const geoType = featue.geometry?.type
       if (geoType === "Point") {

@@ -23,7 +23,7 @@ export function onMounted(mapInstance) {
     symbol: {
       type: "billboardP", // 对应是 mars3d.graphic.BillboardPrimitive
       styleOptions: {
-        image: "https://data.mars3d.cn/img/marker/mark-blue.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-blue.png",
         horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
         verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
         scaleByDistance: new Cesium.NearFarScalar(1.5e2, 1.0, 8.0e6, 0.2),
@@ -56,7 +56,7 @@ export function onMounted(mapInstance) {
         <tr> <td>市：</td> <td>${item.city}</td></tr>
         <tr><td>县/区：</td> <td>${item.district}</td> </tr>
         <tr><td>地址：</td> <td>${item.address}</td> </tr>
-        <tr> <td>视频：</td><td><video src='http://data.mars3d.cn/file/video/lukou.mp4' controls autoplay style="width: 300px;" ></video></td></tr>
+        <tr> <td>视频：</td><td><video src='https://server.mars3d.cn/mars3d-server/file/video/lukou.mp4' controls autoplay style="width: 300px;" ></video></td></tr>
       </table>`
     return inthtml
   })

@@ -26,7 +26,7 @@ export function onMounted(mapInstance) {
   graphicLayer = new mars3d.layer.GraphicLayer()
   map.addLayer(graphicLayer)
 
-  mars3d.Util.fetchJson({ url: "https://data.mars3d.cn/file/apidemo/flypath.json" })
+  mars3d.Util.fetchJson({ url: "https://server.mars3d.cn/mars3d-server/file/vector/apidata/flypath.json" })
     .then(function (res) {
       initPath(res)
     })
@@ -115,13 +115,13 @@ function initPath(data) {
       pixelOffset: new Cesium.Cartesian2(10, -25) // 偏移量
     },
     // billboard: {
-    //   image: "https://data.mars3d.cn/img/marker/lace-blue.png",
+    //   image: "https://server.mars3d.cn/mars3d-server/file/image/marker/lace-blue.png",
     //   horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
     //   verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
     //   visibleDepth: false
     // },
     model: {
-      url: "https://data.mars3d.cn/gltf/mars/wrj.glb",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/drone.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 0.1,
       minimumPixelSize: 20
     },

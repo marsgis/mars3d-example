@@ -10,7 +10,7 @@ export const mapOptions = {
   scene: {
     center: { lat: 30.682034, lng: 118.386385, alt: 145162.7, heading: 319.7, pitch: -48.4 },
     orderIndependentTranslucency: false,
-    backgroundImage: "url(//data.mars3d.cn/img/busines/background1.jpg)",
+    backgroundImage: "url(https://server.mars3d.cn/mars3d-server/file/image/busines/background1.jpg)",
     showMoon: false,
     showSkyBox: false,
     showSkyAtmosphere: false,
@@ -60,7 +60,7 @@ export function onMounted(mapInstance) {
   })
   map.addThing(terrainClip)
 
-  mars3d.Util.fetchJson({ url: `http://data.mars3d.cn/file/geojson/areas/${xzqhCode}.json` })
+  mars3d.Util.fetchJson({ url: `https://server.mars3d.cn/mars3d-server/file/vector/geojson/areas/${xzqhCode}.json` })
     .then(function (geojson) {
       const arr = mars3d.Util.geoJsonToGraphics(geojson) // 解析geojson
 
@@ -99,7 +99,7 @@ export function onMounted(mapInstance) {
             width: 10,
             materialType: mars3d.MaterialType.Image2,
             materialOptions: {
-              image: "https://data.mars3d.cn/img/textures/fence-top.png",
+              image: "https://server.mars3d.cn/mars3d-server/file/image/textures/fence-top.png",
               color: "#0b88e3"
             }
           },
@@ -112,7 +112,7 @@ export function onMounted(mapInstance) {
       console.log("加载JSON出错", error)
     })
 
-  mars3d.Util.fetchJson({ url: `http://data.mars3d.cn/file/geojson/areas/${xzqhCode}_full.json` }).then(function (geojson) {
+  mars3d.Util.fetchJson({ url: `https://server.mars3d.cn/mars3d-server/file/vector/geojson/areas/${xzqhCode}_full.json` }).then(function (geojson) {
     const arr = mars3d.Util.geoJsonToGraphics(geojson) // 解析geojson
     for (let i = 0; i < arr.length; i++) {
       const item = arr[i]
@@ -159,7 +159,7 @@ function addCenterGraphi(attr) {
     position: attr.centroid,
     style: {
       html: `<div class="mars-four-color mars3d-animation">
-                <img src="https://data.mars3d.cn/img/marker/bg/${getImage()}"  class="four-color_bg"></img>
+                <img src="https://server.mars3d.cn/mars3d-server/file/image/marker/bg/${getImage()}"  class="four-color_bg"></img>
                 <div class="four-color_name">${attr.name}</div>
             </div>`,
       horizontalOrigin: Cesium.HorizontalOrigin.LEFT,

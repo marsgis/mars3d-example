@@ -37,7 +37,7 @@ export function onUnmounted() {
 function addDemoGraphics() {
   // geojson图层
   const geoJsonLayer1 = new mars3d.layer.GeoJsonLayer({
-    url: "https://data.mars3d.cn/file/geojson/wuhan-line1.json",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/wuhan-line1.json",
     symbol: {
       type: "polylineC",
       styleOptions: {
@@ -56,7 +56,7 @@ function addDemoGraphics() {
   map.addLayer(geoJsonLayer1)
 
   const geoJsonLayer2 = new mars3d.layer.GeoJsonLayer({
-    url: "https://data.mars3d.cn/file/geojson/wuhan-line2.json",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/wuhan-line2.json",
     symbol: {
       type: "polylineC",
       styleOptions: {
@@ -75,7 +75,7 @@ function addDemoGraphics() {
   map.addLayer(geoJsonLayer2)
 
   const geoJsonLayer3 = new mars3d.layer.GeoJsonLayer({
-    url: "https://data.mars3d.cn/file/geojson/wuhan-line3.json",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/wuhan-line3.json",
     symbol: {
       type: "polylineC",
       styleOptions: {

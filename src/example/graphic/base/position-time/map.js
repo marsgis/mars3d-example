@@ -73,7 +73,7 @@ function addDemoGraphic11(graphicLayer) {
     frameRate: 1,
     showStop: true,
     model: {
-      url: "https://data.mars3d.cn/gltf/mars/man/walk.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/people/pedestrian.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 5,
       minimumPixelSize: 50
     },
@@ -107,7 +107,7 @@ function addDemoGraphic12(graphicLayer) {
       ]
     },
     style: {
-      image: "https://data.mars3d.cn/img/marker/point-red.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/point-red.png",
       horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
       verticalOrigin: Cesium.VerticalOrigin.BOTTOM
     },
@@ -131,7 +131,7 @@ function addDemoGraphic13(graphicLayer) {
       ]
     },
     style: {
-      image: "https://data.mars3d.cn/img/marker/point-yellow.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/point-yellow.png",
       horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
       verticalOrigin: Cesium.VerticalOrigin.BOTTOM
     },
@@ -315,7 +315,7 @@ export async function startDrawGraphic() {
       speed: 460
     },
     style: {
-      image: "https://data.mars3d.cn/img/marker/point-yellow.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/point-yellow.png",
       scale: 1,
       horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
       verticalOrigin: Cesium.VerticalOrigin.BOTTOM
@@ -331,7 +331,7 @@ export async function startDrawGraphic2() {
     type: "fixedRoute",
     showStop: true,
     model: {
-      url: "https://data.mars3d.cn/gltf/mars/man/walk.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/people/pedestrian.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 5,
       minimumPixelSize: 50
     },
@@ -340,7 +340,7 @@ export async function startDrawGraphic2() {
       materialType: mars3d.MaterialType.LineFlow,
       materialOptions: {
         color: "#00ffff",
-        image: "https://data.mars3d.cn/img/textures/arrow-small.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/arrow-small.png",
         repeat: new Cesium.Cartesian2(80, 1),
         speed: 30,
         bgColor: "rgba(0,255,255,0.3)"

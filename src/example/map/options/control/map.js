@@ -31,9 +31,9 @@ function initMap() {
     basemaps: [
       {
         name: "单张图片",
-        icon: "https://data.mars3d.cn/img/thumbnail/basemap/offline.png",
+        icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/offline.png",
         type: "image",
-        url: "https://data.mars3d.cn/img/map/world/world.jpg",
+        url: "https://server.mars3d.cn/mars3d-server/file/image/map/world/world.jpg",
         show: true
       }
     ]

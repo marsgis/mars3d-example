@@ -24,7 +24,7 @@ export function onUnmounted() {
 }
 
 function addDemoGraphics() {
-  mars3d.Util.fetchJson({ url: "https://data.mars3d.cn/file/apidemo/flights.json" }).then(function (data) {
+  mars3d.Util.fetchJson({ url: "https://server.mars3d.cn/mars3d-server/file/vector/apidata/flights.json" }).then(function (data) {
     const airports = data.airports.map(function (item) {
       return {
         name: item[0],

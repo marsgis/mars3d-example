@@ -32,7 +32,7 @@ export function addGaodeLayer() {
     layer: "time",
     minimumTerrainLevel: 4,
     minimumLevel: 4,
-    proxy: "//server.mars3d.cn/proxy/"
+    proxy: "https://server.mars3d.cn/mars3d-server/proxy/"
   })
   map.addLayer(tileLayer)
 }

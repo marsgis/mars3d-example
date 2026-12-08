@@ -28,11 +28,11 @@ export function onMounted(mapInstance) {
 
   pointLayer = new mars3d.layer.GeoJsonLayer({
     name: "体育设施点",
-    url: "https://data.mars3d.cn/file/geojson/hfty-point.json",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/hfty-point.json",
     symbol: {
       styleOptions: {
         ...pointStyle,
-        image: "https://data.mars3d.cn/img/marker/mark-blue.png"
+        image: "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-blue.png"
       }
     },
     popup: "{项目名称}",
@@ -60,7 +60,7 @@ export function drawPoint() {
       type: "billboard",
       style: {
         ...pointStyle,
-        image: "https://data.mars3d.cn/img/marker/route-start.png"
+        image: "https://server.mars3d.cn/mars3d-server/file/image/marker/route-start.png"
       }
     })
     .then((graphic) => {
@@ -82,7 +82,7 @@ function clickPoint(position) {
     position,
     style: {
       ...pointStyle,
-      image: "https://data.mars3d.cn/img/marker/route-start.png"
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/route-start.png"
     },
     popup: "查询点"
   })
@@ -112,7 +112,7 @@ function clickPoint(position) {
       materialType: mars3d.MaterialType.LineFlow,
       materialOptions: {
         color: "rgba(89,249,255,0.8)",
-        image: "https://data.mars3d.cn/img/textures/line-tarans.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-tarans.png",
         speed: 8
       }
     }
@@ -150,7 +150,7 @@ function updateSelect(graphic) {
   if (graphic) {
     selectGraphic = graphic
     selectGraphic.setStyle({
-      image: "https://data.mars3d.cn/img/marker/mark-red.png"
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-red.png"
     })
   }
 }
@@ -161,7 +161,7 @@ export function removeSelect() {
   }
 
   selectGraphic.setStyle({
-    image: "https://data.mars3d.cn/img/marker/mark-blue.png"
+    image: "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-blue.png"
   })
   selectGraphic = undefined
 }

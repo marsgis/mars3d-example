@@ -54,7 +54,7 @@ const floods = []
 
 // 加载洪水数据
 async function loadAndRenderGeoJSON(fileIndex) {
-  const url = `//data.mars3d.cn/file/apidemo/floods/${fileIndex}.json`
+  const url = `https://server.mars3d.cn/mars3d-server/file/vector/apidata/floods/${fileIndex}.json`
   const features = await mars3d.Util.sendAjax({ url })
   const instances = []
   features.forEach((item) => {

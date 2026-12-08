@@ -49,7 +49,7 @@ function addStaticGraphic() {
     name: "红方指挥所",
     position: [116.33981, 30.860834, 430.3],
     style: {
-      image: "https://data.mars3d.cn/img/marker/camp-red.png"
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/camp-red.png"
     }
   })
   graphicLayer.addGraphic(graphicRedCamp)
@@ -58,7 +58,7 @@ function addStaticGraphic() {
     name: "红方雷达模型",
     position: [115.947263, 30.835768, 260.2],
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/leida.glb",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/satelliteradarstation.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 1,
       minimumPixelSize: 40
     }
@@ -99,7 +99,7 @@ function addStaticGraphic() {
       closure: true,
       materialType: mars3d.MaterialType.LineFlow,
       materialOptions: {
-        image: "https://data.mars3d.cn/img/textures/fence.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/fence.png",
         color: "#FF0004",
         speed: 10, // 速度，建议取值范围1-100
         axisY: true
@@ -113,7 +113,7 @@ function addStaticGraphic() {
     name: "蓝方雷达模型",
     position: [118.795298, 32.06146, 8.2],
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/leida.glb",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/satelliteradarstation.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 1,
       minimumPixelSize: 40
     }
@@ -161,7 +161,7 @@ function addStaticGraphic() {
       maximumConeDegree: 90, // 半球
       materialType: mars3d.MaterialType.WallScroll,
       materialOptions: {
-        image: "https://data.mars3d.cn/img/textures/line-color-azure.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-color-azure.png",
         color: "#00ffff",
         count: 1.0,
         speed: 20,
@@ -190,7 +190,7 @@ function addStaticGraphic() {
       closure: true,
       materialType: mars3d.MaterialType.LineFlow,
       materialOptions: {
-        image: "https://data.mars3d.cn/img/textures/fence.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/fence.png",
         color: "#0000ff",
         speed: 10, // 速度，建议取值范围1-100
         axisY: true
@@ -368,19 +368,19 @@ function addDynamicsGraphic() {
         materialType: mars3d.MaterialType.LineFlow,
         materialOptions: {
           color: item.color,
-          image: "https://data.mars3d.cn/img/textures/line-tarans.png",
+          image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-tarans.png",
           speed: 4
         }
       },
       model: {
-        url: "https://data.mars3d.cn/gltf/mars/zhanji.glb",
+        url: "https://server.mars3d.cn/mars3d-server/model/aircraft/fighter.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
         scale: 0.01,
         minimumPixelSize: 50,
         show: true
       },
       billboard: {
         show: false,
-        image: "https://data.mars3d.cn/img/marker/plane_blue.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/marker/plane-blue.png",
         color: item.color,
         scale: 0.2,
         distanceDisplayCondition: true,
@@ -395,7 +395,7 @@ function addDynamicsGraphic() {
   const arrMissile = [
     {
       name: "红方导弹1",
-      image: "https://data.mars3d.cn/img/marker/missile_red.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/missile_red.png",
       list: [
         { time: "2017/08/25 08:00:32", lng: 117.200792, lat: 31.665817, alt: 1800 },
         { time: "2017/08/25 08:00:34", lng: 117.238481, lat: 31.827555, alt: 1800 }
@@ -403,7 +403,7 @@ function addDynamicsGraphic() {
     },
     {
       name: "红方导弹2",
-      image: "https://data.mars3d.cn/img/marker/missile_red.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/missile_red.png",
       list: [
         { time: "2017/08/25 08:00:30", lng: 117.135403, lat: 31.852591, alt: 1800 },
         { time: "2017/08/25 08:00:33", lng: 117.461582, lat: 31.888292, alt: 1800 }
@@ -411,7 +411,7 @@ function addDynamicsGraphic() {
     },
     {
       name: "红方导弹3",
-      image: "https://data.mars3d.cn/img/marker/missile_red.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/missile_red.png",
       list: [
         { time: "2017/08/25 08:00:41", lng: 117.144977, lat: 31.984587, alt: 1800 },
         { time: "2017/08/25 08:00:45", lng: 117.416821, lat: 31.983683, alt: 1800 }
@@ -419,7 +419,7 @@ function addDynamicsGraphic() {
     },
     {
       name: "红方导弹4",
-      image: "https://data.mars3d.cn/img/marker/missile_red.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/missile_red.png",
       list: [
         { time: "2017/08/25 08:00:52", lng: 117.271061, lat: 31.837848, alt: 1800 },
         { time: "2017/08/25 08:00:55", lng: 117.379996, lat: 31.770719, alt: 1800 }
@@ -427,7 +427,7 @@ function addDynamicsGraphic() {
     },
     {
       name: "蓝方导弹1",
-      image: "https://data.mars3d.cn/img/marker/missile_blue.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/missile_blue.png",
       list: [
         { time: "2017/08/25 08:00:48", lng: 117.531423, lat: 31.732342, alt: 1800 },
         { time: "2017/08/25 08:00:52", lng: 117.296763, lat: 31.740295, alt: 1800 }
@@ -504,7 +504,7 @@ function addDynamicsGraphic() {
         forwardExtrapolationType: Cesium.ExtrapolationType.NONE // 在最后1个结束时间之后，NONE时不显示，HOLD时显示结束时间对应坐标位置
       },
       style: {
-        image: "https://data.mars3d.cn/img/marker/fire.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/marker/fire.png",
         scale: 1.0,
         alignedAxis: true
       }

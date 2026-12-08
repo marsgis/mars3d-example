@@ -34,7 +34,7 @@ async function addDemoLayer1() {
     const label = new mars3d.graphic.BillboardPrimitive({
       position: [item.lng, item.lat, item.z],
       style: {
-        image: "https://data.mars3d.cn/img/marker/mark-blue.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-blue.png",
         horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
         verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
         scaleByDistance: new Cesium.NearFarScalar(1000, 0.7, 5000000, 0.3),
@@ -123,7 +123,7 @@ function bindLayerEvent() {
                     <td>地址：</td> <td>${item.address}</td>
                   </tr>
                   <tr>
-                    <td>视频：</td> <td><video src='http://data.mars3d.cn/file/video/lukou.mp4' controls autoplay style="width: 300px;" ></video></td>
+                    <td>视频：</td> <td><video src='https://server.mars3d.cn/mars3d-server/file/video/lukou.mp4' controls autoplay style="width: 300px;" ></video></td>
                   </tr>
                 </table>`
     return inthtml

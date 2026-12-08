@@ -29,8 +29,8 @@ export function addTerrainClip(height) {
   terrainClip = new mars3d.thing.TerrainClip({
     stylePit: {
       diffHeight: height, // 井的深度
-      image: "https://data.mars3d.cn/img/textures/poly-stone.jpg",
-      imageBottom: "https://data.mars3d.cn/img/textures/poly-soil.jpg",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-stone.jpg",
+      imageBottom: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-soil.jpg",
       splitNum: 80 // 井边界插值数
     }
   })

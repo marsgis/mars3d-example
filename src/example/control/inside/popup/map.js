@@ -58,7 +58,7 @@ export function bindLayerDemo() {
 
   geoJsonLayer = new mars3d.layer.GeoJsonLayer({
     name: "标绘示例数据",
-    url: "https://data.mars3d.cn/file/geojson/mars3d-draw.json"
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/graphic/mars3d-draw.json"
   })
   map.addLayer(geoJsonLayer)
 
@@ -101,7 +101,7 @@ export function bindLayerDemo2() {
 
   geoJsonLayer = new mars3d.layer.GeoJsonLayer({
     name: "标绘示例数据",
-    url: "https://data.mars3d.cn/file/geojson/mars3d-draw.json",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/graphic/mars3d-draw.json",
     // popup按属性字段配置，可以是字符串模板或数组
     // popup: 'all', //显示所有属性，常用于测试
     // popup: '{name} {type}',
@@ -111,7 +111,7 @@ export function bindLayerDemo2() {
       { field: "type", name: "类型", format: "test_formatFun" },
       {
         type: "html",
-        html: "<label>视频</label><video src='http://data.mars3d.cn/file/video/lukou.mp4' controls autoplay style=\"width: 300px;\" ></video>"
+        html: "<label>视频</label><video src='https://server.mars3d.cn/mars3d-server/file/video/lukou.mp4' controls autoplay style=\"width: 300px;\" ></video>"
       }
     ],
     popupOptions: {
@@ -126,7 +126,7 @@ export function bindLayerDemo3() {
 
   geoJsonLayer = new mars3d.layer.GeoJsonLayer({
     name: "标绘示例数据",
-    url: "https://data.mars3d.cn/file/geojson/mars3d-draw.json",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/graphic/mars3d-draw.json",
     popup: {
       type: "iframe",
       url: `//player.bilibili.com/player.html?isOutside=true&aid=464541155&bvid=BV1PL41177SS&from={id}`,
@@ -143,7 +143,7 @@ export function bindLayerTemplateDemo() {
 
   geoJsonLayer = new mars3d.layer.GeoJsonLayer({
     name: "标绘示例数据",
-    url: "https://data.mars3d.cn/file/geojson/mars3d-draw.json"
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/graphic/mars3d-draw.json"
   })
   map.addLayer(geoJsonLayer)
 
@@ -235,7 +235,7 @@ export function bindGraphicDemo2() {
   const graphic = new mars3d.graphic.BillboardEntity({
     position: new mars3d.LngLatPoint(116.328539, 30.978731, 1521),
     style: {
-      image: "https://data.mars3d.cn/img/marker/point-red.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/point-red.png",
       horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
       verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
       label: {
@@ -319,10 +319,10 @@ export function bindGraphicDynamicAttrDemo() {
   removeDemoLayer()
 
   geoJsonLayer = new mars3d.layer.GeoJsonLayer({
-    url: "https://data.mars3d.cn/file/geojson/hfty-point.json",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/hfty-point.json",
     symbol: {
       styleOptions: {
-        image: "https://data.mars3d.cn/img/marker/mark-red.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-red.png",
         verticalOrigin: Cesium.VerticalOrigin.BOTTOM
       }
     },

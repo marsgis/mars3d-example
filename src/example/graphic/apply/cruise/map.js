@@ -150,7 +150,7 @@ function addEllipsoidGraphics({ position, name, ellipsoidStyle, title, desc }) {
     name: name + "地面站模型",
     position,
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/leida.glb",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/satelliteradarstation.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 1,
       minimumPixelSize: 40,
       clampToGround: true
@@ -212,7 +212,7 @@ function addCircleFixRoute() {
     },
     autoStop: true, // 到达终点自动停止
     model: {
-      url: "https://data.mars3d.cn/gltf/mars/zhanji.glb",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/fighter.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 0.01,
       minimumPixelSize: 50
     },
@@ -360,7 +360,7 @@ function addAttackPlane(startPosition) {
     },
     autoStop: true, // 到达终点自动停止
     model: {
-      url: "https://data.mars3d.cn/gltf/mars/zhanji.glb",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/fighter.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 0.01,
       minimumPixelSize: 50
     },
@@ -426,7 +426,7 @@ function addWeixinGraphic() {
     name: "卫星模型",
     position: point,
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/weixin.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/satellite.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 30
     }
   })

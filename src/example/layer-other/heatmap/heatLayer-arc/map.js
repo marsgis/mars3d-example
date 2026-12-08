@@ -26,7 +26,7 @@ function addLayer() {
 
   // 加载城市模型
   const tilesetLayer = new mars3d.layer.TilesetLayer({
-    url: "https://data.mars3d.cn/3dtiles/jzw-hefei/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/jzw-hefei/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     maximumScreenSpaceError: 1,
     style: {
       color: {

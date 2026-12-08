@@ -11,16 +11,16 @@ export const mapOptions = {
   terrain: {
     type: "gee",
     url: "http://www.earthenterprise.org/3d",
-    // "proxy": "//server.mars3d.cn/proxy/",
+    // "proxy": "https://server.mars3d.cn/mars3d-server/proxy/",
     show: true
   },
   basemaps: [
     {
       name: "GEE地图",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/osm.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/osm.png",
       type: "gee",
       url: "http://www.earthenterprise.org/3d",
-      // "proxy": "//server.mars3d.cn/proxy/",
+      // "proxy": "https://server.mars3d.cn/mars3d-server/proxy/",
       show: true
     }
   ]

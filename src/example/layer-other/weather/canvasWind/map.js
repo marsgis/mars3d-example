@@ -106,7 +106,7 @@ export async function loadHongkongData() {
   })
 
   // 取数据
-  const res = await mars3d.Util.fetchJson({ url: "https://data.mars3d.cn/file/apidemo/wind-hongkong.json" })
+  const res = await mars3d.Util.fetchJson({ url: "https://server.mars3d.cn/mars3d-server/file/vector/apidata/wind-hongkong.json" })
   canvasWindLayer.setData(res)
 }
 // 加载局部数据2
@@ -119,7 +119,7 @@ export async function loadDongnanData1() {
   })
 
   // 访问windpoint.json后端接口，取数据
-  const res = await mars3d.Util.fetchJson({ url: "https://data.mars3d.cn/file/apidemo/wind-singapore.json" })
+  const res = await mars3d.Util.fetchJson({ url: "https://server.mars3d.cn/mars3d-server/file/vector/apidata/wind-singapore.json" })
   canvasWindLayer.setData(res)
 
   setTimeout(function () {
@@ -143,7 +143,7 @@ export async function loadDongnanData2() {
   })
 
   // 访问windpoint.json后端接口，取数据
-  const res = await mars3d.Util.fetchJson({ url: "https://data.mars3d.cn/file/apidemo/wind-singapore-ocean.json" })
+  const res = await mars3d.Util.fetchJson({ url: "https://server.mars3d.cn/mars3d-server/file/vector/apidata/wind-singapore-ocean.json" })
   canvasWindLayer.setData(res)
 }
 
@@ -159,7 +159,7 @@ export async function loadEarthData() {
   })
 
   // 建议用后面qingxiNCData()清洗数据后直接加载json，当前只是为了演示nc的加载
-  const data = await loadNetCDF("https://data.mars3d.cn/file/apidemo/wind.nc")
+  const data = await loadNetCDF("https://server.mars3d.cn/mars3d-server/file/vector/apidata/wind.nc.json")
   console.log("数据加载解析完成", data)
   canvasWindLayer.setData(data)
 
@@ -219,7 +219,7 @@ function loadNetCDF(filePath) {
 
 // 【清洗nc数据】无论你数据原始什么格式，建议都按api组织下新json数据，后期加载都用新数据提高效率
 // async function qingxiNCData() {
-//   const newData = await loadNetCDF("https://data.mars3d.cn/file/apidemo/wind.nc")
+//   const newData = await loadNetCDF("https://server.mars3d.cn/mars3d-server/file/vector/apidata/wind.nc.json")
 //   mars3d.Util.downloadFile("newWindData.json", JSON.stringify(newData))
 // }
 

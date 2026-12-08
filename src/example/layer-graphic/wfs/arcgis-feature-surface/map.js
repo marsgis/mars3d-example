@@ -13,14 +13,7 @@ export const mapOptions = {
 export function onMounted(mapInstance) {
   map = mapInstance // 记录首次创建的map
 
-  // 添加参考三维模型
-  const tiles3dLayer = new mars3d.layer.TilesetLayer({
-    name: "合肥国家大学科技园",
-    url: "https://data.mars3d.cn/3dtiles/qx-hfdxy/tileset.json",
-    position: { alt: 80 },
-    maximumScreenSpaceError: 1
-  })
-  map.addLayer(tiles3dLayer)
+
 
   const graphicLayer = new mars3d.layer.ArcGisWfsLayer({
     name: "兴趣点",
@@ -30,7 +23,7 @@ export function onMounted(mapInstance) {
     symbol: {
       type: "billboardP",
       styleOptions: {
-        image: "https://data.mars3d.cn/img/marker/mark-blue.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-blue.png",
         verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
         label: {
           text: "{NAME}",

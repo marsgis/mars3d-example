@@ -56,7 +56,7 @@ function addDemoGraphic1(graphicLayer) {
       scaleEnabled: false
     },
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/jingche/jingche.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/vehicle/policecar.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 20,
       minimumPixelSize: 50,
       heading: 90,
@@ -177,7 +177,7 @@ function addDemoGraphic2(graphicLayer) {
     name: "风机",
     position: [116.35104, 30.86225, 374.4],
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/fengche.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/energy/windturbine.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       heading: 270,
       scale: 30,
       minimumPixelSize: 100,
@@ -188,7 +188,7 @@ function addDemoGraphic2(graphicLayer) {
       distanceDisplayCondition_far: 9000,
       distanceDisplayBillboard: {
         // 当视角距离超过一定距离(distanceDisplayCondition_far定义的) 后显示为图标对象的样式
-        image: "https://data.mars3d.cn/img/marker/square.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/marker/square.png",
         scale: 1
       },
 
@@ -213,7 +213,7 @@ function addDemoGraphic3(graphicLayer) {
     name: "汽车",
     position: [116.349194, 30.864603, 376],
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/qiche.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/vehicle/car.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 0.5,
       // minimumPixelSize: 50,
       silhouette: false,
@@ -270,7 +270,7 @@ function addDemoGraphic4(graphicLayer) {
       ]
     },
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/wrj.glb",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/drone.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 0.1,
       minimumPixelSize: 20,
 
@@ -279,7 +279,7 @@ function addDemoGraphic4(graphicLayer) {
       distanceDisplayCondition_far: 8000,
       distanceDisplayBillboard: {
         // 当视角距离超过一定距离(distanceDisplayCondition_far定义的) 后显示为图标对象的样式
-        image: "https://data.mars3d.cn/img/marker/svg/huojian.svg",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/marker/svg/huojian.svg",
         scale: 0.5,
         alignedAxis: true
       }
@@ -310,7 +310,7 @@ export function addRandomGraphicByCount(count) {
     const graphic = new mars3d.graphic.ModelEntity({
       position,
       style: {
-        url: "https://data.mars3d.cn/gltf/mars/qiche.gltf",
+        url: "https://server.mars3d.cn/mars3d-server/model/vehicle/car.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
         scale: 10
       },
       attr: { index }
@@ -328,7 +328,7 @@ export async function startDrawGraphic() {
     type: "model",
     style: {
       scale: 10,
-      url: "https://data.mars3d.cn/gltf/mars/firedrill/xiaofangche.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/vehicle/firetruck.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       label: {
         // 不需要文字时，去掉label配置即可
         text: "可以同时支持文字",

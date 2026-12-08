@@ -71,7 +71,7 @@ function addDemoGraphic1(graphicLayer) {
       // 动画线材质
       materialType: mars3d.MaterialType.LineFlow,
       materialOptions: {
-        image: "https://data.mars3d.cn/img/textures/fence.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/fence.png",
         color: "#00ff00",
         mixt: true,
         speed: 10,
@@ -167,7 +167,7 @@ function addDemoGraphic2(graphicLayer) {
       // 动画线材质
       materialType: mars3d.MaterialType.LineFlow,
       materialOptions: {
-        image: "https://data.mars3d.cn/img/textures/arrow.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/arrow.png",
         color: Cesium.Color.CHARTREUSE,
         repeat: new Cesium.Cartesian2(30, 1),
         speed: 20
@@ -194,7 +194,7 @@ function addDemoGraphic3(graphicLayer) {
       // 动画线材质
       materialType: mars3d.MaterialType.LineFlow,
       materialOptions: {
-        image: "https://data.mars3d.cn/img/textures/fence.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/fence.png",
         color: "#00ffff",
         speed: 10,
         axisY: true
@@ -216,10 +216,10 @@ function addDemoGraphic4(graphicLayer) {
       materialType: mars3d.MaterialType.LineFlow,
       materialOptions: {
         // 动画线材质
-        image: "https://data.mars3d.cn/img/textures/fence.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/fence.png",
         axisY: true,
         color: "#ff0000",
-        image2: "https://data.mars3d.cn/img/textures/tanhao.png",
+        image2: "https://server.mars3d.cn/mars3d-server/file/image/textures/tanhao.png",
         color2: "#ffff00",
         speed: 10
       }
@@ -289,7 +289,7 @@ function addDemoGraphic6(graphicLayer) {
       materialType: mars3d.MaterialType.LineFlow,
       materialOptions: {
         // 动画线材质
-        image: "https://data.mars3d.cn/img/textures/arrow.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/arrow.png",
         color: "#00eba8",
         repeat: new Cesium.Cartesian2(20, 1),
         speed: 20
@@ -376,7 +376,7 @@ function getColorRampCanvas(elevationRamp) {
 
 // 边界墙绘制
 function addDemoGraphic9(graphicLayer) {
-  const url = "https://data.mars3d.cn/file/geojson/areas/340100.json"
+  const url = "https://server.mars3d.cn/mars3d-server/file/vector/geojson/areas/340100.json"
   mars3d.Util.fetchJson({ url }).then(function (data) {
     const arr = mars3d.Util.geoJsonToGraphics(data) // 解析geojson
     for (let i = 0; i < arr.length; i++) {
@@ -387,7 +387,7 @@ function addDemoGraphic9(graphicLayer) {
           diffHeight: 3000,
           materialType: mars3d.MaterialType.LineFlow,
           materialOptions: {
-            image: "https://data.mars3d.cn/img/textures/fence.png",
+            image: "https://server.mars3d.cn/mars3d-server/file/image/textures/fence.png",
             color: "#bdf700",
             repeat: new Cesium.Cartesian2(5, 1),
             axisY: true, // 方向，true时上下，false左右
@@ -417,7 +417,7 @@ function addDemoGraphic10() {
       diffHeight: 500,
       materialType: mars3d.MaterialType.WallScroll,
       materialOptions: {
-        image: "https://data.mars3d.cn/img/textures/fence.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/fence.png",
         color: Cesium.Color.CHARTREUSE,
         count: 3,
         speed: 20,
@@ -436,7 +436,7 @@ function addDemoGraphic11() {
       diffHeight: 800,
       materialType: mars3d.MaterialType.Image2,
       color: "#ff0000",
-      image: "https://data.mars3d.cn/img/textures/arrow-top.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/textures/arrow-top.png",
       riseAnimationDuration: 5// 执行生长动画的时长（内部执行startRiseAnimation方法）
     },
     attr: { remark: "示例11" }

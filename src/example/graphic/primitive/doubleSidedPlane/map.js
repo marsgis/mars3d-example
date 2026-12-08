@@ -42,7 +42,7 @@ function addDemoGraphic1(graphicLayer) {
   const graphic = new mars3d.graphic.DoubleSidedPlane({
     position: [116.282587, 30.859197, 544.31],
     style: {
-      image: "https://data.mars3d.cn/img/textures/wzplane.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/textures/wzplane.png",
       dimensions_x: 5000,
       dimensions_y: 2500,
       heading: 90
@@ -138,7 +138,7 @@ function addDemoGraphic3(graphicLayer) {
   const graphic = new mars3d.graphic.DoubleSidedPlane({
     position: new mars3d.LngLatPoint(116.392526, 30.903729, 933.55),
     style: {
-      image: "https://data.mars3d.cn/img/textures/wzplane.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/textures/wzplane.png",
       dimensions_x: 2000,
       dimensions_y: 1000,
       heading: 45,
@@ -183,7 +183,7 @@ export function addRandomGraphicByCount(count) {
     const graphic = new mars3d.graphic.DoubleSidedPlane({
       position,
       style: {
-        image: "https://data.mars3d.cn/img/textures/wzplane.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/wzplane.png",
         dimensions_x: 1000,
         dimensions_y: 500,
         heading: Math.random() * 100
@@ -202,7 +202,7 @@ export async function startDrawGraphic() {
   const graphic = await graphicLayer.startDraw({
     type: "doubleSidedPlane",
     style: {
-      image: "https://data.mars3d.cn/img/textures/wzplane.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/textures/wzplane.png",
       dimensions_x: 2000,
       dimensions_y: 1000
     }

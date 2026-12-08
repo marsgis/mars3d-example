@@ -17,7 +17,7 @@ export function onMounted(mapInstance) {
   // 添加三维模型
   const tiles3dLayer = new mars3d.layer.TilesetLayer({
     name: "校园",
-    url: "https://data.mars3d.cn/3dtiles/qx-xuexiao/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/qx-xuexiao/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     position: { alt: 279.0 },
     maximumScreenSpaceError: 1
   })
@@ -26,7 +26,7 @@ export function onMounted(mapInstance) {
   // 创建单体化图层
   tiles3dLayerDTH = new mars3d.layer.TilesetLayer({
     name: "学校-单体",
-    url: "https://data.mars3d.cn/3dtiles/qx-xuexiao-dth/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/qx-xuexiao-dth/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     position: { alt: 217 },
     classificationType: Cesium.ClassificationType.CESIUM_3D_TILE,
     style: {

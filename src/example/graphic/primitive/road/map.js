@@ -51,7 +51,7 @@ function addDemoGraphic1() {
       [117.216706, 31.794731, 39.96]
     ],
     style: {
-      image: "https://data.mars3d.cn/img/textures/road.jpg",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/textures/road.jpg",
       width: 15,
       height: 1
     }
@@ -78,7 +78,7 @@ export function addRandomGraphicByCount(count) {
     const graphic = new mars3d.graphic.Road({
       positions: [pt1, position, pt2],
       style: {
-        image: "https://data.mars3d.cn/img/textures/road.jpg",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/road.jpg",
         width: result.radius * 0.2,
         height: 30
       },
@@ -96,7 +96,7 @@ export async function startDrawGraphic() {
   const graphic = await graphicLayer.startDraw({
     type: "road",
     style: {
-      image: "https://data.mars3d.cn/img/textures/road.jpg",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/textures/road.jpg",
       width: 15,
       height: 1,
       opacity: 1

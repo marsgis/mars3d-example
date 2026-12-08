@@ -131,7 +131,7 @@ function addDemoGraphic4(graphicLayer) {
   // const graphic = new mars3d.graphic.DivGraphic({
   //   position: [116.79013, 31.164872, 289],
   //   style: {
-  //     html: '<img src="https://data.mars3d.cn/img/marker/gif/typhoon.gif" style="width:50px;height:50px;" ></img>',
+  //     html: '<img src="https://server.mars3d.cn/mars3d-server/file/image/marker/gif/typhoon.gif" style="width:50px;height:50px;" ></img>',
   //     distanceDisplayCondition: new Cesium.DistanceDisplayCondition(0, 200000), // 按视距距离显示
   //     horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
   //     verticalOrigin: Cesium.VerticalOrigin.CENTER
@@ -144,7 +144,7 @@ function addDemoGraphic4(graphicLayer) {
   const graphic = new mars3d.graphic.DivGif({
     position: [116.79013, 31.164872, 289],
     style: {
-      image: "https://data.mars3d.cn/img/marker/gif/typhoon.gif",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/gif/typhoon.gif",
       width: 50,
       height: 50,
       distanceDisplayCondition: new Cesium.DistanceDisplayCondition(0, 200000) // 按视距距离显示

@@ -84,7 +84,7 @@ export function startPoint(type) {
     .startDraw({
       type: "billboard",
       style: {
-        image: "https://data.mars3d.cn/img/marker/route-start.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/marker/route-start.png",
         horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
         verticalOrigin: Cesium.VerticalOrigin.BOTTOM
       }
@@ -117,7 +117,7 @@ export function endPoint(type) {
     .startDraw({
       type: "billboard",
       style: {
-        image: "https://data.mars3d.cn/img/marker/route-end.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/marker/route-end.png",
         horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
         verticalOrigin: Cesium.VerticalOrigin.BOTTOM
       }

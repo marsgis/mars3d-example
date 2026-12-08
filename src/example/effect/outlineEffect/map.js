@@ -18,7 +18,7 @@ export function onMounted(mapInstance) {
   // 加模型
   const tiles3dLayer = new mars3d.layer.TilesetLayer({
     name: "石化工厂",
-    url: "https://data.mars3d.cn/3dtiles/max-shihua/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/max-shihua/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     position: { lng: 117.077158, lat: 31.659116, alt: -2.0 },
     maximumScreenSpaceError: 1,
     flyTo: true
@@ -34,7 +34,7 @@ export function onMounted(mapInstance) {
     name: "汽车",
     position: Cesium.Cartesian3.fromDegrees(117.074035, 31.660459, 40),
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/qiche.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/vehicle/car.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 1,
       minimumPixelSize: 50
     }

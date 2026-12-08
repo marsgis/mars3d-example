@@ -23,7 +23,7 @@ export function onMounted(mapInstance) {
 
   // 加个模型
   const tilesetLayer = new mars3d.layer.TilesetLayer({
-    url: "https://data.mars3d.cn/3dtiles/qx-simiao/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/qx-simiao/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     position: { alt: 38.8 },
     maximumScreenSpaceError: 1,
     shadows: Cesium.ShadowMode.ENABLED
@@ -74,7 +74,7 @@ function addTestGrraphic() {
   const graphic2 = new mars3d.graphic.ModelEntity({
     position: [119.030328, 33.58953, 15.6],
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/fengche.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/energy/windturbine.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 20,
       hasShadows: true
     }

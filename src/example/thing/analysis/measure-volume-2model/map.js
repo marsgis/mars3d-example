@@ -64,7 +64,7 @@ async function initTilesets() {
 
   baseTileset = new mars3d.layer.TilesetLayer({
     name: "基础模型",
-    url: "https://data.mars3d.cn/3dtiles/qx-gongdi-0918/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/qx-gongdi-0918/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     position: { alt: 26.6 },
     maximumScreenSpaceError: 1
   })
@@ -72,7 +72,7 @@ async function initTilesets() {
 
   compareTileset = new mars3d.layer.TilesetLayer({
     name: "比较模型",
-    url: "https://data.mars3d.cn/3dtiles/qx-gongdi-1108/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/qx-gongdi-1108/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     position: { alt: 26.6 },
     maximumScreenSpaceError: 1
   })

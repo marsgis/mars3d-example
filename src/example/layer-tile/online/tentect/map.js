@@ -15,7 +15,7 @@ export const mapOptions = {
   basemaps: [
     {
       name: "腾讯电子",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/gaode_vec.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/gaode_vec.png",
       type: "tencent",
       layer: "vec",
       show: true,
@@ -23,7 +23,7 @@ export const mapOptions = {
     },
     {
       name: "腾讯影像",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/gaode_img.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/gaode_img.png",
       type: "group",
       layers: [
         { name: "底图", type: "tencent", layer: "img_d" },
@@ -33,7 +33,7 @@ export const mapOptions = {
     },
     {
       name: "腾讯深蓝色",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/my_blue.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/my_blue.png",
       type: "tencent",
       layer: "custom",
       style: "4",

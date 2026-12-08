@@ -37,7 +37,7 @@ export function onMounted(mapInstance) {
 
   const borderWall = new mars3d.layer.GeoJsonLayer({
     name: "边界墙",
-    url: `//data.mars3d.cn/file/geojson/areas/${xzqhCode}.json`,
+    url: `https://server.mars3d.cn/mars3d-server/file/vector/geojson/areas/${xzqhCode}.json`,
     symbol: {
       type: "wallP",
       styleOptions: {
@@ -45,7 +45,7 @@ export function onMounted(mapInstance) {
         diffHeight: wallHeight, // 墙高
         materialType: mars3d.MaterialType.Image2,
         materialOptions: {
-          image: "https://data.mars3d.cn/img/textures/fence-top.png",
+          image: "https://server.mars3d.cn/mars3d-server/file/image/textures/fence-top.png",
           color: "#4881A7"
         }
       }
@@ -70,7 +70,7 @@ export function onUnmounted() {
  * @returns {void} 无
  */
 async function addGraphics() {
-  const url = `//data.mars3d.cn/file/geojson/areas/${xzqhCode}_full.json`
+  const url = `https://server.mars3d.cn/mars3d-server/file/vector/geojson/areas/${xzqhCode}_full.json`
   const geojson = await mars3d.Util.fetchJson({ url: url })
 
   const arr = mars3d.Util.geoJsonToGraphics(geojson) // 解析geojson

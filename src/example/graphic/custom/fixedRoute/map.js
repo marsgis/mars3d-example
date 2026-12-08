@@ -56,7 +56,7 @@ function addRoamLines() {
         ]
       },
       model: {
-        url: "https://data.mars3d.cn/gltf/mars/zhanji.glb",
+        url: "https://server.mars3d.cn/mars3d-server/model/aircraft/fighter.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
         scale: 0.01,
         minimumPixelSize: 60
       },
@@ -84,12 +84,12 @@ function addRoamLines() {
       },
       model: {
         show: true,
-        url: "https://data.mars3d.cn/gltf/mars/MQ-9-Predator.glb",
+        url: "https://server.mars3d.cn/mars3d-server/model/aircraft/mq9drone.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
         scale: 1,
         minimumPixelSize: 60
       },
       billboard: {
-        image: "https://data.mars3d.cn/img/marker/svg/huojian.svg",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/marker/svg/huojian.svg",
         scale: 0.3
       },
       path: {
@@ -117,7 +117,7 @@ function addRoamLines() {
       },
       showStop: false,
       model: {
-        url: "https://data.mars3d.cn/gltf/mars/zhanji.glb",
+        url: "https://server.mars3d.cn/mars3d-server/model/aircraft/fighter.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
         scale: 0.01,
         minimumPixelSize: 60
       },
@@ -143,7 +143,7 @@ function addRoamLines() {
         ]
       },
       model: {
-        url: "https://data.mars3d.cn/gltf/mars/MQ-9-Predator.glb",
+        url: "https://server.mars3d.cn/mars3d-server/model/aircraft/mq9drone.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
         scale: 1,
         minimumPixelSize: 60
       },
@@ -163,7 +163,7 @@ function addRoamLines() {
         ]
       },
       model: {
-        url: "https://data.mars3d.cn/gltf/mars/zhanji.glb",
+        url: "https://server.mars3d.cn/mars3d-server/model/aircraft/fighter.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
         scale: 0.01,
         minimumPixelSize: 60
       },
@@ -187,7 +187,7 @@ function addRoamLines() {
         ]
       },
       model: {
-        url: "https://data.mars3d.cn/gltf/mars/MQ-9-Predator.glb",
+        url: "https://server.mars3d.cn/mars3d-server/model/aircraft/mq9drone.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
         scale: 1,
         minimumPixelSize: 60
       },
@@ -213,7 +213,7 @@ function addRoamLines() {
         ]
       },
       model: {
-        url: "https://data.mars3d.cn/gltf/mars/zhanji.glb",
+        url: "https://server.mars3d.cn/mars3d-server/model/aircraft/fighter.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
         scale: 0.01,
         minimumPixelSize: 60
       },
@@ -238,7 +238,7 @@ function addRoamLines() {
         ]
       },
       model: {
-        url: "https://data.mars3d.cn/gltf/mars/MQ-9-Predator.glb",
+        url: "https://server.mars3d.cn/mars3d-server/model/aircraft/mq9drone.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
         scale: 1,
         minimumPixelSize: 60
       },
@@ -246,7 +246,7 @@ function addRoamLines() {
         width: 10,
         materialType: mars3d.MaterialType.LineFlow,
         materialOptions: {
-          image: "https://data.mars3d.cn/img/textures/line-arrow-blue.png",
+          image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-arrow-blue.png",
           color: "#ff0000",
           mixt: true,
           speed: 20,
@@ -266,7 +266,7 @@ function addRoamLines() {
         ]
       },
       model: {
-        url: "https://data.mars3d.cn/gltf/mars/zhanji.glb",
+        url: "https://server.mars3d.cn/mars3d-server/model/aircraft/fighter.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
         scale: 0.01,
         minimumPixelSize: 60
       },
@@ -291,7 +291,7 @@ function addRoamLines() {
         ]
       },
       model: {
-        url: "https://data.mars3d.cn/gltf/mars/MQ-9-Predator.glb",
+        url: "https://server.mars3d.cn/mars3d-server/model/aircraft/mq9drone.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
         scale: 1,
         minimumPixelSize: 60
       },
@@ -404,7 +404,7 @@ export function addRandomGraphicByCount(count) {
         list: [pt1, position, pt2]
       },
       model: {
-        url: "https://data.mars3d.cn/gltf/mars/man/walk.gltf",
+        url: "https://server.mars3d.cn/mars3d-server/model/people/pedestrian.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
         scale: 5,
         minimumPixelSize: 50,
         clampToGround: true
@@ -433,7 +433,7 @@ export async function startDrawGraphic() {
       radius: 300
     },
     model: {
-      url: "https://data.mars3d.cn/gltf/mars/jingche/jingche.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/vehicle/policecar.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       heading: 90,
       mergeOrientation: true, // 用于设置模型不是标准的方向时的纠偏处理,在orientation基础的方式值上加上设置是heading值
       minimumPixelSize: 50
@@ -443,7 +443,7 @@ export async function startDrawGraphic() {
       materialType: mars3d.MaterialType.LineFlow,
       materialOptions: {
         color: "#00ffff",
-        image: "https://data.mars3d.cn/img/textures/arrow-small.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/arrow-small.png",
         repeat: new Cesium.Cartesian2(80, 1),
         speed: 30,
         bgColor: "rgba(0, 255, 255, 0.3)"

@@ -10,12 +10,12 @@ export const mapOptions = {
     skyBox: {
       type: "ground",
       sources: {
-        positiveX: "https://data.mars3d.cn/img/skybox-near/qingtian/rightav9.jpg",
-        negativeX: "https://data.mars3d.cn/img/skybox-near/qingtian/leftav9.jpg",
-        positiveY: "https://data.mars3d.cn/img/skybox-near/qingtian/frontav9.jpg",
-        negativeY: "https://data.mars3d.cn/img/skybox-near/qingtian/backav9.jpg",
-        positiveZ: "https://data.mars3d.cn/img/skybox-near/qingtian/topav9.jpg",
-        negativeZ: "https://data.mars3d.cn/img/skybox-near/qingtian/bottomav9.jpg"
+        positiveX: "https://server.mars3d.cn/mars3d-server/file/image/skybox-near/qingtian/rightav9.jpg",
+        negativeX: "https://server.mars3d.cn/mars3d-server/file/image/skybox-near/qingtian/leftav9.jpg",
+        positiveY: "https://server.mars3d.cn/mars3d-server/file/image/skybox-near/qingtian/frontav9.jpg",
+        negativeY: "https://server.mars3d.cn/mars3d-server/file/image/skybox-near/qingtian/backav9.jpg",
+        positiveZ: "https://server.mars3d.cn/mars3d-server/file/image/skybox-near/qingtian/topav9.jpg",
+        negativeZ: "https://server.mars3d.cn/mars3d-server/file/image/skybox-near/qingtian/bottomav9.jpg"
       }
     }
   }
@@ -35,12 +35,12 @@ export function onUnmounted() {
 export function sunny() {
   map.scene.skyBox = new mars3d.GroundSkyBox({
     sources: {
-      positiveX: "https://data.mars3d.cn/img/skybox-near/qingtian/rightav9.jpg",
-      negativeX: "https://data.mars3d.cn/img/skybox-near/qingtian/leftav9.jpg",
-      positiveY: "https://data.mars3d.cn/img/skybox-near/qingtian/frontav9.jpg",
-      negativeY: "https://data.mars3d.cn/img/skybox-near/qingtian/backav9.jpg",
-      positiveZ: "https://data.mars3d.cn/img/skybox-near/qingtian/topav9.jpg",
-      negativeZ: "https://data.mars3d.cn/img/skybox-near/qingtian/bottomav9.jpg"
+      positiveX: "https://server.mars3d.cn/mars3d-server/file/image/skybox-near/qingtian/rightav9.jpg",
+      negativeX: "https://server.mars3d.cn/mars3d-server/file/image/skybox-near/qingtian/leftav9.jpg",
+      positiveY: "https://server.mars3d.cn/mars3d-server/file/image/skybox-near/qingtian/frontav9.jpg",
+      negativeY: "https://server.mars3d.cn/mars3d-server/file/image/skybox-near/qingtian/backav9.jpg",
+      positiveZ: "https://server.mars3d.cn/mars3d-server/file/image/skybox-near/qingtian/topav9.jpg",
+      negativeZ: "https://server.mars3d.cn/mars3d-server/file/image/skybox-near/qingtian/bottomav9.jpg"
     }
   })
 }
@@ -48,12 +48,12 @@ export function sunny() {
 export function sunsetGlow() {
   map.scene.skyBox = new mars3d.GroundSkyBox({
     sources: {
-      positiveX: "https://data.mars3d.cn/img/skybox-near/wanxia/SunSetRight.png",
-      negativeX: "https://data.mars3d.cn/img/skybox-near/wanxia/SunSetLeft.png",
-      positiveY: "https://data.mars3d.cn/img/skybox-near/wanxia/SunSetFront.png",
-      negativeY: "https://data.mars3d.cn/img/skybox-near/wanxia/SunSetBack.png",
-      positiveZ: "https://data.mars3d.cn/img/skybox-near/wanxia/SunSetUp.png",
-      negativeZ: "https://data.mars3d.cn/img/skybox-near/wanxia/SunSetDown.png"
+      positiveX: "https://server.mars3d.cn/mars3d-server/file/image/skybox-near/wanxia/SunSetRight.png",
+      negativeX: "https://server.mars3d.cn/mars3d-server/file/image/skybox-near/wanxia/SunSetLeft.png",
+      positiveY: "https://server.mars3d.cn/mars3d-server/file/image/skybox-near/wanxia/SunSetFront.png",
+      negativeY: "https://server.mars3d.cn/mars3d-server/file/image/skybox-near/wanxia/SunSetBack.png",
+      positiveZ: "https://server.mars3d.cn/mars3d-server/file/image/skybox-near/wanxia/SunSetUp.png",
+      negativeZ: "https://server.mars3d.cn/mars3d-server/file/image/skybox-near/wanxia/SunSetDown.png"
     }
   })
 }
@@ -61,12 +61,12 @@ export function sunsetGlow() {
 export function blueSky() {
   // map.scene.skyBox = new mars3d.GroundSkyBox({
   //   sources: {
-  //     positiveX: "https://data.mars3d.cn/img/skybox-near/lantian/Right.jpg",
-  //     negativeX: "https://data.mars3d.cn/img/skybox-near/lantian/Left.jpg",
-  //     positiveY: "https://data.mars3d.cn/img/skybox-near/lantian/Front.jpg",
-  //     negativeY: "https://data.mars3d.cn/img/skybox-near/lantian/Back.jpg",
-  //     positiveZ: "https://data.mars3d.cn/img/skybox-near/lantian/Up.jpg",
-  //     negativeZ: "https://data.mars3d.cn/img/skybox-near/lantian/Down.jpg"
+  //     positiveX: "https://server.mars3d.cn/mars3d-server/file/image/skybox-near/lantian/Right.jpg",
+  //     negativeX: "https://server.mars3d.cn/mars3d-server/file/image/skybox-near/lantian/Left.jpg",
+  //     positiveY: "https://server.mars3d.cn/mars3d-server/file/image/skybox-near/lantian/Front.jpg",
+  //     negativeY: "https://server.mars3d.cn/mars3d-server/file/image/skybox-near/lantian/Back.jpg",
+  //     positiveZ: "https://server.mars3d.cn/mars3d-server/file/image/skybox-near/lantian/Up.jpg",
+  //     negativeZ: "https://server.mars3d.cn/mars3d-server/file/image/skybox-near/lantian/Down.jpg"
   //   }
   // })
 
@@ -76,12 +76,12 @@ export function blueSky() {
       skyBox: {
         type: "ground",
         sources: {
-          positiveX: "https://data.mars3d.cn/img/skybox-near/lantian/Right.jpg",
-          negativeX: "https://data.mars3d.cn/img/skybox-near/lantian/Left.jpg",
-          positiveY: "https://data.mars3d.cn/img/skybox-near/lantian/Front.jpg",
-          negativeY: "https://data.mars3d.cn/img/skybox-near/lantian/Back.jpg",
-          positiveZ: "https://data.mars3d.cn/img/skybox-near/lantian/Up.jpg",
-          negativeZ: "https://data.mars3d.cn/img/skybox-near/lantian/Down.jpg"
+          positiveX: "https://server.mars3d.cn/mars3d-server/file/image/skybox-near/lantian/Right.jpg",
+          negativeX: "https://server.mars3d.cn/mars3d-server/file/image/skybox-near/lantian/Left.jpg",
+          positiveY: "https://server.mars3d.cn/mars3d-server/file/image/skybox-near/lantian/Front.jpg",
+          negativeY: "https://server.mars3d.cn/mars3d-server/file/image/skybox-near/lantian/Back.jpg",
+          positiveZ: "https://server.mars3d.cn/mars3d-server/file/image/skybox-near/lantian/Up.jpg",
+          negativeZ: "https://server.mars3d.cn/mars3d-server/file/image/skybox-near/lantian/Down.jpg"
         }
       }
     }

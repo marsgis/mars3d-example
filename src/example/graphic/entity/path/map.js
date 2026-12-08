@@ -91,7 +91,7 @@ function addDemoGraphic1(graphicLayer) {
       pixelOffset: new Cesium.Cartesian2(10, -25) // 偏移量
     },
     model: {
-      url: "https://data.mars3d.cn/gltf/mars/wrj.glb",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/drone.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 0.5,
       minimumPixelSize: 40
     },
@@ -120,7 +120,7 @@ function addDemoGraphic2(graphicLayer) {
       leadTime: 0 // 前方的路线不显示
     },
     model: {
-      url: "https://data.mars3d.cn/gltf/mars/qiche.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/vehicle/car.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 0.5,
       minimumPixelSize: 30
     },
@@ -161,7 +161,7 @@ function addDemoGraphic3(graphicLayer) {
       pixelOffset: new Cesium.Cartesian2(10, -25) // 偏移量
     },
     model: {
-      url: "https://data.mars3d.cn/gltf/mars/qiche.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/vehicle/car.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 0.5,
       minimumPixelSize: 30
     },
@@ -219,7 +219,7 @@ function addDemoGraphic4(graphicLayer) {
       leadTime: 0 // 预先显示时长（单位：秒），比如不显示前方路线，可以设置为0
     },
     model: {
-      url: "https://data.mars3d.cn/gltf/mars/wrj.glb",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/drone.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 0.5,
       minimumPixelSize: 40
     },
@@ -277,7 +277,7 @@ export function addRandomGraphicByCount(count) {
         }
       },
       model: {
-        url: "https://data.mars3d.cn/gltf/mars/wrj.glb",
+        url: "https://server.mars3d.cn/mars3d-server/model/aircraft/drone.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
         scale: 0.5,
         minimumPixelSize: 40
       },

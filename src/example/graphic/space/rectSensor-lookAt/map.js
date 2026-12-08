@@ -57,7 +57,7 @@ function addGraphicLayer() {
     tle1: "1 39150U 13018A   21180.50843864  .00000088  00000-0  19781-4 0  9997",
     tle2: "2 39150  97.8300 252.9072 0018449 344.7422  15.3253 14.76581022440650",
     model: {
-      url: "https://data.mars3d.cn/gltf/mars/weixin.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/satellite.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 1,
       minimumPixelSize: 90
     },
@@ -97,7 +97,7 @@ function addGraphicLayer() {
     tle1: "1 33916U 93036DV  21197.38574736  .00000034  00000-0  48020-4 0  9991",
     tle2: "2 33916  74.0517 160.4563 0330253 328.4241 153.7022 13.66391564618811",
     model: {
-      url: "https://data.mars3d.cn/gltf/mars/weixin.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/satellite.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 1,
       minimumPixelSize: 90
     },

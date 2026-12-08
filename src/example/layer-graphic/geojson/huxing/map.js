@@ -17,7 +17,7 @@ export function onMounted(mapInstance) {
 
   // HuxingLayer类定义在HuxingLayer.js
   graphicLayer = new HuxingLayer({
-    url: "https://data.mars3d.cn/file/geojson/huxing.json"
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/huxing.json"
   })
   map.addLayer(graphicLayer)
 

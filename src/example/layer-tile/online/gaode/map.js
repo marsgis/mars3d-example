@@ -14,7 +14,7 @@ export const mapOptions = {
   basemaps: [
     {
       name: "高德电子",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/gaode_vec.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/gaode_vec.png",
       type: "gaode",
       layer: "vec",
       queryParameters: {
@@ -25,28 +25,28 @@ export const mapOptions = {
     },
     {
       name: "高德电子-style7",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/gaode_vec.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/gaode_vec.png",
       type: "gaode",
       url: "https://webst0{s}.is.autonavi.com/appmaptile?x={x}&y={y}&z={z}&lang=zh_cn&style=7",
       credit: creditHtml
     },
     {
       name: "高德电子-style9",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/gaode_vec.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/gaode_vec.png",
       type: "gaode",
       url: "https://webst0{s}.is.autonavi.com/appmaptile?x={x}&y={y}&z={z}&lang=zh_cn&style=9",
       credit: creditHtml
     },
     {
       name: "高德电子-style10",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/gaode_vec.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/gaode_vec.png",
       type: "gaode",
       url: "https://webst0{s}.is.autonavi.com/appmaptile?x={x}&y={y}&z={z}&lang=zh_cn&style=10",
       credit: creditHtml
     },
     {
       name: "高德影像",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/gaode_img.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/gaode_img.png",
       type: "group",
       layers: [
         { name: "底图", type: "gaode", layer: "img_d" },
@@ -81,7 +81,7 @@ export function addTileLayer() {
     layer: "time",
     minimumTerrainLevel: 4,
     minimumLevel: 4,
-    proxy: "//server.mars3d.cn/proxy/"
+    proxy: "https://server.mars3d.cn/mars3d-server/proxy/"
   })
   map.addLayer(tileLayer)
 }

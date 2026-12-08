@@ -91,7 +91,7 @@ function addDemoData() {
   const graphic = new mars3d.graphic.BillboardEntity({
     position: [116.313736, 30.86082, 420],
     style: {
-      image: "https://data.mars3d.cn/img/marker/lace-blue.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/lace-blue.png",
       horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
       verticalOrigin: Cesium.VerticalOrigin.BOTTOM
     },
@@ -129,7 +129,7 @@ function addDemoData() {
   // 图层
   const graphicLayer = new mars3d.layer.GeoJsonLayer({
     name: "标绘示例数据",
-    url: "https://data.mars3d.cn/file/geojson/mars3d-draw.json",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/graphic/mars3d-draw.json",
     popup: "{type} {name}",
     availability: [
       { start: 0, stop: 10, isStartIncluded: true, isStopIncluded: false },

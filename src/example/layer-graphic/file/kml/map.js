@@ -9,32 +9,6 @@ export const mapOptions = {
     center: { lat: 31.614035, lng: 117.292184, alt: 25686, heading: 0, pitch: -44 }
   },
   layers: [
-    {
-      name: "国境线",
-      type: "kml",
-      url: "https://data.mars3d.cn/file/kml/countryboundary.kml",
-      symbol: {
-        styleOptions: {
-          color: "#FED976",
-          width: 2
-        }
-      },
-      popup: "all",
-      show: true
-    },
-    {
-      name: "省界线",
-      type: "kml",
-      url: "https://data.mars3d.cn/file/kml/province.kml",
-      symbol: {
-        styleOptions: {
-          color: "#00FF00",
-          width: 2
-        }
-      },
-      popup: "all",
-      show: true
-    }
   ]
 }
 
@@ -68,7 +42,7 @@ export function shoRailway() {
   removeLayer()
 
   graphicLayer = new mars3d.layer.KmlLayer({
-    url: "https://data.mars3d.cn/file/kml/hftl.kml",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/kml/hftl.kml",
     symbol: {
       styleOptions: {
         color: "#00ffff",
@@ -135,7 +109,7 @@ export function showExpressway() {
 
   graphicLayer = new mars3d.layer.KmlLayer({
     name: "路线",
-    url: "https://data.mars3d.cn/file/kml/bslx.kmz",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/kml/bslx.kmz",
     symbol: {
       styleOptions: {
         font_family: "楷体",
@@ -191,7 +165,7 @@ export function showMeteorological() {
 
   graphicLayer = new mars3d.layer.KmlLayer({
     name: "气象数据",
-    url: "https://data.mars3d.cn/file/kml/dg8.kml",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/kml/dg8.kml",
     opacity: 0.7,
     popup: "all",
     flyTo: true
@@ -216,7 +190,7 @@ export function showGDP() {
 
   graphicLayer = new mars3d.layer.KmlLayer({
     name: "全球各国GDP",
-    url: "https://data.mars3d.cn/file/kml/gdpPerCapita2008.kmz",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/kml/gdpPerCapita2008.kmz",
     center: { lat: 5.723953, lng: 90.735755, alt: 24143420, heading: 359, pitch: -87 },
     popup: "all",
     flyTo: true

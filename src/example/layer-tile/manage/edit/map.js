@@ -83,7 +83,7 @@ export function createTileLayer(options) {
 
   // 代理被选中
   if (params.chkProxy) {
-    params.proxy = "//server.mars3d.cn/proxy/"
+    params.proxy = "https://server.mars3d.cn/mars3d-server/proxy/"
   } else {
     params.proxy = null
   }

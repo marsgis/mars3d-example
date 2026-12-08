@@ -15,7 +15,7 @@ export const mapOptions = {
   basemaps: [
     {
       name: "天地图影像",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/tdt_img.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/tdt_img.png",
       type: "group",
       layers: [
         { name: "底图", type: "tdt", layer: "img_d" },
@@ -25,7 +25,7 @@ export const mapOptions = {
     {
       name: "高德影像",
       type: "group",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/gaode_img.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/gaode_img.png",
       layers: [
         { name: "底图", type: "gaode", layer: "img_d" },
         { name: "注记", type: "gaode", layer: "img_z" }

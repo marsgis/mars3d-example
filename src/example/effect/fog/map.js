@@ -22,7 +22,7 @@ export function onMounted(mapInstance) {
         type: "model",
         position: [121.507762, 31.233975, 200],
         style: {
-          url: "https://data.mars3d.cn/gltf/mars/shanghai/pudong/scene.gltf",
+          url: "https://server.mars3d.cn/mars3d-server/model/building/shanghaipudong.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
           scale: 520,
           heading: 215
         }

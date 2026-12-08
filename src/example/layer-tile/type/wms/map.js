@@ -11,7 +11,7 @@ export const mapOptions = {
   // basemaps: [
   //   {
   //     name: "光污染图层",
-  //     icon: "https://data.mars3d.cn/img/thumbnail/basemap/my_night.png",
+  //     icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/my_night.png",
   //     type: "wms",
   //     url: "//www.lightpollutionmap.info/geoserver/gwc/service/wms",
   //     layers: "PostGIS:VIIRS_2019",
@@ -21,17 +21,17 @@ export const mapOptions = {
   //       format: "image/png"
   //     },
   //     alpha: 0.6, // 透明度
-  //     proxy: "//server.mars3d.cn/proxy/", // 代理服务，解决跨域问题
+  //     proxy: "https://server.mars3d.cn/mars3d-server/proxy/", // 代理服务，解决跨域问题
   //     show: true
   //   },
   //   {
   //     // wms也可以换一种xyz的直接写法
   //     name: "光污染图层(XYZ方式)",
-  //     icon: "https://data.mars3d.cn/img/thumbnail/basemap/my_night.png",
+  //     icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/my_night.png",
   //     type: "xyz",
   //     url: "//www.lightpollutionmap.info/geoserver/gwc/service/wms?transparent=true&format=image%2Fpng&service=WMS&version=1.1.1&request=GetMap&styles=&layers=PostGIS%3AVIIRS_2019&bbox={westProjected},{southProjected},{eastProjected},{northProjected}&width={width}&height={height}&srs=EPSG%3A3857",
   //     alpha: 0.6, // 透明度
-  //     proxy: "//server.mars3d.cn/proxy/" // 代理服务，解决跨域问题
+  //     proxy: "https://server.mars3d.cn/mars3d-server/proxy/" // 代理服务，解决跨域问题
   //   }
   // ],
   layers: [
@@ -85,8 +85,8 @@ export function addTileLayer() {
   // 方式2：在创建地球后调用addLayer添加图层(直接new对应type类型的图层类)
   tileLayer = new mars3d.layer.WmsLayer({
     name: "合肥WMS",
-    url: "//server.mars3d.cn/geoserver/mars/wms",
-    layers: "mars:hf",
+    url: "https://server.mars3d.cn/mars3d-server/wms/hefei/guihua?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
+    layers: "guihua",
     parameters: {
       transparent: true,
       format: "image/png"
@@ -100,7 +100,7 @@ export function addTileLayer() {
       diffHeight: 100,
       materialType: mars3d.MaterialType.LineFlow,
       materialOptions: {
-        image: "https://data.mars3d.cn/img/textures/fence.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/fence.png",
         color: "#ffff00",
         speed: 10, // 速度，建议取值范围1-100
         axisY: true

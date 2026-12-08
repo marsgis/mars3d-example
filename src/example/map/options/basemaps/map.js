@@ -17,24 +17,24 @@ function initMap() {
     basemaps: [
       {
         name: "天地图影像",
-        icon: "https://data.mars3d.cn/img/thumbnail/basemap/tdt_img.png",
+        icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/tdt_img.png",
         type: "tdt",
         layer: "img_d",
         show: true
       },
       {
         name: "离线地图",
-        icon: "https://data.mars3d.cn/img/thumbnail/basemap/google_img.png",
+        icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/google_img.png",
         type: "xyz",
-        url: "https://data.mars3d.cn/tile/img/{z}/{x}/{y}.jpg",
+        url: "https://server.mars3d.cn/mars3d-server/xyz/img/{z}/{x}/{y}?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
         minimumLevel: 0,
         maximumLevel: 13
       },
       {
         name: "单张图片",
-        icon: "https://data.mars3d.cn/img/thumbnail/basemap/offline.png",
+        icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/offline.png",
         type: "image",
-        url: "https://data.mars3d.cn/img/map/world/world.jpg"
+        url: "https://server.mars3d.cn/mars3d-server/file/image/map/world/world.jpg"
       }
     ]
   })

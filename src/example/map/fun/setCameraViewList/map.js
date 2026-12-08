@@ -23,7 +23,7 @@ export function onMounted(mapInstance) {
 
   const tiles3dLayer = new mars3d.layer.TilesetLayer({
     name: "大雁塔",
-    url: "https://data.mars3d.cn/3dtiles/qx-dyt/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/qx-dyt/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     position: { alt: -27 },
     maximumScreenSpaceError: 1
   })

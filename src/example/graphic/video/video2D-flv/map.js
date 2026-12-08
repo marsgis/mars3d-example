@@ -22,14 +22,6 @@ export function onMounted(mapInstance) {
 
   globalNotify("已知问题提示", `如视频未播放或服务URL访问超时，可能是在线演示URL链接已失效，您可以替换代码中URL为本地服务后使用。`)
 
-  // 添加参考三维模型
-  const tiles3dLayer = new mars3d.layer.TilesetLayer({
-    name: "合肥国家大学科技园",
-    url: "https://data.mars3d.cn/3dtiles/qx-hfdxy/tileset.json",
-    position: { alt: 43.7 },
-    maximumScreenSpaceError: 1
-  })
-  map.addLayer(tiles3dLayer)
 
   // 创建矢量数据图层
   graphicLayer = new mars3d.layer.GraphicLayer()

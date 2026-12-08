@@ -28,11 +28,11 @@ export function onMounted(mapInstance) {
 
   pointLayer = new mars3d.layer.GeoJsonLayer({
     name: "体育设施点",
-    url: "https://data.mars3d.cn/file/geojson/hfty-point.json",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/hfty-point.json",
     symbol: {
       styleOptions: {
         ...pointStyle,
-        image: "https://data.mars3d.cn/img/marker/mark-blue.png"
+        image: "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-blue.png"
       }
     },
     popup: "{项目名称}",
@@ -167,7 +167,7 @@ function updateSelect(drawGraphic) {
     const isInArea = drawGraphic.isInPoly(position)
     if (isInArea) {
       graphic.setStyle({
-        image: "https://data.mars3d.cn/img/marker/mark-red.png"
+        image: "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-red.png"
       })
       selectGraphic.push(graphic)
     }
@@ -178,7 +178,7 @@ export function removeSelect() {
   for (let i = 0; i < selectGraphic.length; i++) {
     const graphic = selectGraphic[i]
     graphic.setStyle({
-      image: "https://data.mars3d.cn/img/marker/mark-blue.png"
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-blue.png"
     })
   }
   selectGraphic = []

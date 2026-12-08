@@ -101,7 +101,7 @@ function startRoam() {
     },
     autoStop: true,
     model: {
-      url: "https://data.mars3d.cn/gltf/mars/wrj.glb",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/drone.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 0.02,
       minimumPixelSize: 50
     },
@@ -166,7 +166,7 @@ function startRoam() {
       positions,
       style: {
         color: arrColor[graphicLayer.length % arrColor.length],
-        // image: "https://data.mars3d.cn/img/map/gugong.jpg",
+        // image: "https://server.mars3d.cn/mars3d-server/file/image/map/gugong.jpg",
         // stRotationDegree: fixedRoute.model.heading,
         zIndex: graphicLayer.length
       }

@@ -11,7 +11,7 @@ export const mapOptions = {
     {
       type: "3dtiles",
       name: "上海市建筑物",
-      url: "https://data.mars3d.cn/3dtiles/jzw-shanghai/tileset.json",
+      url: "https://server.mars3d.cn/mars3d-server/tileset/jzw-shanghai/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       maximumScreenSpaceError: 1,
       style: {
         color: "rgb(0, 99, 255)"
@@ -33,7 +33,7 @@ export const mapOptions = {
     {
       type: "geojson",
       name: "市区一级道路",
-      url: "https://data.mars3d.cn/file/geojson/shanghai-road.json",
+      url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/shanghai-road.json",
       symbol: {
         styleOptions: {
           width: 2.0,
@@ -114,7 +114,7 @@ function addCityGraphics() {
       closure: true,
       materialType: mars3d.MaterialType.RectSlide,
       materialOptions: {
-        image: "https://data.mars3d.cn/img/textures/circular.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/circular.png",
         speed: 2
       }
     }
@@ -134,7 +134,7 @@ function addCityGraphics() {
       height: 50,
       materialType: mars3d.MaterialType.Image2,
       materialOptions: {
-        image: "https://data.mars3d.cn/img/textures/circle-two.png"
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/circle-two.png"
       },
       rotation: new Cesium.CallbackProperty(getRotationValue, false),
       stRotation: new Cesium.CallbackProperty(getRotationValue, false)
@@ -147,7 +147,7 @@ function addCityGraphics() {
   //   name: "四面体",
   //   position: [position[0], position[1], 180],
   //   style: {
-  //     url: "https://data.mars3d.cn/gltf/mars/zhui.glb",
+  //     url: "https://server.mars3d.cn/mars3d-server/model/misc/cone.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
   //     scale: 30
   //   }
   // })
@@ -190,7 +190,7 @@ function addCityGraphics() {
       radius: 480.0,
       materialType: mars3d.MaterialType.Image2,
       materialOptions: {
-        image: "https://data.mars3d.cn/img/textures/circle-scan.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/circle-scan.png",
         noWhite: false,
         color: "#ffffff"
       },
@@ -202,7 +202,7 @@ function addCityGraphics() {
   graphicLayer.addGraphic(scanCircle)
 
   // 远眺的线 ,数据获取的pointArr
-  mars3d.Util.fetchJson({ url: "https://data.mars3d.cn/file/geojson/shanghai-point.json" })
+  mars3d.Util.fetchJson({ url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/shanghai-point.json" })
     .then((result) => {
       const pointArr = []
       result.features.forEach((obj) => {

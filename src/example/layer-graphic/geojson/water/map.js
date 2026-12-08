@@ -14,7 +14,7 @@ export const mapOptions = {
     {
       type: "3dtiles",
       name: "整体模型",
-      url: "https://data.mars3d.cn/3dtiles/max-fsdzm/tileset.json",
+      url: "https://server.mars3d.cn/mars3d-server/tileset/max-fsdzm/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       position: { alt: 15.2 },
       maximumScreenSpaceError: 1,
       show: true
@@ -22,12 +22,12 @@ export const mapOptions = {
     {
       type: "geojson",
       name: "河流(面状)",
-      url: "https://data.mars3d.cn/file/geojson/hedao-nei.json",
+      url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/hedao-nei.json",
       symbol: {
         type: "waterC",
         styleOptions: {
           height: 17, // 水面高度
-          normalMap: "https://data.mars3d.cn/img/textures/waterNormals.jpg", // 水正常扰动的法线图
+          normalMap: "https://server.mars3d.cn/mars3d-server/file/image/textures/waterNormals.jpg", // 水正常扰动的法线图
           frequency: 8000.0, // 控制波数的数字。
           animationSpeed: 0.02, // 控制水的动画速度的数字。
           amplitude: 5.0, // 控制水波振幅的数字。
@@ -49,13 +49,13 @@ export function onMounted(mapInstance) {
 
   waterLayer = new mars3d.layer.GeoJsonLayer({
     name: "河流(面状)",
-    url: "https://data.mars3d.cn/file/geojson/hedao-wai.json",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/hedao-wai.json",
     symbol: {
       type: "waterC",
       styleOptions: {
         height: 16, // 水面高度
         offsetHeight: 0,
-        normalMap: "https://data.mars3d.cn/img/textures/waterNormals.jpg", // 水正常扰动的法线图
+        normalMap: "https://server.mars3d.cn/mars3d-server/file/image/textures/waterNormals.jpg", // 水正常扰动的法线图
         frequency: 8000.0, // 控制波数的数字。
         animationSpeed: 0.02, // 控制水的动画速度的数字。
         amplitude: 5.0, // 控制水波振幅的数字。
@@ -81,7 +81,7 @@ export function onMounted(mapInstance) {
     name: "闸门",
     position: [121.479813, 29.791278, 16],
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/zhamen.glb",
+      url: "https://server.mars3d.cn/mars3d-server/model/ship/sluicegate.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       heading: 105
     }
   })

@@ -18,7 +18,7 @@ export function onMounted(mapInstance) {
   // 模型
   tiles3dLayer = new mars3d.layer.TilesetLayer({
     name: "合肥市建筑物",
-    url: "https://data.mars3d.cn/3dtiles/jzw-hefei/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/jzw-hefei/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     maximumScreenSpaceError: 1,
     style: {
       color: {

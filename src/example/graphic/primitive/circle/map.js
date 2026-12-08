@@ -127,7 +127,7 @@ function addDemoGraphic2(graphicLayer) {
     style: {
       radius: 1500.0,
       diffHeight: 1000,
-      image: "https://data.mars3d.cn/img/textures/poly-soil.jpg"
+      image: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-soil.jpg"
     },
     attr: { remark: "示例2" }
   })
@@ -298,7 +298,7 @@ function addDemoGraphic12(graphicLayer) {
         }
         // materialType: mars3d.MaterialType.Image2,
         // materialOptions: {
-        //   image: "https://data.mars3d.cn/img/textures/line-air.svg",
+        //   image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-air.svg",
         //   repeat: new mars3d.Cesium.Cartesian2(500, 1)
         // }
       }

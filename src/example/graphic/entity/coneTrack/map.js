@@ -74,7 +74,7 @@ function addDemoGraphic2(graphicLayer) {
   const graphic = new mars3d.graphic.ModelPrimitive({
     position,
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/feiji.glb",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/airplane.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 1,
       minimumPixelSize: 50
     },
@@ -164,7 +164,7 @@ function addDemoGraphic3(graphicLayer) {
       ]
     },
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/zhanji.glb",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/fighter.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 0.3,
       minimumPixelSize: 30
     },
@@ -193,7 +193,7 @@ function addDemoGraphic3(graphicLayer) {
       leadTime: 0
     },
     model: {
-      url: "https://data.mars3d.cn/gltf/mars/qiche.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/vehicle/car.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 0.5,
       minimumPixelSize: 50
     }
@@ -230,7 +230,7 @@ function addDemoGraphic4(graphicLayer) {
     name: "地面站模型",
     position: [117.170264, 31.840312, 258],
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/leida.glb",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/satelliteradarstation.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 1,
       minimumPixelSize: 40,
       clampToGround: true
@@ -245,7 +245,7 @@ function addDemoGraphic4(graphicLayer) {
     tle1: "1 39150U 13018A   21180.50843864  .00000088  00000-0  19781-4 0  9997",
     tle2: "2 39150  97.8300 252.9072 0018449 344.7422  15.3253 14.76581022440650",
     model: {
-      url: "https://data.mars3d.cn/gltf/mars/weixin.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/satellite.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 1,
       minimumPixelSize: 90
     },

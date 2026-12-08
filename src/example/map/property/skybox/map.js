@@ -11,12 +11,12 @@ export const mapOptions = {
     },
     skyBox: {
       sources: {
-        negativeX: "https://data.mars3d.cn/img/skybox/6/tycho2t3_80_mx.jpg",
-        negativeY: "https://data.mars3d.cn/img/skybox/6/tycho2t3_80_my.jpg",
-        negativeZ: "https://data.mars3d.cn/img/skybox/6/tycho2t3_80_mz.jpg",
-        positiveX: "https://data.mars3d.cn/img/skybox/6/tycho2t3_80_px.jpg",
-        positiveY: "https://data.mars3d.cn/img/skybox/6/tycho2t3_80_py.jpg",
-        positiveZ: "https://data.mars3d.cn/img/skybox/6/tycho2t3_80_pz.jpg"
+        negativeX: "https://server.mars3d.cn/mars3d-server/file/image/skybox/6/tycho2t3_80_mx.jpg",
+        negativeY: "https://server.mars3d.cn/mars3d-server/file/image/skybox/6/tycho2t3_80_my.jpg",
+        negativeZ: "https://server.mars3d.cn/mars3d-server/file/image/skybox/6/tycho2t3_80_mz.jpg",
+        positiveX: "https://server.mars3d.cn/mars3d-server/file/image/skybox/6/tycho2t3_80_px.jpg",
+        positiveY: "https://server.mars3d.cn/mars3d-server/file/image/skybox/6/tycho2t3_80_py.jpg",
+        positiveZ: "https://server.mars3d.cn/mars3d-server/file/image/skybox/6/tycho2t3_80_pz.jpg"
       }
     }
   }
@@ -36,12 +36,12 @@ export function show1() {
   // 修改天空盒
   map.scene.skyBox = new Cesium.SkyBox({
     sources: {
-      negativeX: "https://data.mars3d.cn/img/skybox/1/tycho2t3_80_mx.jpg",
-      negativeY: "https://data.mars3d.cn/img/skybox/1/tycho2t3_80_my.jpg",
-      negativeZ: "https://data.mars3d.cn/img/skybox/1/tycho2t3_80_mz.jpg",
-      positiveX: "https://data.mars3d.cn/img/skybox/1/tycho2t3_80_px.jpg",
-      positiveY: "https://data.mars3d.cn/img/skybox/1/tycho2t3_80_py.jpg",
-      positiveZ: "https://data.mars3d.cn/img/skybox/1/tycho2t3_80_pz.jpg"
+      negativeX: "https://server.mars3d.cn/mars3d-server/file/image/skybox/1/tycho2t3_80_mx.jpg",
+      negativeY: "https://server.mars3d.cn/mars3d-server/file/image/skybox/1/tycho2t3_80_my.jpg",
+      negativeZ: "https://server.mars3d.cn/mars3d-server/file/image/skybox/1/tycho2t3_80_mz.jpg",
+      positiveX: "https://server.mars3d.cn/mars3d-server/file/image/skybox/1/tycho2t3_80_px.jpg",
+      positiveY: "https://server.mars3d.cn/mars3d-server/file/image/skybox/1/tycho2t3_80_py.jpg",
+      positiveZ: "https://server.mars3d.cn/mars3d-server/file/image/skybox/1/tycho2t3_80_pz.jpg"
     }
   })
 }
@@ -50,12 +50,12 @@ export function show2() {
   // 修改天空盒
   // map.scene.skyBox = new Cesium.SkyBox({
   //   sources: {
-  //     negativeX: "https://data.mars3d.cn/img/skybox/2/tycho2t3_80_mx.jpg",
-  //     negativeY: "https://data.mars3d.cn/img/skybox/2/tycho2t3_80_my.jpg",
-  //     negativeZ: "https://data.mars3d.cn/img/skybox/2/tycho2t3_80_mz.jpg",
-  //     positiveX: "https://data.mars3d.cn/img/skybox/2/tycho2t3_80_px.jpg",
-  //     positiveY: "https://data.mars3d.cn/img/skybox/2/tycho2t3_80_py.jpg",
-  //     positiveZ: "https://data.mars3d.cn/img/skybox/2/tycho2t3_80_pz.jpg"
+  //     negativeX: "https://server.mars3d.cn/mars3d-server/file/image/skybox/2/tycho2t3_80_mx.jpg",
+  //     negativeY: "https://server.mars3d.cn/mars3d-server/file/image/skybox/2/tycho2t3_80_my.jpg",
+  //     negativeZ: "https://server.mars3d.cn/mars3d-server/file/image/skybox/2/tycho2t3_80_mz.jpg",
+  //     positiveX: "https://server.mars3d.cn/mars3d-server/file/image/skybox/2/tycho2t3_80_px.jpg",
+  //     positiveY: "https://server.mars3d.cn/mars3d-server/file/image/skybox/2/tycho2t3_80_py.jpg",
+  //     positiveZ: "https://server.mars3d.cn/mars3d-server/file/image/skybox/2/tycho2t3_80_pz.jpg"
   //   }
   // })
 
@@ -64,12 +64,12 @@ export function show2() {
     scene: {
       skyBox: {
         sources: {
-          negativeX: "https://data.mars3d.cn/img/skybox/2/tycho2t3_80_mx.jpg",
-          negativeY: "https://data.mars3d.cn/img/skybox/2/tycho2t3_80_my.jpg",
-          negativeZ: "https://data.mars3d.cn/img/skybox/2/tycho2t3_80_mz.jpg",
-          positiveX: "https://data.mars3d.cn/img/skybox/2/tycho2t3_80_px.jpg",
-          positiveY: "https://data.mars3d.cn/img/skybox/2/tycho2t3_80_py.jpg",
-          positiveZ: "https://data.mars3d.cn/img/skybox/2/tycho2t3_80_pz.jpg"
+          negativeX: "https://server.mars3d.cn/mars3d-server/file/image/skybox/2/tycho2t3_80_mx.jpg",
+          negativeY: "https://server.mars3d.cn/mars3d-server/file/image/skybox/2/tycho2t3_80_my.jpg",
+          negativeZ: "https://server.mars3d.cn/mars3d-server/file/image/skybox/2/tycho2t3_80_mz.jpg",
+          positiveX: "https://server.mars3d.cn/mars3d-server/file/image/skybox/2/tycho2t3_80_px.jpg",
+          positiveY: "https://server.mars3d.cn/mars3d-server/file/image/skybox/2/tycho2t3_80_py.jpg",
+          positiveZ: "https://server.mars3d.cn/mars3d-server/file/image/skybox/2/tycho2t3_80_pz.jpg"
         }
       }
     }
@@ -79,12 +79,12 @@ export function show2() {
 export function show3() {
   map.scene.skyBox = new Cesium.SkyBox({
     sources: {
-      negativeX: "https://data.mars3d.cn/img/skybox/3/tycho2t3_80_mx.jpg",
-      negativeY: "https://data.mars3d.cn/img/skybox/3/tycho2t3_80_my.jpg",
-      negativeZ: "https://data.mars3d.cn/img/skybox/3/tycho2t3_80_mz.jpg",
-      positiveX: "https://data.mars3d.cn/img/skybox/3/tycho2t3_80_px.jpg",
-      positiveY: "https://data.mars3d.cn/img/skybox/3/tycho2t3_80_py.jpg",
-      positiveZ: "https://data.mars3d.cn/img/skybox/3/tycho2t3_80_pz.jpg"
+      negativeX: "https://server.mars3d.cn/mars3d-server/file/image/skybox/3/tycho2t3_80_mx.jpg",
+      negativeY: "https://server.mars3d.cn/mars3d-server/file/image/skybox/3/tycho2t3_80_my.jpg",
+      negativeZ: "https://server.mars3d.cn/mars3d-server/file/image/skybox/3/tycho2t3_80_mz.jpg",
+      positiveX: "https://server.mars3d.cn/mars3d-server/file/image/skybox/3/tycho2t3_80_px.jpg",
+      positiveY: "https://server.mars3d.cn/mars3d-server/file/image/skybox/3/tycho2t3_80_py.jpg",
+      positiveZ: "https://server.mars3d.cn/mars3d-server/file/image/skybox/3/tycho2t3_80_pz.jpg"
     }
   })
 }
@@ -92,12 +92,12 @@ export function show3() {
 export function show4() {
   map.scene.skyBox = new Cesium.SkyBox({
     sources: {
-      negativeX: "https://data.mars3d.cn/img/skybox/4/tycho2t3_80_mx.jpg",
-      negativeY: "https://data.mars3d.cn/img/skybox/4/tycho2t3_80_my.jpg",
-      negativeZ: "https://data.mars3d.cn/img/skybox/4/tycho2t3_80_mz.jpg",
-      positiveX: "https://data.mars3d.cn/img/skybox/4/tycho2t3_80_px.jpg",
-      positiveY: "https://data.mars3d.cn/img/skybox/4/tycho2t3_80_py.jpg",
-      positiveZ: "https://data.mars3d.cn/img/skybox/4/tycho2t3_80_pz.jpg"
+      negativeX: "https://server.mars3d.cn/mars3d-server/file/image/skybox/4/tycho2t3_80_mx.jpg",
+      negativeY: "https://server.mars3d.cn/mars3d-server/file/image/skybox/4/tycho2t3_80_my.jpg",
+      negativeZ: "https://server.mars3d.cn/mars3d-server/file/image/skybox/4/tycho2t3_80_mz.jpg",
+      positiveX: "https://server.mars3d.cn/mars3d-server/file/image/skybox/4/tycho2t3_80_px.jpg",
+      positiveY: "https://server.mars3d.cn/mars3d-server/file/image/skybox/4/tycho2t3_80_py.jpg",
+      positiveZ: "https://server.mars3d.cn/mars3d-server/file/image/skybox/4/tycho2t3_80_pz.jpg"
     }
   })
 }
@@ -105,12 +105,12 @@ export function show4() {
 export function show5() {
   map.scene.skyBox = new Cesium.SkyBox({
     sources: {
-      negativeX: "https://data.mars3d.cn/img/skybox/5/tycho2t3_80_mx.jpg",
-      negativeY: "https://data.mars3d.cn/img/skybox/5/tycho2t3_80_my.jpg",
-      negativeZ: "https://data.mars3d.cn/img/skybox/5/tycho2t3_80_mz.jpg",
-      positiveX: "https://data.mars3d.cn/img/skybox/5/tycho2t3_80_px.jpg",
-      positiveY: "https://data.mars3d.cn/img/skybox/5/tycho2t3_80_py.jpg",
-      positiveZ: "https://data.mars3d.cn/img/skybox/5/tycho2t3_80_pz.jpg"
+      negativeX: "https://server.mars3d.cn/mars3d-server/file/image/skybox/5/tycho2t3_80_mx.jpg",
+      negativeY: "https://server.mars3d.cn/mars3d-server/file/image/skybox/5/tycho2t3_80_my.jpg",
+      negativeZ: "https://server.mars3d.cn/mars3d-server/file/image/skybox/5/tycho2t3_80_mz.jpg",
+      positiveX: "https://server.mars3d.cn/mars3d-server/file/image/skybox/5/tycho2t3_80_px.jpg",
+      positiveY: "https://server.mars3d.cn/mars3d-server/file/image/skybox/5/tycho2t3_80_py.jpg",
+      positiveZ: "https://server.mars3d.cn/mars3d-server/file/image/skybox/5/tycho2t3_80_pz.jpg"
     }
   })
 }
@@ -118,12 +118,12 @@ export function show5() {
 export function show6() {
   map.scene.skyBox = new Cesium.SkyBox({
     sources: {
-      negativeX: "https://data.mars3d.cn/img/skybox/6/tycho2t3_80_mx.jpg",
-      negativeY: "https://data.mars3d.cn/img/skybox/6/tycho2t3_80_my.jpg",
-      negativeZ: "https://data.mars3d.cn/img/skybox/6/tycho2t3_80_mz.jpg",
-      positiveX: "https://data.mars3d.cn/img/skybox/6/tycho2t3_80_px.jpg",
-      positiveY: "https://data.mars3d.cn/img/skybox/6/tycho2t3_80_py.jpg",
-      positiveZ: "https://data.mars3d.cn/img/skybox/6/tycho2t3_80_pz.jpg"
+      negativeX: "https://server.mars3d.cn/mars3d-server/file/image/skybox/6/tycho2t3_80_mx.jpg",
+      negativeY: "https://server.mars3d.cn/mars3d-server/file/image/skybox/6/tycho2t3_80_my.jpg",
+      negativeZ: "https://server.mars3d.cn/mars3d-server/file/image/skybox/6/tycho2t3_80_mz.jpg",
+      positiveX: "https://server.mars3d.cn/mars3d-server/file/image/skybox/6/tycho2t3_80_px.jpg",
+      positiveY: "https://server.mars3d.cn/mars3d-server/file/image/skybox/6/tycho2t3_80_py.jpg",
+      positiveZ: "https://server.mars3d.cn/mars3d-server/file/image/skybox/6/tycho2t3_80_pz.jpg"
     }
   })
 }

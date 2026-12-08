@@ -103,7 +103,7 @@ function addDemoGraphic2(graphicLayer) {
     style: {
       materialType: mars3d.MaterialType.Image,
       materialOptions: {
-        image: "https://data.mars3d.cn/img/textures/poly-soil.jpg",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-soil.jpg",
         opacity: 0.8 // 透明度
       },
       clampToGround: true
@@ -140,7 +140,7 @@ function addDemoGraphic3(graphicLayer) {
     style: {
       materialType: mars3d.MaterialType.Water,
       materialOptions: {
-        normalMap: "https://data.mars3d.cn/img/textures/waterNormals.jpg", // 水正常扰动的法线图
+        normalMap: "https://server.mars3d.cn/mars3d-server/file/image/textures/waterNormals.jpg", // 水正常扰动的法线图
         frequency: 1000.0, // 控制波数的数字。
         animationSpeed: 0.01, // 控制水的动画速度的数字。
         amplitude: 10, // 控制水波振幅的数字。
@@ -298,7 +298,7 @@ function addDemoGraphic8(graphicLayer) {
       ]),
       materialType: mars3d.MaterialType.Image2,
       materialOptions: {
-        image: "https://data.mars3d.cn/img/map/gugong.jpg"
+        image: "https://server.mars3d.cn/mars3d-server/file/image/map/gugong.jpg"
       }
     },
     attr: { remark: "示例8" }

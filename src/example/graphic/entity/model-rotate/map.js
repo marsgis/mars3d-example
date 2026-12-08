@@ -34,7 +34,7 @@ function addDemoGraphic1(graphicLayer) {
     name: "飞机",
     position: [116.239918, 30.879709, 1208],
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/feiji.glb",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/airplane.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 2
     }
   })
@@ -56,7 +56,7 @@ function addDemoGraphic2(graphicLayer) {
     name: "四凌锥体",
     position: [116.257665, 30.869372, 1500],
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/zhui.glb",
+      url: "https://server.mars3d.cn/mars3d-server/model/misc/cone.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 200,
       minimumPixelSize: 50
     }
@@ -75,7 +75,7 @@ function addDemoGraphic3(graphicLayer) {
     name: "汽车",
     position: [116.210938, 30.87518, 613.1],
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/qiche.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/vehicle/car.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 0.5,
       heading: 90,
       minimumPixelSize: 100

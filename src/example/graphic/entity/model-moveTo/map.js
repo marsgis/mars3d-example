@@ -24,10 +24,10 @@ export function onMounted(mapInstance) {
   floorGraphic = new FloorGraphic({
     position: [117.220897, 31.833569, 41.1], // 楼栋位置
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/floor/floor.glb",
+      url: "https://server.mars3d.cn/mars3d-server/model/building/floorplan.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       heading: 100,
 
-      topUrl: "https://data.mars3d.cn/gltf/mars/floor/top.glb", // 楼顶的模型
+      topUrl: "https://server.mars3d.cn/mars3d-server/model/building/floortop.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd", // 楼顶的模型
       count: 9, // 总层数（不含楼顶）
       spacing: 3 // 每层层高,单位:米
     }

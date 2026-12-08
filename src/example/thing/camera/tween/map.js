@@ -22,7 +22,7 @@ export function onMounted(mapInstance) {
   map = mapInstance // 记录map
 
   const tiles3dLayer = new mars3d.layer.TilesetLayer({
-    url: "https://data.mars3d.cn/3dtiles/max-ditiezhan/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/bim-daxue/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     position: { lng: 117.139776, lat: 31.80001, alt: -69 },
     maximumScreenSpaceError: 1,
     popup: "all"

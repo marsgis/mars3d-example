@@ -54,7 +54,7 @@ export function showShanghaiDemo() {
         type: "modelP",
         position: [121.507762, 31.233975, 200],
         style: {
-          url: "https://data.mars3d.cn/gltf/mars/shanghai/pudong/scene.gltf",
+          url: "https://server.mars3d.cn/mars3d-server/model/building/shanghaipudong.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
           scale: 520,
           heading: 215
         }
@@ -84,7 +84,7 @@ export function showDonghuaDemo() {
         type: "modelP",
         position: [117.170624, 31.840666, 278.66],
         style: {
-          url: "https://data.mars3d.cn/gltf/mars/fengche.gltf",
+          url: "https://server.mars3d.cn/mars3d-server/model/energy/windturbine.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
           scale: 200,
           heading: 270
         }
@@ -93,7 +93,7 @@ export function showDonghuaDemo() {
         type: "modelP",
         position: [117.184442, 31.842172, 33.92],
         style: {
-          url: "https://data.mars3d.cn/gltf/sample/GroundVehicle/GroundVehicle.glb",
+          url: "https://server.mars3d.cn/mars3d-server/model/aircraft/ma700.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
           scale: 300
         }
       }
@@ -149,7 +149,7 @@ export function showFenliDemo() {
       type: "modelP",
       position: item,
       style: {
-        url: "https://data.mars3d.cn/gltf/mars/fengche.gltf",
+        url: "https://server.mars3d.cn/mars3d-server/model/energy/windturbine.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
         scale: 40,
         heading: 135,
         minimumPixelSize: 30,
@@ -216,7 +216,7 @@ export function showGuangfu() {
       name: "风机",
       position: point,
       style: {
-        url: "https://data.mars3d.cn/gltf/mars/taiyang/taiyang.gltf",
+        url: "https://server.mars3d.cn/mars3d-server/model/energy/solarpanel.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
         scale: 1,
         heading,
         minimumPixelSize: 30,

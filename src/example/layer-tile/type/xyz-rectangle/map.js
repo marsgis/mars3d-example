@@ -32,7 +32,7 @@ export function onMounted(mapInstance) {
   // 添加 安徽省边界线墙
   const anhuiWall = new mars3d.layer.GeoJsonLayer({
     name: "安徽省边界墙",
-    url: "https://data.mars3d.cn/file/geojson/areas/340000.json",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/areas/340000.json",
     symbol: {
       type: "wallP",
       styleOptions: {
@@ -40,7 +40,7 @@ export function onMounted(mapInstance) {
         diffHeight: 15000, // 墙高
         materialType: mars3d.MaterialType.Image2,
         materialOptions: {
-          image: "https://data.mars3d.cn/img/textures/fence-top.png",
+          image: "https://server.mars3d.cn/mars3d-server/file/image/textures/fence-top.png",
           color: "rgba(0,255,255,0.6)"
         }
       }
@@ -50,7 +50,7 @@ export function onMounted(mapInstance) {
 
   // 安徽省卫星底图
   const tileLayer = new mars3d.layer.XyzLayer({
-    url: "https://data.mars3d.cn/tile/anhui/{z}/{x}/{y}.png",
+    url: "https://server.mars3d.cn/mars3d-server/xyz/hefei/img/{z}/{x}/{y}?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     minimumLevel: 0,
     maximumLevel: 12,
     rectangle: { xmin: 114.811691, xmax: 119.703609, ymin: 29.35597, ymax: 34.698585 }

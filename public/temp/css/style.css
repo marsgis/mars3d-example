@@ -159,7 +159,7 @@ html {
 .cesium-viewer-geocoderContainer form .cesium-geocoder-input ,
 .mars3d-contextmenu-ul,
 .mars3d-contextmenu-line {
-  border-image: url("https://data.mars3d.cn/img/control/border.svg") 1 round stretch;
+  border-image: url("https://server.mars3d.cn/mars3d-server/file/image/control/border.svg") 1 round stretch;
 }
 
 /* 自定义Popup样式*/

@@ -13,7 +13,7 @@ export const mapOptions = {
       id: 1987,
       type: "geojson",
       name: "淮海经济区11市",
-      url: "https://data.mars3d.cn/file/geojson/huaihai.json",
+      url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/huaihai.json",
       symbol: {
         styleOptions: {
           materialType: mars3d.MaterialType.PolyGradient,
@@ -56,7 +56,7 @@ export function onMounted(mapInstance) {
   graphicLayer = new mars3d.layer.GraphicLayer()
   map.addLayer(graphicLayer)
 
-  mars3d.Util.fetchJson({ url: "https://data.mars3d.cn/file/apidemo/huaihai-jj.json" })
+  mars3d.Util.fetchJson({ url: "https://server.mars3d.cn/mars3d-server/file/vector/apidata/huaihai-jj.json" })
     .then(function (res) {
       conventChartsData(res.data) // 单击显示的popup
       showYearZT(res.data) // 柱状图

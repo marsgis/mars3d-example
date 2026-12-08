@@ -36,17 +36,17 @@ export function onMounted(mapInstance) {
   // 修改天空盒
   map.scene.skyBox = new Cesium.SkyBox({
     sources: {
-      negativeX: "https://data.mars3d.cn/img/skybox/5/tycho2t3_80_mx.jpg",
-      negativeY: "https://data.mars3d.cn/img/skybox/5/tycho2t3_80_my.jpg",
-      negativeZ: "https://data.mars3d.cn/img/skybox/5/tycho2t3_80_mz.jpg",
-      positiveX: "https://data.mars3d.cn/img/skybox/5/tycho2t3_80_px.jpg",
-      positiveY: "https://data.mars3d.cn/img/skybox/5/tycho2t3_80_py.jpg",
-      positiveZ: "https://data.mars3d.cn/img/skybox/5/tycho2t3_80_pz.jpg"
+      negativeX: "https://server.mars3d.cn/mars3d-server/file/image/skybox/5/tycho2t3_80_mx.jpg",
+      negativeY: "https://server.mars3d.cn/mars3d-server/file/image/skybox/5/tycho2t3_80_my.jpg",
+      negativeZ: "https://server.mars3d.cn/mars3d-server/file/image/skybox/5/tycho2t3_80_mz.jpg",
+      positiveX: "https://server.mars3d.cn/mars3d-server/file/image/skybox/5/tycho2t3_80_px.jpg",
+      positiveY: "https://server.mars3d.cn/mars3d-server/file/image/skybox/5/tycho2t3_80_py.jpg",
+      positiveZ: "https://server.mars3d.cn/mars3d-server/file/image/skybox/5/tycho2t3_80_pz.jpg"
     }
   })
 
   // 访问后端接口，取数据
-  mars3d.Util.fetchJson({ url: "https://data.mars3d.cn/file/apidemo/tle.json" })
+  mars3d.Util.fetchJson({ url: "https://server.mars3d.cn/mars3d-server/file/vector/apidata/tle.json" })
     .then(function (arr) {
       initData(arr.list)
     })
@@ -244,7 +244,7 @@ function weixingStyle(item) {
     tle2: item.tle2,
     // referenceFrame: Cesium.ReferenceFrame.FIXED, // Cesium.ReferenceFrame.INERTIAL,
     model: {
-      url: "https://data.mars3d.cn/gltf/mars/weixin.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/satellite.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 1,
       minimumPixelSize: 50
     },

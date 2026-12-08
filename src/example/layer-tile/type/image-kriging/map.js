@@ -42,7 +42,7 @@ export async function addTileLayer() {
   let xmin, xmax, ymin, ymax
 
   // 加载江西省各县年平均降水量数据
-  const result = await mars3d.Util.fetchJson({ url: "https://data.mars3d.cn/file/apidemo/jxjy.json" })
+  const result = await mars3d.Util.fetchJson({ url: "https://server.mars3d.cn/mars3d-server/file/vector/apidata/jxjy.json" })
   for (let i = 0; i < result.length; i++) {
     const item = result[i]
     const lat = item.y
@@ -95,7 +95,7 @@ export async function addTileLayer() {
   map.addLayer(tileLayer)
 
   // 【按行政区域展示】加载江西省矢量面后贴图片材质
-  // const jxData = await mars3d.Util.fetchJson({ url: "https://data.mars3d.cn/file/geojson/areas/360000.json" })
+  // const jxData = await mars3d.Util.fetchJson({ url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/areas/360000.json" })
   // const jxPolygon = jxData.features[0].geometry.coordinates[0]
   // const polygonCartesians = Cesium.Cartesian3.fromDegreesArray(jxPolygon[0].flat())
   // const graphic = new mars3d.graphic.PolygonPrimitive({

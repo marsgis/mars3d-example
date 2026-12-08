@@ -25,14 +25,6 @@ export function onMounted(mapInstance) {
 
   globalNotify("已知问题提示", `如视频未播放或服务URL访问超时，可能是在线演示URL链接已失效，您可以替换代码中URL为本地服务后使用。`)
 
-  // 添加参考三维模型
-  const tiles3dLayer = new mars3d.layer.TilesetLayer({
-    name: "合肥国家大学科技园",
-    url: "https://data.mars3d.cn/3dtiles/qx-hfdxy/tileset.json",
-    position: { alt: 43.7 },
-    maximumScreenSpaceError: 1
-  })
-  map.addLayer(tiles3dLayer)
 
   // 创建矢量数据图层
   graphicLayer = new mars3d.layer.GraphicLayer()
@@ -95,7 +87,7 @@ function addDemoGraphic1() {
     position: [117.205457, 31.842984, 63.9],
     style: {
       container: videoElement,
-      maskImage: "https://data.mars3d.cn/img/textures/video-mask.png", // 羽化视频四周，融合更美观
+      maskImage: "https://server.mars3d.cn/mars3d-server/file/image/textures/video-mask.png", // 羽化视频四周，融合更美观
       angle: 46.3,
       angle2: 15.5,
       heading: 88.5,
@@ -129,7 +121,7 @@ export function addRandomGraphicByCount(count) {
       position,
       style: {
         container: videoElement,
-        maskImage: "https://data.mars3d.cn/img/textures/video-mask.png", // 羽化视频四周，融合更美观
+        maskImage: "https://server.mars3d.cn/mars3d-server/file/image/textures/video-mask.png", // 羽化视频四周，融合更美观
         angle: 46.3,
         angle2: 15.5,
         heading: 88.5,
@@ -152,7 +144,7 @@ export async function startDrawGraphic() {
     type: "video3D",
     style: {
       container: videoElement,
-      maskImage: "https://data.mars3d.cn/img/textures/video-mask.png", // 羽化视频四周，融合更美观
+      maskImage: "https://server.mars3d.cn/mars3d-server/file/image/textures/video-mask.png", // 羽化视频四周，融合更美观
       angle: 46.3,
       angle2: 15.5,
       heading: 178.5,
@@ -179,7 +171,7 @@ export async function startDrawGraphic2() {
     targetPosition,
     style: {
       container: videoElement,
-      maskImage: "https://data.mars3d.cn/img/textures/video-mask.png", // 羽化视频四周，融合更美观
+      maskImage: "https://server.mars3d.cn/mars3d-server/file/image/textures/video-mask.png", // 羽化视频四周，融合更美观
       angle: 46.3,
       angle2: 15.5,
       heading: 88.5,

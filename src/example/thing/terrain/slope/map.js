@@ -30,7 +30,7 @@ function addSlope() {
       // materialType: mars3d.MaterialType.LineFlow,
       // materialOptions: {
       //   color: "#1a9850",
-      //   image: "https://data.mars3d.cn/img/textures/line-arrow-right.png",
+      //   image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-arrow-right.png",
       //   speed: 10
       // },
       // clampToGround: true,

@@ -218,7 +218,7 @@ function addDemoGraphic6(graphicLayer) {
   const graphicModel = new mars3d.graphic.ModelPrimitive({
     position: point,
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/zhanji.glb",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/fighter.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 1,
       minimumPixelSize: 50
     },
@@ -276,7 +276,7 @@ mars3d.MaterialUtil.register(CylinderFadeType, {
 })
 
 function addDemoGraphic7(graphicLayer) {
-  Cesium.Resource.fetchImage({ url: "https://data.mars3d.cn/img/textures/vline-point.png" }).then((image) => {
+  Cesium.Resource.fetchImage({ url: "https://server.mars3d.cn/mars3d-server/file/image/textures/vline-point.png" }).then((image) => {
     const graphic = new mars3d.graphic.CylinderPrimitive({
       position: [116.209929, 30.975196, 1670.4],
       style: {

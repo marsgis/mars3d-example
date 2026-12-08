@@ -6,7 +6,7 @@
       "pid": 2040,
       "type": "tileset",
       "name": "合肥市区",
-      "url": "https://data.mars3d.cn/3dtiles/jzw-hefei/tileset.json",
+      "url": "https://server.mars3d.cn/mars3d-server/tileset/jzw-hefei/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       "maximumScreenSpaceError": 1,
       "maxMemory": 1024,
       "enableCollision":true,
@@ -28,7 +28,7 @@
       "pid": 2040,
       "type": "tileset",
       "name": "合肥市区-带贴图",
-      "url": "https://data.mars3d.cn/3dtiles/jzw-hefei-cz/tileset.json",
+      "url": "https://server.mars3d.cn/mars3d-server/tileset/jzw-hefei-cz/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       "maximumScreenSpaceError": 1,
       "marsJzwStyle": true,
       "highlight": { "type": "click", "color": "#FFFF00" },
@@ -44,7 +44,7 @@
       "pid": 2040,
       "type": "tileset",
       "name": "上海市区",
-      "url": "https://data.mars3d.cn/3dtiles/jzw-shanghai/tileset.json",
+      "url": "https://server.mars3d.cn/mars3d-server/tileset/jzw-shanghai/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       "maximumScreenSpaceError": 4,
       "style": {
         "color": {
@@ -72,7 +72,7 @@
       "pid": 2050,
       "type": "tileset",
       "name": "高压线塔杆",
-      "url": "https://data.mars3d.cn/3dtiles/pnts-ganta/tileset.json",
+      "url": "https://server.mars3d.cn/mars3d-server/tileset/pnts-ganta/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       "maximumScreenSpaceError": 1,
       "position": { "alt": 31 },
       "style": {
@@ -96,7 +96,7 @@
       "pid": 2060,
       "type": "tileset",
       "name": "大学教学楼",
-      "url": "https://data.mars3d.cn/3dtiles/bim-daxue/tileset.json",
+      "url": "https://server.mars3d.cn/mars3d-server/tileset/bim-daxue/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       "position": { "lng": 117.251229, "lat": 31.844015, "alt": 31.2 },
       "highlight": { "type": "click", "color": "#FFFF00" },
       "popup": "all",
@@ -104,33 +104,11 @@
       "center": { "lat": 31.842516, "lng": 117.25107, "alt": 145, "heading": 8, "pitch": -39 }
     },
     {
-      "pid": 2060,
-      "type": "tileset",
-      "name": "轻轨地铁站",
-      "url": "https://data.mars3d.cn/3dtiles/bim-ditiezhan/tileset.json",
-      "position": { "lng": 117.203994, "lat": 31.857999, "alt": 28.9 },
-      "rotation": { "z": 168.1 },
-      "maximumScreenSpaceError": 8,
-      "maxMemory": 1024,
-      "skipLevelOfDetail": true,
-      "loadSiblings": true,
-      "cullRequestsWhileMoving": true,
-      "cullRequestsWhileMovingMultiplier": 10,
-      "preferLeaves": true,
-      "progressiveResolutionHeightFraction": 0.5,
-      "dynamicScreenSpaceError": true,
-      "preloadWhenHidden": true,
-      "highlight": { "type": "click", "color": "#00FF00" },
-      "popup": "all",
-      "scenetree": "scenetree.json",
-      "center": { "lat": 31.856125, "lng": 117.204513, "alt": 155, "heading": 350, "pitch": -31 }
-    },
-    {
       "id": 206012,
       "pid": 2060,
       "type": "tileset",
       "name": "桥梁",
-      "url": "https://data.mars3d.cn/3dtiles/bim-qiaoliang/tileset.json",
+      "url": "https://server.mars3d.cn/mars3d-server/tileset/bim-qiaoliang/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       "position": { "lng": 117.096906, "lat": 31.851564, "alt": 45 },
       "rotation": { "z": 17.5 },
       "maximumScreenSpaceError": 16,
@@ -153,7 +131,7 @@
       "pid": 2020,
       "type": "tileset",
       "name": "居民楼(分层分户)",
-      "url": "https://data.mars3d.cn/3dtiles/max-fcfh/tileset.json",
+      "url": "https://server.mars3d.cn/mars3d-server/tileset/max-fcfh/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       "maximumScreenSpaceError": 1,
       "highlight": { "type": "click", "color": "#00FF00" },
       "popup": "all",
@@ -164,7 +142,7 @@
       "pid": 2020,
       "type": "tileset",
       "name": "油田联合站",
-      "url": "https://data.mars3d.cn/3dtiles/max-ytlhz/tileset.json",
+      "url": "https://server.mars3d.cn/mars3d-server/tileset/max-ytlhz/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       "position": { "lng": 117.094224, "lat": 31.815859, "alt": 26.4 },
       "rotation": { "z": 116.2 },
       "maximumScreenSpaceError": 1,
@@ -178,7 +156,7 @@
       "pid": 2020,
       "type": "tileset",
       "name": "地下管网",
-      "url": "https://data.mars3d.cn/3dtiles/max-piping/tileset.json",
+      "url": "https://server.mars3d.cn/mars3d-server/tileset/max-piping/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       "position": { "lng": 117.215457, "lat": 31.843363, "alt": -3.6 },
       "rotation": { "z": 336.7 },
       "maximumScreenSpaceError": 2,
@@ -192,7 +170,7 @@
       "pid": 2020,
       "type": "tileset",
       "name": "石化工厂",
-      "url": "https://data.mars3d.cn/3dtiles/max-shihua/tileset.json",
+      "url": "https://server.mars3d.cn/mars3d-server/tileset/max-shihua/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       "position": { "lng": 117.077158, "lat": 31.659116, "alt": -2.0 },
       "maximumScreenSpaceError": 1,
       "maxMemory": 1024,
@@ -217,7 +195,7 @@
           "type": "modelP",
           "position":[ 121.479813, 29.791278,16 ],
           "style": {
-            "url": "https://data.mars3d.cn/gltf/mars/zhamen.glb",
+            "url": "https://server.mars3d.cn/mars3d-server/model/ship/sluicegate.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
             "heading": 105
           }
         }
@@ -229,7 +207,7 @@
       "pid": 202030,
       "type": "tileset",
       "name": "整体",
-      "url": "https://data.mars3d.cn/3dtiles/max-fsdzm/tileset.json",
+      "url": "https://server.mars3d.cn/mars3d-server/tileset/max-fsdzm/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       "position": { "alt": 15.2 },
       "maximumScreenSpaceError": 1,
       "center": { "lat": 29.792675, "lng": 121.480207, "alt": 190.8, "heading": 196.1, "pitch": -49 }
@@ -239,7 +217,7 @@
       "pid": 2030,
       "type": "tileset",
       "name": "大雁塔",
-      "url": "https://data.mars3d.cn/3dtiles/qx-dyt/tileset.json",
+      "url": "https://server.mars3d.cn/mars3d-server/tileset/qx-dyt/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       "position": { "alt": -27 },
       "maximumScreenSpaceError": 1,
       "center": {
@@ -259,7 +237,7 @@
         {
           "type": "geojson",
           "name": "校园-单体化",
-          "url": "https://data.mars3d.cn/file/geojson/dth-xuexiao-fd.json",
+          "url": "https://server.mars3d.cn/mars3d-server/file/vector/geojson/dth-xuexiao-fd.json",
           "symbol": {
             "type": "polygonP",
             "styleOptions": {
@@ -283,29 +261,18 @@
           "pid": 2030,
           "type": "tileset",
           "name": "校园",
-          "url": "https://data.mars3d.cn/3dtiles/qx-xuexiao/tileset.json",
+          "url": "https://server.mars3d.cn/mars3d-server/tileset/qx-xuexiao/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
           "position": { "alt": 279.0},
           "maximumScreenSpaceError": 1
         }
       ]
-    },
-
-    {
-      "pid": 2030,
-      "type": "tileset",
-      "name": "合肥大学科技园",
-      "url": "https://data.mars3d.cn/3dtiles/qx-hfdxy/tileset.json",
-      "position": { "alt": 43.7 },
-      "maximumScreenSpaceError": 1,
-      "maxMemory": 2048,
-      "center": { "lat": 31.841523, "lng": 117.205761, "alt": 166, "heading": 1, "pitch": -33 }
     },
     {
       "id": 203014,
       "pid": 2030,
       "type": "tileset",
       "name": "县城社区",
-      "url": "https://data.mars3d.cn/3dtiles/qx-shequ/tileset.json",
+      "url": "https://server.mars3d.cn/mars3d-server/tileset/qx-shequ/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       "position": { "alt": 148.2 },
       "maximumScreenSpaceError": 2,
       "maxMemory": 2048,
@@ -319,7 +286,7 @@
       "pid": 2030,
       "name": "合肥天鹅湖",
       "type": "tileset",
-      "url": "https://data.mars3d.cn/3dtiles/qx-teh/tileset.json",
+      "url": "https://server.mars3d.cn/mars3d-server/tileset/qx-teh/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       "position": { "lng": 117.218434, "lat": 31.81807, "alt": 163 },
       "maximumScreenSpaceError": 16,
       "maxMemory": 2048,
@@ -338,7 +305,7 @@
         {
           "type": "geojson",
           "name": "文庙-单体化",
-          "url": "https://data.mars3d.cn/file/geojson/dth-wm.json",
+          "url": "https://server.mars3d.cn/mars3d-server/file/vector/geojson/dth-wm.json",
           "symbol": {
             "type": "polygonP",
             "styleOptions": {
@@ -361,7 +328,7 @@
         {
           "type": "tileset",
           "name": "文庙",
-          "url": "https://data.mars3d.cn/3dtiles/qx-simiao/tileset.json",
+          "url": "https://server.mars3d.cn/mars3d-server/tileset/qx-simiao/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
           "position": { "alt": 38.8 },
           "maximumScreenSpaceError": 2,
           "dynamicScreenSpaceError": true,

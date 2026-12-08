@@ -19,7 +19,7 @@ export function onMounted(mapInstance) {
     pid: 2030,
     type: "3dtiles",
     name: "校园",
-    url: "https://data.mars3d.cn/3dtiles/qx-xuexiao/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/qx-xuexiao/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     position: { alt: 279.0 },
     maximumScreenSpaceError: 1,
     center: { lat: 43.821193, lng: 125.143124, alt: 990, heading: 342, pitch: -50 }
@@ -29,7 +29,7 @@ export function onMounted(mapInstance) {
   // 创建单体化图层
   geoJsonLayerDTH = new mars3d.layer.GeoJsonLayer({
     name: "分层单体化",
-    url: "https://data.mars3d.cn/file/geojson/dth-xuexiao-fc.json",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/dth-xuexiao-fc.json",
     onCreateGraphic: createDthGraphic // 自定义解析数据
   })
   map.addLayer(geoJsonLayerDTH)

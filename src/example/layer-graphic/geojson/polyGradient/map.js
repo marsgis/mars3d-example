@@ -27,7 +27,7 @@ export function onUnmounted() {
 function addDemoGraphics() {
    geoJsonLayer = new mars3d.layer.GeoJsonLayer({
     name: "安徽各市",
-    url: "https://data.mars3d.cn/file/geojson/areas/340000_full.json",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/areas/340000_full.json",
     symbol: {
       type: "polygon",
       styleOptions: {

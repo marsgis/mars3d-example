@@ -21,9 +21,9 @@ export const mapOptions = {
   layers: [
     {
       name: "夜晚图片",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/my_night.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/my_night.png",
       type: "image",
-      url: "https://data.mars3d.cn/img/map/world/night2.jpg",
+      url: "https://server.mars3d.cn/mars3d-server/file/image/map/world/night2.jpg",
       dayAlpha: 0.0,
       nightAlpha: 1.0,
       brightness: 3.5,
@@ -58,7 +58,7 @@ export function addModelGraphic(sensorParams) {
     name: "卫星模型",
     position,
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/weixin.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/satellite.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 1,
       minimumPixelSize: 150,
       heading: sensorParams.headingValue,

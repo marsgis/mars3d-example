@@ -53,7 +53,7 @@ function addDemoGraphic1(graphicLayer) {
       time: 4 // 无配置时仅取值一次，有值时间隔time秒后不断取
     },
     style: {
-      image: "https://data.mars3d.cn/img/marker/point-red.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/point-red.png",
       horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
       verticalOrigin: Cesium.VerticalOrigin.BOTTOM
     },
@@ -96,7 +96,7 @@ function addDemoGraphic3(graphicLayer) {
     frameRate: 1,
     showStop: true,
     model: {
-      url: "https://data.mars3d.cn/gltf/mars/man/walk.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/people/pedestrian.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 5,
       minimumPixelSize: 50
     },

@@ -178,7 +178,7 @@ export function showPlyXiaoquDemo() {
 
   // tiles3dLayer = new mars3d.layer.TilesetLayer({
   //   name: "3DGS高斯泼溅",
-  //   url: "http://data.mars3d.cn/3dtiles/ply-xiaoqu/tileset.json",
+  //   url: "https://server.mars3d.cn/mars3d-server/tileset/qx-shequ/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
   //   maximumScreenSpaceError: 1,1
   //   maxMemory: 1024, // 最大缓存内存大小(MB)
   //   position: { lng: 117.140246, lat: 31.83299, alt: 43 },
@@ -199,7 +199,7 @@ export function showQxShequDemo() {
 
   tiles3dLayer = new mars3d.layer.TilesetLayer({
     name: "县城社区",
-    url: "https://data.mars3d.cn/3dtiles/qx-shequ/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/qx-shequ/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     position: { alt: 148.2 },
     maximumScreenSpaceError: 1,
     maxMemory: 1024, // 最大缓存内存大小(MB)
@@ -258,7 +258,7 @@ export function showQxSimiaoDemo() {
 
   tiles3dLayer = new mars3d.layer.TilesetLayer({
     name: "文庙",
-    url: "https://data.mars3d.cn/3dtiles/qx-simiao/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/qx-simiao/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     position: { alt: 38.8 },
     maximumScreenSpaceError: 1,
     // "skipLevelOfDetail": true,
@@ -303,7 +303,7 @@ export function showJzwHefeiDemo() {
 
   tiles3dLayer = new mars3d.layer.TilesetLayer({
     name: "合肥市建筑物",
-    url: "https://data.mars3d.cn/3dtiles/jzw-hefei/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/jzw-hefei/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     maximumScreenSpaceError: 1,
     // marsJzwStyle: true, // 打开建筑物特效（内置Shader代码）
     marsJzwStyle: {
@@ -345,7 +345,7 @@ export function showPntsGantaDemo() {
 
   tiles3dLayer = new mars3d.layer.TilesetLayer({
     name: "高压线塔杆",
-    url: "https://data.mars3d.cn/3dtiles/pnts-ganta/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/pnts-ganta/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     maximumScreenSpaceError: 1,
     position: { alt: 31 },
     style: {
@@ -384,7 +384,7 @@ export function showMaxShihuaDemo() {
 
   tiles3dLayer = new mars3d.layer.TilesetLayer({
     name: "石化工厂",
-    url: "https://data.mars3d.cn/3dtiles/max-shihua/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/max-shihua/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     position: { lng: 117.077158, lat: 31.659116, alt: -2.0 },
     maximumScreenSpaceError: 1,
     // shadows: Cesium.ShadowMode.DISABLED,
@@ -413,7 +413,7 @@ export function showMaxShihuaDemo() {
   // 可以绑定Popup弹窗，回调方法中任意处理
   tiles3dLayer.bindPopup(function (event) {
     const attr = event.graphic.attr
-    // attr["视频"] = `<video src='http://data.mars3d.cn/file/video/lukou.mp4' controls autoplay style="width: 300px;" ></video>`;
+    // attr["视频"] = `<video src='https://server.mars3d.cn/mars3d-server/file/video/lukou.mp4' controls autoplay style="width: 300px;" ></video>`;
     return mars3d.Util.getTemplateHtml({ title: "石化工厂", template: "all", attr })
   })
 
@@ -434,7 +434,7 @@ export function showBimQiaoliangDemo() {
 
   tiles3dLayer = new mars3d.layer.TilesetLayer({
     name: "桥梁",
-    url: "https://data.mars3d.cn/3dtiles/bim-qiaoliang/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/bim-qiaoliang/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
 
     // 以下参数可以参考用于3dtiles总数据大，清晰度过高情况下进行性能优化。这不是一个通用的解决方案，但可以以此为参考。
     maximumScreenSpaceError: 16, // 【重要】数值加大，能让最终成像变模糊

@@ -18,8 +18,8 @@ export function onMounted(mapInstance) {
   // terrainPlanClip = new mars3d.thing.TerrainPlanClip({
   //   stylePit: {
   //     diffHeight: 1000, // 井的深度
-  //     image: "https://data.mars3d.cn/img/textures/poly-stone.jpg", // 边界墙材质
-  //     imageBottom: "https://data.mars3d.cn/img/textures/poly-soil.jpg", // 底部区域材质
+  //     image: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-stone.jpg", // 边界墙材质
+  //     imageBottom: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-soil.jpg", // 底部区域材质
   //     splitNum: 50 // 井边界插值数
   //   }
   // })
@@ -28,7 +28,7 @@ export function onMounted(mapInstance) {
   // 模型
   const tilesetLayer = new mars3d.layer.TilesetLayer({
     name: "教学楼1",
-    url: "https://data.mars3d.cn/3dtiles/bim-daxue/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/bim-daxue/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     position: { lng: 117.251229, lat: 31.844015, alt: 31.2 },
     maximumScreenSpaceError: 16,
 
@@ -51,7 +51,7 @@ export function onMounted(mapInstance) {
   // 模型
   const tilesetLayer2 = new mars3d.layer.TilesetLayer({
     name: "教学楼2",
-    url: "https://data.mars3d.cn/3dtiles/bim-daxue/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/bim-daxue/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     position: { lng: 117.249835, lat: 31.845061, alt: 30.7 },
     maximumScreenSpaceError: 16,
     planClip: { enabled: true }

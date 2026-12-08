@@ -61,7 +61,7 @@ function addGraphicToOverviewMap(overviewMap) {
       return overviewMap.center
     }, false),
     style: {
-      image: "https://data.mars3d.cn/img/marker/street2.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/street2.png",
       scale: 0.5,
       horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
       verticalOrigin: Cesium.VerticalOrigin.CENTER

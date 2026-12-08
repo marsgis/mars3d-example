@@ -11,26 +11,26 @@ export const mapOptions = {
   basemaps: [
     {
       name: "天地图影像-无注记",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/tdt_img.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/tdt_img.png",
       type: "tdt",
       layer: "img_d",
       show: true
     },
     {
       name: "天地图电子-无注记",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/tdt_vec.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/tdt_vec.png",
       type: "tdt",
       layer: "vec_d"
     },
     {
       name: "高德影像-无注记",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/gaode_img.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/gaode_img.png",
       type: "gaode",
       layer: "img_d"
     },
     {
       name: "蓝色底图",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/my_blue.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/my_blue.png",
       type: "gaode",
       layer: "vec",
       chinaCRS: "GCJ02",
@@ -44,7 +44,7 @@ export const mapOptions = {
     },
     {
       name: "黑色底图",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/my_dark.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/my_dark.png",
       type: "gaode",
       layer: "vec",
       chinaCRS: "GCJ02",
@@ -58,7 +58,7 @@ export const mapOptions = {
     },
     {
       name: "无底图",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/null.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/null.png",
       type: "grid",
       color: "#ffffff",
       alpha: 0.03,
@@ -79,7 +79,7 @@ export function onMounted(mapInstance) {
     collision: { includeType: "label" }, // 文字避让 关键配置
     symbol: {
       styleOptions: {
-        image: "https://data.mars3d.cn/img/marker/square.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/marker/square.png",
         scaleByDistance: true,
         scaleByDistance_far: 20000,
         scaleByDistance_farValue: 0.3,

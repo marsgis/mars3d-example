@@ -13,16 +13,7 @@ export const mapOptions = {
 export function onMounted(mapInstance) {
   map = mapInstance // 记录map
 
-  // 三维模型【目前没有全合肥的模型，下面模型为了测试下】
-  const tilesetLayer = new mars3d.layer.TilesetLayer({
-    type: "3dtiles",
-    name: "合肥国家大学科技园",
-    url: "https://data.mars3d.cn/3dtiles/qx-hfdxy/tileset.json",
-    position: { alt: 43.7 },
-    maximumScreenSpaceError: 1,
-    show: true
-  })
-  map.addLayer(tilesetLayer)
+
 
   map.readyPromise.then(() => {
     console.log("map初始化完成", map)
@@ -39,15 +30,15 @@ function addWfsLayer() {
   // 单体化图层【支持geoserver的wfs服务配置】
   const wfsLayer = new mars3d.layer.WfsLayer({
     name: "建筑物面",
-    url: "//server.mars3d.cn/geoserver/mars/wfs",
-    layer: "mars:hfjzw",
+    url: "https://server.mars3d.cn/mars3d-server/wfs/hefei/jianzhuwu?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
+    layer: "jianzhuwu",
     parameters: {
       // 支持所有wfs的参数
       maxFeatures: 500
     },
     minimumLevel: 15,
     debuggerTileInfo: false,
-    popup: "名称：{NAME}<br />层数：{floor}",
+    popup: "编号：{gml_id}<br />高度：{height}",
     symbol: {
       type: "polygonP",
       styleOptions: {
@@ -70,10 +61,10 @@ function addWfsLayer() {
   // 单体化图层【也支持arcgis的wfs服务配置】
   //  let wfsLayer = new mars3d.layer.ArcGisWfsLayer({
   //   name: "建筑物面矢量图层",
-  //   url: "//server.mars3d.cn/arcgis/rest/services/mars/hefei/MapServer/37",
+  //   url: "https://server.mars3d.cn/mars3d-server/arcgis/hefei/jianzhuwu/MapServer/0?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
   //   minimumLevel: 15,
   //   debuggerTileInfo: false,
-  //   popup: "名称：{NAME}<br />层数：{floor}",
+  //   popup: "编号：{gml_id}<br />高度：{height}",
   //   symbol: {
   //     type: "polygonP",
   //     styleOptions: {

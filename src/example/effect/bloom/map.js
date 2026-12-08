@@ -12,7 +12,7 @@ export const mapOptions = {
       pid: 2040,
       type: "3dtiles",
       name: "合肥市区",
-      url: "https://data.mars3d.cn/3dtiles/jzw-hefei/tileset.json",
+      url: "https://server.mars3d.cn/mars3d-server/tileset/jzw-hefei/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       maximumScreenSpaceError: 1,
       style: {
         color: {
@@ -27,7 +27,7 @@ export const mapOptions = {
     {
       type: "geojson",
       name: "道路线",
-      url: "https://data.mars3d.cn/file/geojson/hefei-road.json",
+      url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/hefei-road.json",
       symbol: {
         styleOptions: {
           width: 12,
@@ -45,11 +45,11 @@ export const mapOptions = {
     {
       type: "geojson",
       name: "河流(面状)",
-      url: "https://data.mars3d.cn/file/geojson/hefei-water.json",
+      url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/hefei-water.json",
       symbol: {
         type: "waterC",
         styleOptions: {
-          normalMap: "https://data.mars3d.cn/img/textures/waterNormals.jpg", // 水正常扰动的法线图
+          normalMap: "https://server.mars3d.cn/mars3d-server/file/image/textures/waterNormals.jpg", // 水正常扰动的法线图
           frequency: 5000.0, // 控制波数的数字。
           animationSpeed: 0.05, // 控制水的动画速度的数字。
           amplitude: 9.0, // 控制水波振幅的数字。

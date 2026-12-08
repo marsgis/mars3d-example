@@ -28,7 +28,7 @@ export function addLayer(height) {
   // 管网模型图层
   const tilesetLayer = new mars3d.layer.TilesetLayer({
     name: "地下管网",
-    url: "https://data.mars3d.cn/3dtiles/max-piping/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/max-piping/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     position: { lng: 117.215457, lat: 31.843363, alt: -3.6 },
     rotation: { z: 336.7 },
     maximumScreenSpaceError: 2,
@@ -48,8 +48,8 @@ export function addLayer(height) {
     exact: true,
     stylePit: {
       diffHeight: height, // 井的深度
-      image: "https://data.mars3d.cn/img/textures/poly-stone.jpg", // 边界墙材质
-      imageBottom: "https://data.mars3d.cn/img/textures/poly-soil.jpg", // 底部区域材质
+      image: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-stone.jpg", // 边界墙材质
+      imageBottom: "https://server.mars3d.cn/mars3d-server/file/image/textures/poly-soil.jpg", // 底部区域材质
       stRotationDegree: 45,
       splitNum: 50 // 井边界插值数
     }

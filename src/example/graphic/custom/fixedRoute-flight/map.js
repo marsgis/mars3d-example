@@ -149,7 +149,7 @@ function addGraphicLayer() {
       // radius: 500
     },
     model: {
-      url: "https://data.mars3d.cn/gltf/mars/MQ-9-Predator.glb",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/mq9drone.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 1,
       // heading: 0,
       minimumPixelSize: 100
@@ -270,7 +270,7 @@ function addVideoDemo() {
       return fixedRoute.position
     }, false),
     style: {
-      url: "https://data.mars3d.cn/file/video/lukou.mp4",
+      url: "https://server.mars3d.cn/mars3d-server/file/video/lukou.mp4",
       angle: 40,
       angle2: 20,
       heading: -84,

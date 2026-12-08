@@ -51,7 +51,7 @@ function addDemoGraphic1(graphicLayer) {
     const graphic = new mars3d.graphic.BillboardPrimitive({
       position: Cesium.Cartesian3.fromDegrees(position.lng, position.lat, getRandomHeight()),
       style: {
-        image: "https://data.mars3d.cn/img/marker/droplet.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/marker/droplet.png",
         horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
         verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
         height: 10,

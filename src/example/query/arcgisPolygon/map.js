@@ -23,7 +23,7 @@ export function onMounted(mapInstance) {
 
   // 用于参考
   const arcGisLayer = new mars3d.layer.ArcGisLayer({
-    url: "//server.mars3d.cn/arcgis/rest/services/mars/guihua/MapServer",
+    url: "https://server.mars3d.cn/mars3d-server/arcgis/hefei/guihua/MapServer?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     highlight: {
       clampToGround: true,
       fill: false,
@@ -38,7 +38,7 @@ export function onMounted(mapInstance) {
 
   // 查询服务
   queryMapserver = new mars3d.query.QueryArcServer({
-    url: "http://server.mars3d.cn/arcgis/rest/services/mars/guihua/MapServer/0"
+    url: "https://server.mars3d.cn/mars3d-server/arcgis/hefei/guihua/MapServer/0?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
   })
 
   // 用于显示查询结果（geojson）的图层

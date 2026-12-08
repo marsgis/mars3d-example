@@ -32,7 +32,7 @@ export function onUnmounted() {
 function addLayer() {
   const tiles3dLayer = new mars3d.layer.TilesetLayer({
     name: "合肥市建筑物",
-    url: "https://data.mars3d.cn/3dtiles/jzw-hefei/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/jzw-hefei/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     maximumScreenSpaceError: 1,
     marsJzwStyle: true, // 打开建筑物特效（内置Shader代码）
     popup: [
@@ -47,11 +47,11 @@ function addLayer() {
 
   geoJsonLayer = new mars3d.layer.GeoJsonLayer({
     name: "体育设施点",
-    url: "https://data.mars3d.cn/file/geojson/hfty-point.json",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/hfty-point.json",
     symbol: {
       type: "billboard",
       styleOptions: {
-        image: "https://data.mars3d.cn/img/marker/mark-red.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-red.png",
         verticalOrigin: Cesium.VerticalOrigin.BOTTOM
       }
     },

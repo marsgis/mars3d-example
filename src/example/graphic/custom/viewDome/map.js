@@ -23,7 +23,7 @@ export function onMounted(mapInstance) {
 
   // 添加参考三维模型
   const tiles3dLayer = new mars3d.layer.TilesetLayer({
-    url: "https://data.mars3d.cn/3dtiles/qx-shequ/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/qx-shequ/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     maximumScreenSpaceError: 1,
     position: { alt: 148.2 }
   })

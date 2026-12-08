@@ -15,9 +15,9 @@ export const mapOptions = {
   layers: [
     {
       name: "单张图片",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/bing_img.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/bing_img.png",
       type: "image",
-      url: "https://data.mars3d.cn/img/map/world/world.jpg",
+      url: "https://server.mars3d.cn/mars3d-server/file/image/map/world/world.jpg",
       show: true
     }
   ]

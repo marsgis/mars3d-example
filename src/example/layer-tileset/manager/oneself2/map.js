@@ -15,7 +15,7 @@ export const mapOptions = function (option) {
       showSkyAtmosphere: false,
       fog: false,
       backgroundColor: "rgba(0,0,0,0)",
-      backgroundImage: "url(//data.mars3d.cn/img/busines/background1.jpg)",
+      backgroundImage: "url(https://server.mars3d.cn/mars3d-server/file/image/busines/background1.jpg)",
       orderIndependentTranslucency: false,
       contextOptions: { webgl: { antialias: mars3d.Util.isPCBroswer() } },
       globe: {

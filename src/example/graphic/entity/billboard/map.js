@@ -55,7 +55,7 @@ function addDemoGraphic1(graphicLayer) {
   const graphic = new mars3d.graphic.BillboardEntity({
     position: [116.1, 31.0, 1000],
     style: {
-      image: "https://data.mars3d.cn/img/marker/lace-blue.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/lace-blue.png",
       horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
       verticalOrigin: Cesium.VerticalOrigin.BOTTOM
     },
@@ -142,7 +142,7 @@ function addDemoGraphic2(graphicLayer) {
   const graphic = new mars3d.graphic.BillboardEntity({
     position: new mars3d.LngLatPoint(116.2, 31.0, 1000),
     style: {
-      image: "https://data.mars3d.cn/img/marker/lace-red.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/lace-red.png",
       scale: 1.0,
       horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
       verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
@@ -170,7 +170,7 @@ function addDemoGraphic3(graphicLayer) {
   const graphic0 = new mars3d.graphic.BillboardEntity({
     position: new mars3d.LngLatPoint(116.307258, 30.999546, 1239.2),
     style: {
-      image: "https://data.mars3d.cn/img/marker/lace-red.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/lace-red.png",
       scale: 1,
       horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
       verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
@@ -184,7 +184,7 @@ function addDemoGraphic3(graphicLayer) {
   const graphic = new mars3d.graphic.BillboardEntity({
     position: new mars3d.LngLatPoint(116.307258, 30.999546, 1239.2),
     style: {
-      image: "https://data.mars3d.cn/img/marker/lace-yellow.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/lace-yellow.png",
       scale: 1,
       horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
       verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
@@ -201,7 +201,7 @@ function addDemoGraphic4(graphicLayer) {
   const graphic = new mars3d.graphic.BillboardEntity({
     position: [116.4, 31.0, 1000],
     style: {
-      image: "https://data.mars3d.cn/img/marker/route-start.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/route-start.png",
       scale: 1,
       horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
       verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
@@ -225,7 +225,7 @@ function addDemoGraphic4(graphicLayer) {
   console.log("转换后的json", json)
 
   json.position = [116.5, 31.0, 1000] // 新的坐标
-  json.style.image = "https://data.mars3d.cn/img/marker/route-end.png"
+  json.style.image = "https://server.mars3d.cn/mars3d-server/file/image/marker/route-end.png"
   json.style.label = json.style.label || {}
   json.style.label.text = "我是转换后生成的"
   graphicLayer.addGraphic(json) // 支持直接加json，内部转为graphic
@@ -235,7 +235,7 @@ function addDemoGraphic5(graphicLayer) {
   const graphic = new mars3d.graphic.BillboardEntity({
     position: [116.1, 30.9, 1000],
     style: {
-      image: "https://data.mars3d.cn/img/marker/mark-green.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-green.png",
       scale: 1,
       horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
       verticalOrigin: Cesium.VerticalOrigin.BOTTOM
@@ -260,7 +260,7 @@ function addDemoGraphic6(graphicLayer) {
       ]
     },
     style: {
-      image: "https://data.mars3d.cn/img/marker/mark-red.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-red.png",
       scale: 1,
       horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
       verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
@@ -279,7 +279,7 @@ function addDemoGraphic7(graphicLayer) {
   const graphic = new mars3d.graphic.BillboardEntity({
     position: new mars3d.LngLatPoint(116.3, 30.9, 1000),
     style: {
-      image: "https://data.mars3d.cn/img/marker/mark-blue.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-blue.png",
       scale: 1,
       horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
       verticalOrigin: Cesium.VerticalOrigin.BOTTOM
@@ -293,7 +293,7 @@ function addDemoGraphic8(graphicLayer) {
   const graphic = new mars3d.graphic.BillboardEntity({
     position: new mars3d.LngLatPoint(116.4, 30.9, 1000),
     style: {
-      image: "https://data.mars3d.cn/img/marker/point-red.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/point-red.png",
       scale: 1,
       horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
       verticalOrigin: Cesium.VerticalOrigin.BOTTOM
@@ -307,7 +307,7 @@ function addDemoGraphic9(graphicLayer) {
   const graphic = new mars3d.graphic.BillboardEntity({
     position: new mars3d.LngLatPoint(116.5, 30.9, 1000),
     style: {
-      image: "https://data.mars3d.cn/img/marker/point-yellow.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/point-yellow.png",
       scale: 1,
       horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
       verticalOrigin: Cesium.VerticalOrigin.BOTTOM
@@ -321,7 +321,7 @@ function addDemoGraphic10(graphicLayer) {
   const graphic = new mars3d.graphic.BillboardEntity({
     position: new mars3d.LngLatPoint(116.1, 30.8, 1000),
     style: {
-      image: "https://data.mars3d.cn/img/marker/point-orange.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/point-orange.png",
       scale: 1,
       horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
       verticalOrigin: Cesium.VerticalOrigin.BOTTOM
@@ -343,7 +343,7 @@ function addDemoGraphic11(graphicLayer) {
       ]
     },
     style: {
-      image: "https://data.mars3d.cn/img/marker/svg/huojian.svg",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/svg/huojian.svg",
       scale: 0.5,
       alignedAxis: true
     },
@@ -370,7 +370,7 @@ function addDemoGraphic12(graphicLayer) {
   graphicLayer.addGraphic(graphic)
 
   // eslint-disable-next-line no-undef
-  const gif = gifler("https://data.mars3d.cn/img/marker/gif/typhoon.gif")
+  const gif = gifler("https://server.mars3d.cn/mars3d-server/file/image/marker/gif/typhoon.gif")
   gif.frames(document.createElement("canvas"), function (ctx, frame) {
     gifImgBuffer = frame.buffer.toDataURL()
   })
@@ -383,7 +383,7 @@ function addDemoGraphic13(graphicLayer) {
   const graphic = new mars3d.graphic.BillboardEntity({
     position: startPoint,
     style: {
-      image: "https://data.mars3d.cn/img/marker/street.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/street.png",
       horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
       verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
       label: {
@@ -465,7 +465,7 @@ export function addRandomGraphicByCount(count) {
     const graphic = new mars3d.graphic.BillboardEntity({
       position,
       style: {
-        image: "https://data.mars3d.cn/img/marker/point-red.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/marker/point-red.png",
         horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
         verticalOrigin: Cesium.VerticalOrigin.BOTTOM
       },
@@ -483,7 +483,7 @@ export async function startDrawGraphic() {
   const graphic = await graphicLayer.startDraw({
     type: "billboard",
     style: {
-      image: "https://data.mars3d.cn/img/marker/mark-red.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-red.png",
       horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
       verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
       label: {
@@ -507,7 +507,7 @@ export async function startDrawGraphic2() {
       speed: 960
     },
     style: {
-      image: "https://data.mars3d.cn/img/marker/point-red.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/point-red.png",
       horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
       verticalOrigin: Cesium.VerticalOrigin.BOTTOM
     }

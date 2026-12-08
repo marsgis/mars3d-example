@@ -42,7 +42,7 @@ export const mapOptions = {
   basemaps: [
     {
       name: "嫦娥1号月球影像图",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/tdt_img.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/tdt_img.png",
       type: "xyz",
       url: "https://moon.bao.ac.cn/gis3globleMarsMoon/tiles/getTiles/MoonTile/2000/jpg/{z}/{reverseY}/{x}",
       crs: "EPSG:4326",
@@ -50,7 +50,7 @@ export const mapOptions = {
     },
     {
       name: "嫦娥1号月球地形图",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/tdt_ter.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/tdt_ter.png",
       type: "xyz",
       url: "https://moon.bao.ac.cn/gis3globleMarsMoon/tiles/getTiles/MoonDEM/2000/jpg/{z}/{reverseY}/{x}",
       crs: "EPSG:4326"
@@ -60,7 +60,7 @@ export const mapOptions = {
     {
       name: "月球地名",
       type: "geojson",
-      url: "https://data.mars3d.cn/file/geojson/moon-name.json",
+      url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/moon-name.json",
       crs: "EPSG:4326",
       symbol: {
         type: "labelP",

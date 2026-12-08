@@ -11,7 +11,7 @@ export const mapOptions = {
   basemaps: [
     {
       name: "电子地图",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/google_vec.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/google_vec.png",
       type: "xyz",
       url: "https://webrd0{s}.is.autonavi.com/appmaptile?lang=zh_cn&size=1&scale=1&style=8&x={x}&y={y}&z={z}",
       subdomains: "1234",
@@ -20,15 +20,15 @@ export const mapOptions = {
     },
     {
       name: "离线影像地图",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/gaode_img.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/gaode_img.png",
       type: "xyz",
-      url: "https://data.mars3d.cn/tile/img/{z}/{x}/{y}.jpg",
+      url: "https://server.mars3d.cn/mars3d-server/xyz/img/{z}/{x}/{y}?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       minimumLevel: 0,
       maximumLevel: 13
     },
     {
       name: "EPSG4490影像",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/tdt_img.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/tdt_img.png",
       type: "xyz",
       url: "http://t3.tianditu.gov.cn/img_c/wmts?service=WMTS&version=1.0.0&request=GetTile&tilematrix={z}&layer=img&style=default&tilerow={y}&tilecol={x}&tilematrixset=c&format=tiles&tk=6c99c7793f41fccc4bd595b03711913e",
       crs: "EPSG:4490" // 标识坐标系
@@ -74,7 +74,7 @@ export function addTileLayer() {
 
   // 方式2：在创建地球后调用addLayer添加图层(直接new对应type类型的图层类)
   tileLayer = new mars3d.layer.XyzLayer({
-    url: "https://data.mars3d.cn/tile/dizhiChina/{z}/{x}/{y}.png",
+    url: "https://server.mars3d.cn/mars3d-server/xyz/china/dizhi/{z}/{x}/{y}?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     minimumLevel: 0,
     maximumLevel: 10,
     rectangle: { xmin: 69.706929, xmax: 136.560941, ymin: 15.831038, ymax: 52.558005 },

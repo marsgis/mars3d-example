@@ -12,7 +12,7 @@ export const mapOptions = {
     // showSkyAtmosphere: false,
     // fog: false,
     // contextOptions: { webgl: { alpha: true } }, // 允许透明，只能Map初始化传入 [关键代码]
-    backgroundImage: "https://data.mars3d.cn/img/busines/background1.jpg",
+    backgroundImage: "https://server.mars3d.cn/mars3d-server/file/image/busines/background1.jpg",
     globe: {
       baseColor: "rgba(0,0,0,0)",
       showGroundAtmosphere: false,
@@ -44,7 +44,7 @@ export function showImg1() {
   map.setOptions({
     scene: {
       backgroundType: "image",
-      backgroundImage: "https://data.mars3d.cn/img/busines/background1.jpg"
+      backgroundImage: "https://server.mars3d.cn/mars3d-server/file/image/busines/background1.jpg"
     }
   })
 }
@@ -53,17 +53,17 @@ export function showImg2() {
   map.setOptions({
     scene: {
       backgroundType: "image",
-      backgroundImage: "https://data.mars3d.cn/img/map/world/world.jpg"
+      backgroundImage: "https://server.mars3d.cn/mars3d-server/file/image/map/world/world.jpg"
     }
   })
 }
 
 export function showImg3() {
-  // map.container.style.backgroundImage = "url(//data.mars3d.cn/img/busines/background2.jpg)"
+  // map.container.style.backgroundImage = "url(https://server.mars3d.cn/mars3d-server/file/image/busines/background2.jpg)"
   map.setOptions({
     scene: {
       backgroundType: "image",
-      backgroundImage: "https://data.mars3d.cn/img/busines/background2.jpg"
+      backgroundImage: "https://server.mars3d.cn/mars3d-server/file/image/busines/background2.jpg"
     }
   })
 }
@@ -85,12 +85,12 @@ export function showSkybox() {
       backgroundType: "skybox",
       skyBox: {
         sources: {
-          negativeX: "https://data.mars3d.cn/img/skybox/2/tycho2t3_80_mx.jpg",
-          negativeY: "https://data.mars3d.cn/img/skybox/2/tycho2t3_80_my.jpg",
-          negativeZ: "https://data.mars3d.cn/img/skybox/2/tycho2t3_80_mz.jpg",
-          positiveX: "https://data.mars3d.cn/img/skybox/2/tycho2t3_80_px.jpg",
-          positiveY: "https://data.mars3d.cn/img/skybox/2/tycho2t3_80_py.jpg",
-          positiveZ: "https://data.mars3d.cn/img/skybox/2/tycho2t3_80_pz.jpg"
+          negativeX: "https://server.mars3d.cn/mars3d-server/file/image/skybox/2/tycho2t3_80_mx.jpg",
+          negativeY: "https://server.mars3d.cn/mars3d-server/file/image/skybox/2/tycho2t3_80_my.jpg",
+          negativeZ: "https://server.mars3d.cn/mars3d-server/file/image/skybox/2/tycho2t3_80_mz.jpg",
+          positiveX: "https://server.mars3d.cn/mars3d-server/file/image/skybox/2/tycho2t3_80_px.jpg",
+          positiveY: "https://server.mars3d.cn/mars3d-server/file/image/skybox/2/tycho2t3_80_py.jpg",
+          positiveZ: "https://server.mars3d.cn/mars3d-server/file/image/skybox/2/tycho2t3_80_pz.jpg"
         }
       }
     }

@@ -58,7 +58,7 @@ function addDemoGraphic1() {
     ],
     style: {
       height: 3, // 水面高度
-      normalMap: "https://data.mars3d.cn/img/textures/waterNormals.jpg", // 水正常扰动的法线图
+      normalMap: "https://server.mars3d.cn/mars3d-server/file/image/textures/waterNormals.jpg", // 水正常扰动的法线图
       frequency: 8000.0, // 控制波数的数字。
       animationSpeed: 0.02, // 控制水的动画速度的数字。
       amplitude: 5.0, // 控制水波振幅的数字。
@@ -161,7 +161,7 @@ function addDemoGraphic2() {
       [117.147186, 31.791731, 800]
     ],
     style: {
-      normalMap: "https://data.mars3d.cn/img/textures/waterNormals.jpg", // 水正常扰动的法线图
+      normalMap: "https://server.mars3d.cn/mars3d-server/file/image/textures/waterNormals.jpg", // 水正常扰动的法线图
       frequency: 8000.0, // 控制波数的数字。
       animationSpeed: 0.02, // 控制水的动画速度的数字。
       amplitude: 5.0, // 控制水波振幅的数字。
@@ -200,7 +200,7 @@ function addDemoGraphic3() {
       [117.214681, 31.81402, 32.97]
     ],
     style: {
-      normalMap: "https://data.mars3d.cn/img/textures/waterNormals.jpg", // 水正常扰动的法线图
+      normalMap: "https://server.mars3d.cn/mars3d-server/file/image/textures/waterNormals.jpg", // 水正常扰动的法线图
       frequency: 8000.0, // 控制波数的数字。
       animationSpeed: 0.02, // 控制水的动画速度的数字。
       amplitude: 5.0, // 控制水波振幅的数字。
@@ -233,7 +233,7 @@ function addDemoGraphic4() {
     style: {
       height: 100, // 水面高度
       diffHeight: 700,
-      normalMap: "https://data.mars3d.cn/img/textures/waterNormals.jpg", // 水正常扰动的法线图
+      normalMap: "https://server.mars3d.cn/mars3d-server/file/image/textures/waterNormals.jpg", // 水正常扰动的法线图
       frequency: 8000.0, // 控制波数的数字。
       animationSpeed: 0.02, // 控制水的动画速度的数字。
       amplitude: 5.0, // 控制水波振幅的数字。
@@ -269,7 +269,7 @@ export function addRandomGraphicByCount(count) {
     const graphic = new mars3d.graphic.Water({
       positions: [pt1, pt2, pt3, pt4, pt5],
       style: {
-        normalMap: "https://data.mars3d.cn/img/textures/waterNormals.jpg", // 水正常扰动的法线图
+        normalMap: "https://server.mars3d.cn/mars3d-server/file/image/textures/waterNormals.jpg", // 水正常扰动的法线图
         frequency: 8000.0, // 控制波数的数字。
         animationSpeed: 0.02, // 控制水的动画速度的数字。
         amplitude: 5.0, // 控制水波振幅的数字。
@@ -293,7 +293,7 @@ export async function startDrawGraphic() {
     type: "water",
     style: {
       // height: 3, // 水面高度
-      normalMap: "https://data.mars3d.cn/img/textures/waterNormals.jpg", // 水正常扰动的法线图
+      normalMap: "https://server.mars3d.cn/mars3d-server/file/image/textures/waterNormals.jpg", // 水正常扰动的法线图
       frequency: 8000.0, // 控制波数的数字。
       animationSpeed: 0.02, // 控制水的动画速度的数字。
       amplitude: 5.0, // 控制水波振幅的数字。
@@ -312,7 +312,7 @@ export async function startDrawGraphic2() {
     style: {
       height: 100, // 水面高度
       diffHeight: 700,
-      normalMap: "https://data.mars3d.cn/img/textures/waterNormals.jpg", // 水正常扰动的法线图
+      normalMap: "https://server.mars3d.cn/mars3d-server/file/image/textures/waterNormals.jpg", // 水正常扰动的法线图
       frequency: 8000.0, // 控制波数的数字。
       animationSpeed: 0.02, // 控制水的动画速度的数字。
       amplitude: 5.0, // 控制水波振幅的数字。

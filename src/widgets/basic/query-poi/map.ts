@@ -179,7 +179,7 @@ let indexMark
 // 获取Canvas对象
 async function getCanvas(text) {
   if (!indexMark) {
-    indexMark = await Cesium.Resource.fetchImage({ url: "https://data.mars3d.cn/img/marker/bg/poi-num.png" })
+    indexMark = await Cesium.Resource.fetchImage({ url: "https://server.mars3d.cn/mars3d-server/file/image/marker/bg/poi-num.png" })
   }
 
   const canvas = document.createElement("canvas")

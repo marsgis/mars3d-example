@@ -12,7 +12,7 @@ export const mapOptions = {
   // basemaps: [
   //   {
   //     name: "OSM开源地图",
-  //     icon: "https://data.mars3d.cn/img/thumbnail/basemap/osm.png",
+  //     icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/osm.png",
   //     type: "osm",
   //     show: true
   //   }

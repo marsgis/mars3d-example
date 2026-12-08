@@ -45,7 +45,7 @@ function addDemoGraphic1(graphicLayer) {
     // position: Cesium.Cartesian3.fromDegrees(117.273005, 31.85256, 16),
     position: [117.273005, 31.85256, 16],
     style: {
-      image: "https://data.mars3d.cn/img/marker/lace-blue.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/lace-blue.png",
       horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
       verticalOrigin: Cesium.VerticalOrigin.BOTTOM
     },

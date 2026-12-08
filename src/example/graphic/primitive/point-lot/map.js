@@ -28,7 +28,7 @@ export function onMounted(mapInstance) {
 
   // 添加点集
   const resource = new Cesium.Resource({
-    url: "https://data.mars3d.cn/file/apidemo/diffusion.json"
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/apidata/diffusion.json"
   })
   resource
     .fetchJson()

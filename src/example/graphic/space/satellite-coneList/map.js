@@ -24,9 +24,9 @@ export const mapOptions = {
   layers: [
     {
       name: "夜晚图片",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/my_night.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/my_night.png",
       type: "image",
-      url: "https://data.mars3d.cn/img/map/world/night2.jpg",
+      url: "https://server.mars3d.cn/mars3d-server/file/image/map/world/night2.jpg",
       dayAlpha: 0.0,
       nightAlpha: 1.0,
       brightness: 3.5,
@@ -71,7 +71,7 @@ function addSatellite() {
     tle1: "1 38775U 12050B   19233.58396017  .00000002  00000-0  00000+0 0  9996",
     tle2: "2 38775  54.9682 146.4459 0022572 250.3518 274.6095  1.86232229 47268",
     model: {
-      url: "https://data.mars3d.cn/gltf/mars/weixin.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/satellite.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 1,
       minimumPixelSize: 150
     },

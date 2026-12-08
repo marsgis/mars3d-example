@@ -178,7 +178,7 @@ function addGraphics(points) {
     const graphic = new mars3d.graphic.BillboardPrimitive({
       position: [jd, wd, gd],
       style: {
-        image: "https://data.mars3d.cn/img/marker/point-red.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/marker/point-red.png",
         scale: 1,
         horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
         verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
@@ -204,7 +204,7 @@ export async function startDrawGraphic() {
   const graphic = await graphicLayer.startDraw({
     type: "billboardP",
     style: {
-      image: "https://data.mars3d.cn/img/marker/point-red.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/point-red.png",
       horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
       verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
       label: {

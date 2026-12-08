@@ -49,7 +49,7 @@ function addDemoGraphics() {
   for (let i = 0; i < 20; i++) {
     const graphic = new mars3d.graphic.ModelPrimitive({
       style: {
-        url: "https://data.mars3d.cn/gltf/mars/qiche.gltf",
+        url: "https://server.mars3d.cn/mars3d-server/model/vehicle/car.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
         scale: 0.5,
         minimumPixelSize: 20,
 
@@ -82,7 +82,7 @@ function addDemoGraphics() {
   for (let i = 0; i < 20; i++) {
     const graphic = new mars3d.graphic.BillboardPrimitive({
       style: {
-        image: "https://data.mars3d.cn/img/marker/mark-blue.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-blue.png",
         scale: 0.6,
         horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
         verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
@@ -147,7 +147,7 @@ export async function startDrawGraphic() {
       speed: 360
     },
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/qiche.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/vehicle/car.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 0.5,
       minimumPixelSize: 20
     },

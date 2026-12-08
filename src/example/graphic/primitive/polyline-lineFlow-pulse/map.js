@@ -12,9 +12,9 @@ export const mapOptions = {
   basemaps: [
     {
       name: "蓝色底图",
-      icon: "https://data.mars3d.cn/img/map/world/blue.jpg",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/map/world/blue.jpg",
       type: "image",
-      url: "https://data.mars3d.cn/img/map/world/blue.jpg",
+      url: "https://server.mars3d.cn/mars3d-server/file/image/map/world/blue.jpg",
       show: true
     }
   ],
@@ -103,7 +103,7 @@ export function onMounted(mapInstance) {
           materialType: mars3d.MaterialType.LineFlow,
           materialOptions: {
             color: "#3af2f3",
-            image: "https://data.mars3d.cn/img/textures/line-pulse.png",
+            image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-pulse.png",
             speed: 1
           }
         }

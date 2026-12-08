@@ -244,7 +244,7 @@ export function workLine1Sjx() {
         materialOptions: {
           color: Cesium.Color.YELLOW,
           speed: 3, // 控制速度
-          url: "https://data.mars3d.cn/img/textures/line-color-yellow.png"
+          url: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-color-yellow.png"
         }
       },
       tooltip: "山脊线"
@@ -317,7 +317,7 @@ export function workLine2Sgx() {
         materialOptions: {
           color: Cesium.Color.AQUA,
           speed: 3, // 控制速度
-          url: "https://data.mars3d.cn/img/textures/line-color-yellow.png"
+          url: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-color-yellow.png"
         }
       },
       tooltip: "山谷线"
@@ -384,7 +384,7 @@ export function workDgx1Point() {
       materialOptions: {
         color: Cesium.Color.MAGENTA,
         speed: 3, // 控制速度
-        url: "https://data.mars3d.cn/img/textures/line-color-yellow.png"
+        url: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-color-yellow.png"
       }
     }
   })

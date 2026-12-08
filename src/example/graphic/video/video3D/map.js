@@ -24,15 +24,6 @@ export function onMounted(mapInstance) {
 
   globalNotify("操作提示：", `请鼠标单击地图任意处，浏览器安全机制需要鼠标操作才能自动开始播放视频。`)
 
-  // 添加参考三维模型
-  const tiles3dLayer = new mars3d.layer.TilesetLayer({
-    name: "合肥国家大学科技园",
-    url: "https://data.mars3d.cn/3dtiles/qx-hfdxy/tileset.json",
-    position: { alt: 43.7 },
-    maximumScreenSpaceError: 1
-  })
-  map.addLayer(tiles3dLayer)
-
   const wallGraphic = new mars3d.graphic.WallEntity({
     positions: [
       [117.208707, 31.840096, 42.5],
@@ -81,8 +72,8 @@ export function addRandomGraphicByCount(count) {
     const graphic = new mars3d.graphic.Video3D({
       position,
       style: {
-        url: "https://data.mars3d.cn/file/video/menqian.mp4",
-        maskImage: "https://data.mars3d.cn/img/textures/video-mask.png", // 羽化视频四周，融合更美观
+        url: "https://server.mars3d.cn/mars3d-server/file/video/lukou.mp4",
+        maskImage: "https://server.mars3d.cn/mars3d-server/file/image/textures/video-mask.png", // 羽化视频四周，融合更美观
         angle: 46.3,
         angle2: 15.5,
         heading: 88.5,
@@ -103,8 +94,8 @@ export async function startDrawGraphic() {
   const graphic = await graphicLayer.startDraw({
     type: "video3D",
     style: {
-      url: "https://data.mars3d.cn/file/video/lukou.mp4",
-      // maskImage: "https://data.mars3d.cn/img/textures/video-mask.png", // 羽化视频四周，融合更美观
+      url: "https://server.mars3d.cn/mars3d-server/file/video/lukou.mp4",
+      // maskImage: "https://server.mars3d.cn/mars3d-server/file/image/textures/video-mask.png", // 羽化视频四周，融合更美观
       addHeight: 10,
       showFrustum: true
     }
@@ -126,8 +117,8 @@ export async function startDrawGraphic2() {
     position: cameraPosition,
     targetPosition,
     style: {
-      url: "https://data.mars3d.cn/file/video/lukou.mp4",
-      maskImage: "https://data.mars3d.cn/img/textures/video-mask.png", // 羽化视频四周，融合更美观
+      url: "https://server.mars3d.cn/mars3d-server/file/video/lukou.mp4",
+      maskImage: "https://server.mars3d.cn/mars3d-server/file/image/textures/video-mask.png", // 羽化视频四周，融合更美观
       angle: 33.3,
       angle2: 23.4,
       showFrustum: true
@@ -141,8 +132,8 @@ function addDemoGraphic1() {
   const video3D = new mars3d.graphic.Video3D({
     position: [117.204472, 31.842488, 120.9],
     style: {
-      url: "https://data.mars3d.cn/file/video/lukou.mp4",
-      maskImage: "https://data.mars3d.cn/img/textures/video-mask.png", // 羽化视频四周，融合更美观
+      url: "https://server.mars3d.cn/mars3d-server/file/video/lukou.mp4",
+      maskImage: "https://server.mars3d.cn/mars3d-server/file/image/textures/video-mask.png", // 羽化视频四周，融合更美观
       angle: 33.3,
       angle2: 23.4,
       heading: 50.7,
@@ -157,8 +148,8 @@ function addDemoGraphic2() {
   const video3D = new mars3d.graphic.Video3D({
     position: [117.205457, 31.842984, 63.9],
     style: {
-      url: "https://data.mars3d.cn/file/video/menqian.mp4",
-      maskImage: "https://data.mars3d.cn/img/textures/video-mask.png", // 羽化视频四周，融合更美观
+      url: "https://server.mars3d.cn/mars3d-server/file/video/lukou.mp4",
+      maskImage: "https://server.mars3d.cn/mars3d-server/file/image/textures/video-mask.png", // 羽化视频四周，融合更美观
       angle: 46.3,
       angle2: 15.5,
       heading: 88.5,
@@ -184,8 +175,8 @@ function addDemoGraphic3() {
       ]
     },
     style: {
-      url: "https://data.mars3d.cn/file/video/menqian.mp4",
-      // maskImage: "https://data.mars3d.cn/img/textures/video-mask.png", // 羽化视频四周，融合更美观
+      url: "https://server.mars3d.cn/mars3d-server/file/video/lukou.mp4",
+      // maskImage: "https://server.mars3d.cn/mars3d-server/file/image/textures/video-mask.png", // 羽化视频四周，融合更美观
       angle: 20,
       angle2: 10,
       heading: 88.5,

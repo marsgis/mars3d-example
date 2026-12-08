@@ -18,7 +18,7 @@ export const mapOptions = {
     highDynamicRange: false // 避免瓦片太暗
   },
   terrain: {
-    url: "https://data.mars3d.cn/terrain",
+    url: "https://server.mars3d.cn/mars3d-server/terrain/dem12/?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     show: true
   },
   basemaps: [
@@ -26,9 +26,9 @@ export const mapOptions = {
     {
       pid: 10,
       name: "影像地图",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/tdt_img.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/tdt_img.png",
       type: "xyz",
-      url: "https://data.mars3d.cn/tile/img/{z}/{x}/{y}.jpg",
+      url: "https://server.mars3d.cn/mars3d-server/xyz/img/{z}/{x}/{y}?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       chinaCRS: mars3d.ChinaCRS.GCJ02,
       minimumLevel: 0,
       maximumLevel: 13,
@@ -37,18 +37,18 @@ export const mapOptions = {
     {
       pid: 10,
       name: "电子地图",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/tdt_vec.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/tdt_vec.png",
       type: "xyz",
-      url: "https://data.mars3d.cn/tile/vec/{z}/{x}/{y}.png",
+      url: "https://server.mars3d.cn/mars3d-server/xyz/img/{z}/{x}/{y}?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       chinaCRS: "GCJ02",
       minimumLevel: 0,
       maximumLevel: 13
     },
     {
       name: "蓝色底图",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/my_blue.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/my_blue.png",
       type: "xyz",
-      url: "https://data.mars3d.cn/tile/vec/{z}/{x}/{y}.png",
+      url: "https://server.mars3d.cn/mars3d-server/xyz/img/{z}/{x}/{y}?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       chinaCRS: "GCJ02",
       invertColor: true,
       filterColor: "#4e70a6",
@@ -61,15 +61,15 @@ export const mapOptions = {
     {
       pid: 10,
       name: "单张图片",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/offline.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/offline.png",
       type: "image",
-      url: "https://data.mars3d.cn/img/map/world/world.jpg"
+      url: "https://server.mars3d.cn/mars3d-server/file/image/map/world/world.jpg"
     },
     {
       id: 2023,
       pid: 10,
       name: "无底图",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/null.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/null.png",
       type: "grid",
       color: "#ffffff",
       alpha: 0.03,
@@ -86,7 +86,7 @@ export const mapOptions = {
       pid: 4030,
       name: "合肥规划图",
       type: "arcgis_cache",
-      url: "https://data.mars3d.cn/arcgis_cache/hfgh/_alllayers/{z}/{y}/{x}.png",
+      url: "https://server.mars3d.cn/mars3d-server/file/image/arcgis-cache/hfgh/_alllayers/{z}/{y}/{x}.png",
       minimumLevel: 1,
       maximumLevel: 17,
       minimumTerrainLevel: 1,
@@ -101,7 +101,7 @@ export const mapOptions = {
       pid: 3030,
       type: "geojson",
       name: "平台标绘",
-      url: "https://data.mars3d.cn/file/geojson/mars3d-draw.json",
+      url: "https://server.mars3d.cn/mars3d-server/file/vector/graphic/mars3d-draw.json",
       popup: "{type}{name}",
       show: false,
       flyTo: true
@@ -110,7 +110,7 @@ export const mapOptions = {
       pid: 3030,
       type: "geojson",
       name: "用地规划",
-      url: "https://data.mars3d.cn/file/geojson/guihua.json",
+      url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/guihua.json",
       symbol: {
         styleOptions: { opacity: 0.6, color: "#0000FF", width: 3, clampToGround: true },
         styleField: "类型",
@@ -149,7 +149,7 @@ export const mapOptions = {
       pid: 3030,
       type: "geojson",
       name: "建筑物面",
-      url: "https://data.mars3d.cn/file/geojson/buildings-demo.json",
+      url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/buildings-demo.json",
       symbol: { styleOptions: { color: "#0d3685", outlineColor: "#0d3685", opacity: 0.8 } },
       buildings: { cloumn: "{floors}", height: "{flo_height}" },
       popup: "all",
@@ -160,7 +160,7 @@ export const mapOptions = {
       pid: 3030,
       type: "geojson",
       name: "安徽各市",
-      url: "https://data.mars3d.cn/file/geojson/areas/340000_full.json",
+      url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/areas/340000_full.json",
       symbol: {
         type: "polygon",
         styleOptions: {
@@ -197,7 +197,7 @@ export const mapOptions = {
       pid: 3030,
       type: "geojson",
       name: "中国省界",
-      url: "https://data.mars3d.cn/file/geojson/areas/100000_full.json",
+      url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/areas/100000_full.json",
       symbol: {
         type: "polylineP",
         styleOptions: {
@@ -232,7 +232,7 @@ export const mapOptions = {
       url: "https://data.mars3d.cn/file/geojson/xizangyakou.json",
       symbol: {
         styleOptions: {
-          image: "https://data.mars3d.cn/img/marker/mark-red.png",
+          image: "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-red.png",
           scaleByDistance: true,
           scaleByDistance_far: 5000000,
           scaleByDistance_farValue: 0.5,
@@ -272,10 +272,10 @@ export const mapOptions = {
       pid: 3030,
       type: "geojson",
       name: "体育设施点",
-      url: "https://data.mars3d.cn/file/geojson/hfty-point.json",
+      url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/hfty-point.json",
       symbol: {
         styleOptions: {
-          image: "https://data.mars3d.cn/img/marker/mark-red.png",
+          image: "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-red.png",
           scale: 1,
           scaleByDistance: true,
           scaleByDistance_far: 20000,
@@ -339,7 +339,7 @@ export const mapOptions = {
       pid: 3060,
       type: "czml",
       name: "汽车",
-      url: "https://data.mars3d.cn/file/czml/car.czml",
+      url: "https://server.mars3d.cn/mars3d-server/file/vector/czml/car.czml",
       center: { lat: 40.894745, lng: 121.920252, alt: 904, heading: 64, pitch: -67 },
       radio: true,
       flyTo: true
@@ -349,7 +349,7 @@ export const mapOptions = {
       pid: 3060,
       type: "czml",
       name: "卫星轨道",
-      url: "https://data.mars3d.cn/file/czml/satellite-simple.czml",
+      url: "https://server.mars3d.cn/mars3d-server/file/vector/czml/satellite.czml",
       popup: "all",
       radio: true,
       flyTo: true
@@ -381,7 +381,7 @@ export const mapOptions = {
           type: "modelP",
           position: [117.219071, 31.828783, 39.87],
           style: {
-            url: "https://data.mars3d.cn/gltf/mars/fengche.gltf",
+            url: "https://server.mars3d.cn/mars3d-server/model/energy/windturbine.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
             scale: 50,
             heading: -93
           }
@@ -399,7 +399,7 @@ export const mapOptions = {
           type: "modelP",
           position: [117.217458, 31.815349, 35.03],
           style: {
-            url: "https://data.mars3d.cn/gltf/mars/jingche/jingche.gltf",
+            url: "https://server.mars3d.cn/mars3d-server/model/vehicle/policecar.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
             scale: 2,
             heading: -95,
             clampToGround: true
@@ -414,7 +414,7 @@ export const mapOptions = {
       pid: 2040,
       type: "3dtiles",
       name: "合肥市区",
-      url: "https://data.mars3d.cn/3dtiles/jzw-hefei/tileset.json",
+      url: "https://server.mars3d.cn/mars3d-server/tileset/jzw-hefei/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       maximumScreenSpaceError: 1,
       style: {
         color: {
@@ -434,7 +434,7 @@ export const mapOptions = {
       pid: 2040,
       type: "3dtiles",
       name: "合肥市区-带贴图",
-      url: "https://data.mars3d.cn/3dtiles/jzw-hefei-cz/tileset.json",
+      url: "https://server.mars3d.cn/mars3d-server/tileset/jzw-hefei-cz/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       maximumScreenSpaceError: 1,
       marsJzwStyle: true,
       highlight: { type: "click", color: "#FFFF00" },
@@ -450,7 +450,7 @@ export const mapOptions = {
       pid: 2040,
       type: "3dtiles",
       name: "上海市区",
-      url: "https://data.mars3d.cn/3dtiles/jzw-shanghai/tileset.json",
+      url: "https://server.mars3d.cn/mars3d-server/tileset/jzw-shanghai/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       maximumScreenSpaceError: 4,
       style: {
         color: {
@@ -479,7 +479,7 @@ export const mapOptions = {
       pid: 2050,
       type: "3dtiles",
       name: "高压线塔杆",
-      url: "https://data.mars3d.cn/3dtiles/pnts-ganta/tileset.json",
+      url: "https://server.mars3d.cn/mars3d-server/tileset/pnts-ganta/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       maximumScreenSpaceError: 1,
       position: { alt: 31 },
       style: {
@@ -504,7 +504,7 @@ export const mapOptions = {
       pid: 2060,
       type: "3dtiles",
       name: "大学教学楼",
-      url: "https://data.mars3d.cn/3dtiles/bim-daxue/tileset.json",
+      url: "https://server.mars3d.cn/mars3d-server/tileset/bim-daxue/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       position: { lng: 117.251229, lat: 31.844015, alt: 31.2 },
       highlight: { type: "click", color: "#FFFF00" },
       popup: "all",
@@ -528,7 +528,7 @@ export const mapOptions = {
       pid: 2060,
       type: "3dtiles",
       name: "桥梁",
-      url: "https://data.mars3d.cn/3dtiles/bim-qiaoliang/tileset.json",
+      url: "https://server.mars3d.cn/mars3d-server/tileset/bim-qiaoliang/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       position: { lng: 117.096906, lat: 31.851564, alt: 45 },
       rotation: { z: 17.5 },
       maximumScreenSpaceError: 16,
@@ -551,7 +551,7 @@ export const mapOptions = {
       pid: 2020,
       type: "3dtiles",
       name: "地下管网",
-      url: "https://data.mars3d.cn/3dtiles/max-piping/tileset.json",
+      url: "https://server.mars3d.cn/mars3d-server/tileset/max-piping/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       position: { lng: 117.215457, lat: 31.843363, alt: -3.6 },
       rotation: { z: 336.7 },
       maximumScreenSpaceError: 2,
@@ -565,7 +565,7 @@ export const mapOptions = {
       pid: 2020,
       type: "3dtiles",
       name: "石化工厂",
-      url: "https://data.mars3d.cn/3dtiles/max-shihua/tileset.json",
+      url: "https://server.mars3d.cn/mars3d-server/tileset/max-shihua/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       position: { lng: 117.077158, lat: 31.659116, alt: -2.0 },
       maximumScreenSpaceError: 1,
       highlight: { type: "click", color: "#00FF00" },
@@ -589,7 +589,7 @@ export const mapOptions = {
           type: "modelP",
           position: [121.479813, 29.791278, 16],
           style: {
-            url: "https://data.mars3d.cn/gltf/mars/zhamen.glb",
+            url: "https://server.mars3d.cn/mars3d-server/model/ship/sluicegate.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
             heading: 105
           }
         }
@@ -601,7 +601,7 @@ export const mapOptions = {
       pid: 202030,
       type: "3dtiles",
       name: "整体",
-      url: "https://data.mars3d.cn/3dtiles/max-fsdzm/tileset.json",
+      url: "https://server.mars3d.cn/mars3d-server/tileset/max-fsdzm/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       position: { alt: 15.2 },
       maximumScreenSpaceError: 1,
       center: { lat: 29.792675, lng: 121.480207, alt: 190.8, heading: 196.1, pitch: -49 }
@@ -611,7 +611,7 @@ export const mapOptions = {
       pid: 2030,
       type: "3dtiles",
       name: "大雁塔",
-      url: "https://data.mars3d.cn/3dtiles/qx-dyt/tileset.json",
+      url: "https://server.mars3d.cn/mars3d-server/tileset/qx-dyt/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       position: { alt: -27 },
       maximumScreenSpaceError: 1,
       center: { lat: 34.215516, lng: 108.960251, alt: 834, heading: 4, pitch: -48 },
@@ -632,7 +632,7 @@ export const mapOptions = {
         {
           type: "geojson",
           name: "校园-单体化",
-          url: "https://data.mars3d.cn/file/geojson/dth-xuexiao-fd.json",
+          url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/dth-xuexiao-fd.json",
           symbol: {
             type: "polygonP",
             styleOptions: {
@@ -656,7 +656,7 @@ export const mapOptions = {
           pid: 2030,
           type: "3dtiles",
           name: "校园",
-          url: "https://data.mars3d.cn/3dtiles/qx-xuexiao/tileset.json",
+          url: "https://server.mars3d.cn/mars3d-server/tileset/qx-xuexiao/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
           position: { alt: 279.0 },
           maximumScreenSpaceError: 1
         }
@@ -667,7 +667,7 @@ export const mapOptions = {
       pid: 2030,
       type: "3dtiles",
       name: "县城社区",
-      url: "https://data.mars3d.cn/3dtiles/qx-shequ/tileset.json",
+      url: "https://server.mars3d.cn/mars3d-server/tileset/qx-shequ/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       position: { alt: 148.2 },
       maximumScreenSpaceError: 2,
       dynamicScreenSpaceError: true,
@@ -681,7 +681,7 @@ export const mapOptions = {
       pid: 2030,
       name: "合肥天鹅湖",
       type: "3dtiles",
-      url: "https://data.mars3d.cn/3dtiles/qx-teh/tileset.json",
+      url: "https://server.mars3d.cn/mars3d-server/tileset/qx-teh/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       position: { lng: 117.218434, lat: 31.81807, alt: 163 },
       maximumScreenSpaceError: 16,
       maxMemory: 2048, // 最大缓存内存大小(MB)
@@ -696,7 +696,7 @@ export const mapOptions = {
       pid: 2030,
       type: "geojson",
       name: "文庙-单体化",
-      url: " //data.mars3d.cn/file/geojson/dth-wm.json",
+      url: " https://server.mars3d.cn/mars3d-server/file/vector/geojson/dth-wm.json",
       symbol: {
         type: "polygonP",
         styleOptions: {
@@ -721,7 +721,7 @@ export const mapOptions = {
       pid: 2030,
       type: "3dtiles",
       name: "文庙",
-      url: "https://data.mars3d.cn/3dtiles/qx-simiao/tileset.json",
+      url: "https://server.mars3d.cn/mars3d-server/tileset/qx-simiao/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       position: { alt: 38.8 },
       maximumScreenSpaceError: 2,
       dynamicScreenSpaceError: true,

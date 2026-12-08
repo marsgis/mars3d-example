@@ -28,7 +28,7 @@ export function onMounted(mapInstance) {
   // 加个模型，效果更NB
   const tiles3dLayer = new mars3d.layer.TilesetLayer({
     name: "县城社区",
-    url: "https://data.mars3d.cn/3dtiles/qx-shequ/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/qx-shequ/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     position: { alt: 148.2 },
     maximumScreenSpaceError: 1,
     cullWithChildrenBounds: false,

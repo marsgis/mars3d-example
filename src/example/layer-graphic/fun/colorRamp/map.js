@@ -32,7 +32,7 @@ export function onMounted(mapInstance) {
     colors: ["#0A0A80", "#0000CD", "#1F497D", "#4682B4", "#00FFFF", "#00FF7F", "#8FBC8F", "#FFFF00", "#FFA500", "#FF4500", "#FF0000", "#8B0000"]
   })
 
-  mars3d.Util.fetchJson({ url: "https://data.mars3d.cn/file/apidemo/flood-point.json" }).then(function (result) {
+  mars3d.Util.fetchJson({ url: "https://server.mars3d.cn/mars3d-server/file/vector/apidata/flood-point.json" }).then(function (result) {
     for (let i = 0; i < result.length; i++) {
       const item = result[i]
       const graphic = new mars3d.graphic.PointPrimitive({

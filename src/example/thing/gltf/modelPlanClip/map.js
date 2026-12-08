@@ -23,7 +23,7 @@ export function onMounted(mapInstance) {
   const graphic = new mars3d.graphic.ModelPrimitive({
     position: [117.150365, 31.841954, 50.26],
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/dikuai/d1.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/building/cityblockd1.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 1
     }
   })

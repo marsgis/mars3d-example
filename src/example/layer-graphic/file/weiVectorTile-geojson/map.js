@@ -19,7 +19,7 @@ export function onMounted(mapInstance) {
   turf.polygonToLineString = turf.polygonToLine
   turf.within = turf.pointsWithinPolygon
 
-  mars3d.Util.fetchJson({ url: "https://data.mars3d.cn/file/geojson/areas/340000_full.json" })
+  mars3d.Util.fetchJson({ url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/areas/340000_full.json" })
     .then(function (geojson) {
       showBJXLine(geojson.features[0])
     })
@@ -27,7 +27,7 @@ export function onMounted(mapInstance) {
       globalAlert("showBJXLine：Json文件加载失败！")
     })
 
-  mars3d.Util.fetchJson({ url: "https://data.mars3d.cn/file/geojson/areas/340000_full.json" })
+  mars3d.Util.fetchJson({ url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/areas/340000_full.json" })
     .then(function (geojson) {
       showGeoJsonVectorTile(geojson)
     })

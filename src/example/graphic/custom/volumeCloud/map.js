@@ -21,7 +21,7 @@ export function onMounted(mapInstance) {
   map.addLayer(graphicLayer)
 
   // 加一些演示数据
-  mars3d.Util.fetchJson({ url: "https://data.mars3d.cn/file/apidemo/volumeCloud.json" })
+  mars3d.Util.fetchJson({ url: "https://server.mars3d.cn/mars3d-server/file/vector/apidata/volumeCloud.json" })
     .then(function (data) {
       const nullValue = -1
       let min = Number.MAX_VALUE

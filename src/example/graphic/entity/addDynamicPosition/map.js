@@ -35,7 +35,7 @@ export function onMounted(mapInstance) {
     const graphic = new mars3d.graphic.ModelEntity({
       // viewFrom: new Cesium.Cartesian3(-500, -500, 200),
       style: {
-        url: "https://data.mars3d.cn/gltf/mars/qiche.gltf",
+        url: "https://server.mars3d.cn/mars3d-server/model/vehicle/car.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
         scale: 0.5,
         minimumPixelSize: 20,
 
@@ -75,7 +75,7 @@ export function onMounted(mapInstance) {
     const graphic = new mars3d.graphic.BillboardEntity({
       // viewFrom: new Cesium.Cartesian3(-500, -500, 200),
       style: {
-        image: "https://data.mars3d.cn/img/marker/mark-blue.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-blue.png",
         horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
         verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
         scaleByDistance: new Cesium.NearFarScalar(10000, 1.0, 500000, 0.1)
@@ -154,7 +154,7 @@ export async function startDrawGraphic() {
       speed: 460
     },
     style: {
-      image: "https://data.mars3d.cn/img/marker/point-yellow.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/point-yellow.png",
       scale: 1,
       horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
       verticalOrigin: Cesium.VerticalOrigin.BOTTOM

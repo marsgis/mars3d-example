@@ -65,7 +65,7 @@ function addDemoGraphic2(graphicLayer) {
     name: "警车",
     position: new mars3d.LngLatPoint(116.317108, 30.974377, 1528.3),
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/jingche/jingche.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/vehicle/policecar.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 10,
       heading: 100,
       pitch: -40
@@ -109,7 +109,7 @@ function addDemoGraphic2(graphicLayer) {
 
 async function addDemoTilesetLayer() {
   const tiles3dLayer = new mars3d.layer.TilesetLayer({
-    url: "https://data.mars3d.cn/3dtiles/max-fsdzm/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/max-fsdzm/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     position: { lng: 116.310854, lat: 30.999688, alt: 1288 }
   })
   map.addLayer(tiles3dLayer)

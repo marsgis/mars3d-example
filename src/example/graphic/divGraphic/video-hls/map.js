@@ -18,7 +18,7 @@ export function onMounted(mapInstance) {
   // 加载石化工厂模型
   const tiles3dLayer = new mars3d.layer.TilesetLayer({
     name: "石化工厂",
-    url: "http://data.mars3d.cn/3dtiles/max-shihua/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/max-shihua/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     position: { lng: 117.077158, lat: 31.659116, alt: -2.0 },
     maximumScreenSpaceError: 1,
     popup: "all"
@@ -69,7 +69,7 @@ function addRandomGraphicByCount(graphicLayer, position) {
     position,
     style: {
       html: ` <div class="mars3d-divCameraPoint-content">
-                  <img class="mars3d-divCameraPoint-img" src="https://data.mars3d.cn/img/marker/svg/camera.svg" >
+                  <img class="mars3d-divCameraPoint-img" src="https://server.mars3d.cn/mars3d-server/file/image/marker/svg/camera.svg" >
                 </div>
                 <div class="mars3d-divCameraPoint-line" ></div>
                 <div class="mars3d-divCameraPoint-point"></div>

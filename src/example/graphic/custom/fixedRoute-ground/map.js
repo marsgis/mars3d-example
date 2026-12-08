@@ -66,12 +66,12 @@ function addGraphicLayer() {
     },
     // model: {
     //   show: true,
-    //   url: "https://data.mars3d.cn/gltf/mars/qiche.gltf",
+    //   url: "https://server.mars3d.cn/mars3d-server/model/vehicle/car.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     //   scale: 0.2,
     //   minimumPixelSize: 50
     // },
     model: {
-      url: "https://data.mars3d.cn/gltf/mars/jingche/jingche.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/vehicle/policecar.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       heading: 90,
       mergeOrientation: true, // 用于设置模型不是标准的方向时的纠偏处理,在orientation基础的方式值上加上设置是heading值
       minimumPixelSize: 50,
@@ -211,7 +211,7 @@ function addParticleSystem(property) {
   const particleSystem = new mars3d.graphic.ParticleSystem({
     position: property,
     style: {
-      image: "https://data.mars3d.cn/img/particle/smoke.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/particle/smoke.png",
       particleSize: 12, // 粒子大小（单位：像素）
       emissionRate: 20.0, // 发射速率 （单位：次/秒）
       pitch: 40, // 俯仰角

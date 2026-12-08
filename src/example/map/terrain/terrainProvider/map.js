@@ -10,7 +10,7 @@ export const mapOptions = {
   terrain: false
   // 方式1：在创建地球前的传参中配置 terrain 参数[目前1个球只支持1个地形服务]
   // terrain: {
-  //   url: "http://data.mars3d.cn/terrain",
+  //   url: "https://server.mars3d.cn/mars3d-server/terrain/dem12/?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
   //   show: true
   // },
   // control: {
@@ -40,12 +40,12 @@ export function onMounted(mapInstance) {
 
   // 方式2：在创建地球后更新terrainProvider(用 mars3d.layer.createTerrainProvider工厂方法创建)[目前1个球只支持1个地形服务]
   map.terrainProvider = mars3d.LayerUtil.createTerrainProvider({
-    url: "http://data.mars3d.cn/terrain"
+    url: "https://server.mars3d.cn/mars3d-server/terrain/dem12/?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
   })
 
   // 方式3：图层的方式（一般用于图层管理中，多个地形的切换）
   // const terrainLayer = new mars3d.layer.TerrainLayer({
-  //   url: "http://data.mars3d.cn/terrain"
+  //   url: "https://server.mars3d.cn/mars3d-server/terrain/dem12/?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
   // })
   // map.addLayer(terrainLayer)
 
@@ -82,12 +82,12 @@ export function radioTerrain(type) {
       break
     case "xyz": // 标准xyz服务
       map.terrainProvider = mars3d.LayerUtil.createTerrainProvider({
-        url: "http://data.mars3d.cn/terrain"
+        url: "https://server.mars3d.cn/mars3d-server/terrain/dem12/?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
       })
       // map.setOptions({
       //   terrain: {
       //     type: "xyz",
-      //     url: "http://data.mars3d.cn/terrain"
+      //     url: "https://server.mars3d.cn/mars3d-server/terrain/dem12/?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
       //   }
       // })
       break
@@ -131,13 +131,13 @@ export function radioTerrain(type) {
       map.terrainProvider = mars3d.LayerUtil.createTerrainProvider({
         type: "gee",
         url: "http://www.earthenterprise.org/3d",
-        proxy: "//server.mars3d.cn/proxy/"
+        proxy: "https://server.mars3d.cn/mars3d-server/proxy/"
       })
       // map.setOptions({
       //   terrain: {
       //     type: "gee",
       //     url: "http://www.earthenterprise.org/3d",
-      //     proxy: "//server.mars3d.cn/proxy/"
+      //     proxy: "https://server.mars3d.cn/mars3d-server/proxy/"
       //   }
       // })
       break
@@ -172,7 +172,7 @@ function getTerrainProviderViewModelsArr() {
     new Cesium.ProviderViewModel({
       name: "无地形",
       tooltip: "WGS84标准球体",
-      iconUrl: "https://data.mars3d.cn/img/thumbnail/basemap/TerrainEllipsoid.png",
+      iconUrl: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/TerrainEllipsoid.png",
       creationFunction: function () {
         return mars3d.LayerUtil.getNoTerrainProvider()
       }
@@ -180,17 +180,17 @@ function getTerrainProviderViewModelsArr() {
     new Cesium.ProviderViewModel({
       name: "中国地形",
       tooltip: "由 Mars3D平台 提供的中国国内地形",
-      iconUrl: "https://data.mars3d.cn/img/thumbnail/basemap/TerrainSTK.png",
+      iconUrl: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/TerrainSTK.png",
       creationFunction: function () {
         return mars3d.LayerUtil.createTerrainProvider({
-          url: "http://data.mars3d.cn/terrain"
+          url: "https://server.mars3d.cn/mars3d-server/terrain/dem12/?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
         })
       }
     }),
     new Cesium.ProviderViewModel({
       name: "ArcGIS地形",
       tooltip: "由 Mars3D平台 提供的中国国内地形",
-      iconUrl: "https://data.mars3d.cn/img/thumbnail/basemap/TerrainSTK.png",
+      iconUrl: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/TerrainSTK.png",
       creationFunction: function () {
         return mars3d.LayerUtil.createTerrainProvider({
           type: "arcgis",
@@ -201,7 +201,7 @@ function getTerrainProviderViewModelsArr() {
     new Cesium.ProviderViewModel({
       name: "全球地形",
       tooltip: "由 Cesium官方 提供的高分辨率全球地形",
-      iconUrl: "https://data.mars3d.cn/img/thumbnail/basemap/TerrainSTK.png",
+      iconUrl: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/TerrainSTK.png",
       creationFunction: function () {
         return mars3d.LayerUtil.createTerrainProvider({
           type: "ion",

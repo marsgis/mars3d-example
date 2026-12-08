@@ -15,7 +15,7 @@ export const mapOptions = {
     {
       name: "合肥市",
       type: "geojson",
-      url: "https://data.mars3d.cn/file/geojson/areas/340100_full.json",
+      url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/areas/340100_full.json",
       symbol: {
         styleOptions: {
           fill: true,
@@ -49,14 +49,14 @@ export function onMounted(mapInstance) {
   // 设置编辑点样式
   // mars3d.DrawUtil.setEditPointStyle(mars3d.EditPointType.Control, {
   //   type: mars3d.GraphicType.billboardP, // 支持设置type指定编辑点类型
-  //   image: "https://data.mars3d.cn/img/marker/move.png",
+  //   image: "https://server.mars3d.cn/mars3d-server/file/image/marker/move.png",
   //   horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
   //   verticalOrigin: Cesium.VerticalOrigin.CENTER
   // })
 
   // mars3d.DrawUtil.setAllEditPointStyle({
   //   type: mars3d.GraphicType.billboardP, // 支持设置type指定编辑点类型
-  //   image: "https://data.mars3d.cn/img/marker/point.png",
+  //   image: "https://server.mars3d.cn/mars3d-server/file/image/marker/point.png",
   //   horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
   //   verticalOrigin: Cesium.VerticalOrigin.CENTER
   // })
@@ -216,7 +216,7 @@ export async function drawMarker() {
   const graphic = await graphicLayer.startDraw({
     type: isEntityGraphic ? "billboard" : "billboardP",
     style: {
-      image: "https://data.mars3d.cn/img/marker/mark-red.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-red.png",
       horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
       verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
       label: {
@@ -255,7 +255,7 @@ export async function startDrawModel() {
     type: isEntityGraphic ? "model" : "modelP",
     style: {
       scale: 10,
-      url: "https://data.mars3d.cn/gltf/mars/firedrill/xiaofangche.gltf"
+      url: "https://server.mars3d.cn/mars3d-server/model/vehicle/firetruck.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
     }
   })
 
@@ -522,7 +522,7 @@ export async function drawSatellite() {
     },
     model: {
       show: true,
-      url: "https://data.mars3d.cn/gltf/mars/weixin.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/satellite.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 1,
       minimumPixelSize: 90
     }
@@ -1001,7 +1001,7 @@ function loadDemoData() {
   //   return
   // }
 
-  mars3d.Util.fetchJson({ url: "https://data.mars3d.cn/file/geojson/mars3d-draw.json" }).then(function (json) {
+  mars3d.Util.fetchJson({ url: "https://server.mars3d.cn/mars3d-server/file/vector/graphic/mars3d-draw.json" }).then(function (json) {
     const graphics = graphicLayer.loadGeoJSON(json, { clear: true, flyTo: true, toPrimitive: true })
     console.log("加载演示数据", graphics)
   })

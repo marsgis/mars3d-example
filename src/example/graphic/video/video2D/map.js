@@ -20,13 +20,13 @@ export function onMounted(mapInstance) {
   map = mapInstance // 记录首次创建的map
 
   // 添加参考三维模型
-  const tiles3dLayer = new mars3d.layer.TilesetLayer({
-    name: "合肥国家大学科技园",
-    url: "https://data.mars3d.cn/3dtiles/qx-hfdxy/tileset.json",
-    position: { alt: 43.7 },
-    maximumScreenSpaceError: 1
-  })
-  map.addLayer(tiles3dLayer)
+  // const tiles3dLayer = new mars3d.layer.TilesetLayer({
+  //   name: "合肥国家大学科技园",
+  //   url: "https://data.mars3d.cn/3dtiles/qx-hfdxy/tileset.json",
+  //   position: { alt: 43.7 },
+  //   maximumScreenSpaceError: 1
+  // })
+  // map.addLayer(tiles3dLayer)
 
   // 创建矢量数据图层
   graphicLayer = new mars3d.layer.GraphicLayer()
@@ -70,8 +70,8 @@ function addDemoGraphic1() {
   const video2D = new mars3d.graphic.Video2D({
     position: [117.205459, 31.842988, 64.3],
     style: {
-      url: "https://data.mars3d.cn/file/video/duimian.mp4",
-      // maskImage: "https://data.mars3d.cn/img/textures/video-mask.png", // 羽化视频四周，融合更美观
+      url: "https://server.mars3d.cn/mars3d-server/file/video/lukou.mp4",
+      // maskImage: "https://server.mars3d.cn/mars3d-server/file/image/textures/video-mask.png", // 羽化视频四周，融合更美观
       angle: 46.3,
       angle2: 15.5,
       heading: 88.5,
@@ -88,7 +88,7 @@ function addDemoGraphic1() {
 
   // setTimeout(() => {
   //   video2D.setStyle({
-  //     url: "https://data.mars3d.cn/file/video/lukou.mp4"
+  //     url: "https://server.mars3d.cn/mars3d-server/file/video/lukou.mp4"
   //   })
   // }, 10000)
 }
@@ -106,8 +106,8 @@ function addDemoGraphic3() {
       ]
     },
     style: {
-      url: "https://data.mars3d.cn/file/video/menqian.mp4",
-      // maskImage: "https://data.mars3d.cn/img/textures/video-mask.png", // 羽化视频四周，融合更美观
+      url: "https://server.mars3d.cn/mars3d-server/file/video/lukou.mp4",
+      // maskImage: "https://server.mars3d.cn/mars3d-server/file/image/textures/video-mask.png", // 羽化视频四周，融合更美观
       angle: 20,
       angle2: 10,
       heading: 88.5,
@@ -147,7 +147,7 @@ export function addRandomGraphicByCount(count) {
     const graphic = new mars3d.graphic.Video2D({
       position,
       style: {
-        url: "https://data.mars3d.cn/file/video/duimian.mp4",
+        url: "https://server.mars3d.cn/mars3d-server/file/video/lukou.mp4",
         angle: 46.3,
         angle2: 15.5,
         heading: 88.5,
@@ -170,7 +170,7 @@ export async function startDrawGraphic() {
   const graphic = await graphicLayer.startDraw({
     type: "video2D",
     style: {
-      url: "https://data.mars3d.cn/file/video/lukou.mp4",
+      url: "https://server.mars3d.cn/mars3d-server/file/video/lukou.mp4",
       angle: 46.3,
       angle2: 15.5,
       heading: 178.5,
@@ -197,7 +197,7 @@ export async function startDrawGraphic2() {
     position: cameraPosition,
     targetPosition,
     style: {
-      url: "https://data.mars3d.cn/file/video/lukou.mp4",
+      url: "https://server.mars3d.cn/mars3d-server/file/video/lukou.mp4",
       angle: 46.3,
       angle2: 15.5,
       heading: 88.5,

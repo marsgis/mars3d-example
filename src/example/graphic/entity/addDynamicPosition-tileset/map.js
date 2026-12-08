@@ -20,7 +20,7 @@ export function onMounted(mapInstance) {
 
   const tiles3dLayer = new mars3d.layer.TilesetLayer({
     name: "文庙",
-    url: "https://data.mars3d.cn/3dtiles/qx-simiao/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/qx-simiao/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     position: { alt: 138.8 },
     maximumScreenSpaceError: 1,
     enableCollision: true // 贴模型时该属性需要开启
@@ -43,7 +43,7 @@ export function onMounted(mapInstance) {
   for (let i = 0; i < 20; i++) {
     const graphic = new mars3d.graphic.ModelEntity({
       style: {
-        url: "https://data.mars3d.cn/gltf/mars/qiche.gltf",
+        url: "https://server.mars3d.cn/mars3d-server/model/vehicle/car.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
         scale: 0.1,
         minimumPixelSize: 10,
         // clampToGround: true, // 支持贴模型+地形
@@ -121,7 +121,7 @@ export async function startDrawGraphic() {
       speed: 460
     },
     style: {
-      image: "https://data.mars3d.cn/img/marker/point-yellow.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/point-yellow.png",
       scale: 1,
       horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
       verticalOrigin: Cesium.VerticalOrigin.BOTTOM

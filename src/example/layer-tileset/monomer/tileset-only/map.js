@@ -18,7 +18,7 @@ export function onMounted(mapInstance) {
   const tiles3dLayer = new mars3d.layer.TilesetLayer({
     type: "3dtiles",
     name: "石化工厂",
-    url: "https://data.mars3d.cn/3dtiles/max-shihua/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/max-shihua/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     position: { lng: 117.077158, lat: 31.659116, alt: -2.0 },
     maximumScreenSpaceError: 1,
     highlight: { type: "click", color: "#00ffff" },

@@ -28,9 +28,9 @@ export const mapOptions = {
   layers: [
     {
       name: "夜晚图片",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/my_night.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/my_night.png",
       type: "image",
-      url: "https://data.mars3d.cn/img/map/world/night2.jpg",
+      url: "https://server.mars3d.cn/mars3d-server/file/image/map/world/night2.jpg",
       dayAlpha: 0.0,
       nightAlpha: 1.0,
       brightness: 3.5,
@@ -61,7 +61,7 @@ export function onMounted(mapInstance) {
 
   creatreDmzList()
 
-  mars3d.Util.fetchJson({ url: "https://data.mars3d.cn/file/apidemo/tle-china.json" })
+  mars3d.Util.fetchJson({ url: "https://server.mars3d.cn/mars3d-server/file/vector/apidata/tle-china.json" })
     .then(function (data) {
       createSatelliteList(data.data)
     })
@@ -87,7 +87,7 @@ function createSatelliteList(arr) {
 
     // 属性处理
     item.model = {
-      url: "https://data.mars3d.cn/gltf/mars/weixin.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/satellite.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 1,
       minimumPixelSize: 50,
       ...(item.model || {}),
@@ -216,7 +216,7 @@ function processInArea(weixin) {
             // 动画线材质
             materialType: mars3d.MaterialType.LineFlow,
             materialOptions: {
-              url: "https://data.mars3d.cn/img/textures/arrow-h.png",
+              url: "https://server.mars3d.cn/mars3d-server/file/image/textures/arrow-h.png",
               color: Cesium.Color.AQUA,
               repeat: new Cesium.Cartesian2(15, 1),
               speed: 60 // 时长，控制速度
@@ -270,7 +270,7 @@ function creatreDmzList() {
       name: "地面站模型",
       position: item.point,
       style: {
-        url: "https://data.mars3d.cn/gltf/mars/leida.glb",
+        url: "https://server.mars3d.cn/mars3d-server/model/aircraft/satelliteradarstation.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
         heading: 270,
         scale: 30,
         minimumPixelSize: 40

@@ -54,9 +54,9 @@ function addDemoGraphic1(graphicLayer) {
     ],
     grids: 4,
     style: {
-      url: "https://data.mars3d.cn/file/video/lukou.mp4",
+      url: "https://server.mars3d.cn/mars3d-server/file/video/lukou.mp4",
       opacity: 0.9,
-      maskImage: "https://data.mars3d.cn/img/textures/video-mask.png", // 羽化视频四周，融合更美观
+      maskImage: "https://server.mars3d.cn/mars3d-server/file/image/textures/video-mask.png", // 羽化视频四周，融合更美观
       distanceDisplayCondition_far: 5000
     }
   })
@@ -84,7 +84,7 @@ export function addRandomGraphicByCount(count) {
     const graphic = new mars3d.graphic.VideoPrimitive({
       positions: [pt1, pt2, pt3, pt4],
       style: {
-        url: "https://data.mars3d.cn/file/video/lukou.mp4"
+        url: "https://server.mars3d.cn/mars3d-server/file/video/lukou.mp4"
       },
       attr: { index }
     })
@@ -137,7 +137,7 @@ export async function startDrawGraphic() {
   videoPolygon = await graphicLayer.startDraw({
     type: "videoP",
     style: {
-      url: "https://data.mars3d.cn/file/video/lukou.mp4",
+      url: "https://server.mars3d.cn/mars3d-server/file/video/lukou.mp4",
       opacity: 0.8
     }
   })
@@ -153,7 +153,7 @@ export async function startDrawGraphic2() {
   const graphic = new mars3d.graphic.VideoPrimitive({
     positions: positions,
     style: {
-      url: "https://data.mars3d.cn/file/video/lukou.mp4"
+      url: "https://server.mars3d.cn/mars3d-server/file/video/lukou.mp4"
     }
   })
   graphicLayer.addGraphic(graphic)

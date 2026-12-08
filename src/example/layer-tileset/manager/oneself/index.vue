@@ -32,7 +32,7 @@ onMounted(() => {
   if (modelUrl) {
     url.value = modelUrl
   } else {
-    url.value = "https://data.mars3d.cn/3dtiles/qx-simiao/tileset.json"
+    url.value = "https://server.mars3d.cn/mars3d-server/tileset/qx-simiao/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
   }
   setTimeout(() => {
     mapWork.showModel(url.value)

@@ -16,7 +16,7 @@ export function onMounted(mapInstance) {
   // 加载石化工厂模型
   const tiles3dLayer = new mars3d.layer.TilesetLayer({
     name: "石化工厂",
-    url: "http://data.mars3d.cn/3dtiles/max-shihua/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/max-shihua/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     position: { lng: 117.077158, lat: 31.659116, alt: -2.0 },
     maximumScreenSpaceError: 1,
     popup: "all"
@@ -83,7 +83,7 @@ export function onUnmounted() {
 //     position,
 //     style: {
 //       html: ` <div class="mars3d-divCameraPoint-content">
-//                       <img class="mars3d-divCameraPoint-img" src="https://data.mars3d.cn/img/marker/svg/camera.svg" >
+//                       <img class="mars3d-divCameraPoint-img" src="https://server.mars3d.cn/mars3d-server/file/image/marker/svg/camera.svg" >
 //                     </div>
 //                     <div class="mars3d-divCameraPoint-line" ></div>
 //                     <div class="mars3d-divCameraPoint-point"></div>
@@ -92,7 +92,7 @@ export function onUnmounted() {
 //       distanceDisplayCondition: new Cesium.DistanceDisplayCondition(0, 100000)
 //     },
 //     popup: `<video preload="auto" controls autoplay muted width="500">
-//       <source src="http://data.mars3d.cn/file/video/lukou.mp4" type="video/mp4">
+//       <source src="https://server.mars3d.cn/mars3d-server/file/video/lukou.mp4" type="video/mp4">
 //     </video>`,
 //     popupOptions: {
 //       useGraphicPostion: true,
@@ -115,7 +115,7 @@ function addRandomGraphicByCount(graphicLayer, position) {
     position,
     style: {
       html: ` <div class="mars3d-divCameraPoint-content">
-                      <img class="mars3d-divCameraPoint-img" src="https://data.mars3d.cn/img/marker/svg/camera.svg" >
+                      <img class="mars3d-divCameraPoint-img" src="https://server.mars3d.cn/mars3d-server/file/image/marker/svg/camera.svg" >
                     </div>
                     <div class="mars3d-divCameraPoint-line" ></div>
                     <div class="mars3d-divCameraPoint-point"></div>

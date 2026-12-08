@@ -34,7 +34,7 @@ export function onMounted(mapInstance) {
   bindLayerPopup() // 在图层上绑定popup,对所有加到这个图层的矢量数据都生效
   bindLayerContextMenu() // 在图层绑定右键菜单,对所有加到这个图层的矢量数据都生效
 
-  mars3d.Util.fetchJson({ url: "https://data.mars3d.cn/file/apidemo/ais.json" }).then(function (json) {
+  mars3d.Util.fetchJson({ url: "https://server.mars3d.cn/mars3d-server/file/vector/apidata/ais.json" }).then(function (json) {
     const arr = []
     for (let i = 0; i < json.points.length; i++) {
       const item = json.points[i]
@@ -72,7 +72,7 @@ export function addDemoGraphics(points) {
         distanceDisplayCondition_near: 100000
       },
       // model: {
-      //   url: "https://data.mars3d.cn/gltf/mars/ship/ship09.glb",
+      //   url: "https://server.mars3d.cn/mars3d-server/model/ship/ship12.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       //   minimumPixelSize: 40,
       //   distanceDisplayCondition: true,
       //   distanceDisplayCondition_far: 100000

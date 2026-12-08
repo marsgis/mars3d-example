@@ -44,7 +44,7 @@ export const mapOptions = {
       symbol: {
         type: "billboardP",
         styleOptions: {
-          image: "https://data.mars3d.cn/img/marker/mark-red.png",
+          image: "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-red.png",
           verticalOrigin: Cesium.VerticalOrigin.BOTTOM,
           scaleByDistance: true,
           scaleByDistance_far: 20000,
@@ -95,8 +95,8 @@ function addWmsLayer() {
   const tileLayer = new mars3d.layer.WmsLayer({
     name: "建筑物面WMS",
     type: "wms",
-    url: "//server.mars3d.cn/geoserver/mars/wms",
-    layers: "mars:hfjzw",
+    url: "https://server.mars3d.cn/mars3d-server/wms/hefei/jianzhuwu?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
+    layers: "jianzhuwu",
     crs: "EPSG:4326",
     parameters: {
       transparent: "true",
@@ -104,15 +104,15 @@ function addWmsLayer() {
     },
     maximumLevel: changeLevel - 1,
     maximumTerrainLevel: changeLevel - 1,
-    popup: "名称：{NAME}<br />层数：{floor}",
+    popup: "编号：{gml_id}<br />高度：{height}",
     show: true
   })
   map.addLayer(tileLayer)
 
   const wfsLayer = new mars3d.layer.WfsLayer({
     name: "建筑物面WFS",
-    url: "//server.mars3d.cn/geoserver/mars/wfs",
-    layer: "mars:hfjzw",
+    url: "https://server.mars3d.cn/mars3d-server/wfs/hefei/jianzhuwu?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
+    layer: "jianzhuwu",
     parameters: {
       // 支持所有wfs的参数
       maxFeatures: 210
@@ -128,10 +128,10 @@ function addWmsLayer() {
       }
     },
     buildings: {
-      cloumn: "{floor}"
+      height: "{height}"
     },
     debuggerTileInfo: false,
-    popup: "名称：{NAME}<br />层数：{floor}",
+    popup: "编号：{gml_id}<br />高度：{height}",
     show: true
   })
   map.addLayer(wfsLayer)

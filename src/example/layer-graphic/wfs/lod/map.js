@@ -52,7 +52,7 @@ function initLodGraphicLayer() {
       const graphic = new mars3d.graphic.ModelPrimitive({
         position: [attr.x, attr.y, height],
         style: {
-          url: "https://data.mars3d.cn/gltf/mars/leida.glb",
+          url: "https://server.mars3d.cn/mars3d-server/model/aircraft/satelliteradarstation.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
           scale: 1,
           minimumPixelSize: 40
         }
@@ -140,7 +140,7 @@ function initLodGraphicLayer2() {
     collision: { includeType: "label" }, // 文字避让 关键配置
     symbol: {
       styleOptions: {
-        image: "https://data.mars3d.cn/img/marker/square.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/marker/square.png",
         scaleByDistance: true,
         scaleByDistance_far: 20000,
         scaleByDistance_farValue: 0.3,

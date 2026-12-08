@@ -13,14 +13,14 @@ export const mapOptions = {
   },
   // 离线12.5米地形的配置
   terrain: {
-    url: "https://data.mars3d.cn/terrain",
+    url: "https://server.mars3d.cn/mars3d-server/terrain/dem12/?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     show: true
   },
   // 离线0-16级谷歌地图的配置
   basemaps: [
     {
       name: "影像地图-全国16",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/google_img.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/google_img.png",
       type: "xyz",
       url: "//localhost/mars3d-data/tile/img/{z}/{x}/{y}.jpg",
       chinaCRS: "GCJ02",
@@ -29,7 +29,7 @@ export const mapOptions = {
     {
       name: "影像地图-全国16分注记",
       type: "group",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/google_img.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/google_img.png",
       layers: [
         {
           name: "底图",
@@ -48,7 +48,7 @@ export const mapOptions = {
     },
     {
       name: "影像地图-全球13",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/google_img.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/google_img.png",
       type: "xyz",
       url: "//localhost/img-world/{z}/{x}/{y}.jpg",
       chinaCRS: "GCJ02",
@@ -57,14 +57,14 @@ export const mapOptions = {
     },
     {
       name: "电子地图",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/google_vec.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/google_vec.png",
       type: "xyz",
       url: "//localhost/mars3d-data/tile/vec/{z}/{x}/{y}.jpg",
       chinaCRS: "GCJ02"
     },
     {
       name: "蓝色底图",
-      icon: "https://data.mars3d.cn/img/thumbnail/basemap/my_blue.png",
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/thumbnail/basemap/my_blue.png",
       type: "xyz",
       url: "//localhost/mars3d-data/tile/vec/{z}/{x}/{y}.jpg",
       chinaCRS: "GCJ02",

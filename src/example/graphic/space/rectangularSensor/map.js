@@ -70,7 +70,7 @@ export function addDemoGraphic1() {
     name: "地面站模型",
     position: [117.218875, 31.817812, 138],
     style: {
-      url: "https://data.mars3d.cn/gltf/mars/leida.glb",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/satelliteradarstation.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 50,
       heading: 30,
       pitch: 0,

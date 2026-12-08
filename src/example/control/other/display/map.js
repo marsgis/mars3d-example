@@ -6,13 +6,13 @@ export let map // mars3d.Map三维地图对象
 export const mapOptions = {
   control: {
     homeButton: {
-      icon: "https://data.mars3d.cn/img/control/homeButton.svg"
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/control/homeButton.svg"
     },
     fullscreenButton: {
-      icon: "https://data.mars3d.cn/img/control/fullscreenButton.svg"
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/control/fullscreenButton.svg"
     },
     navigationHelpButton: {
-      icon: "https://data.mars3d.cn/img/control/navigationHelpButton.svg"
+      icon: "https://server.mars3d.cn/mars3d-server/file/image/control/navigationHelpButton.svg"
     },
     sceneModePicker: true,
     infoBox: false,

@@ -19,7 +19,7 @@ export function onMounted(mapInstance) {
   map.addLayer(graphicLayer)
 
   tilesetLayer = new mars3d.layer.TilesetLayer({
-    url: "https://data.mars3d.cn/3dtiles/max-daqiao/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/bim-qiaoliang/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     position: { lat: 31.7843, lng: 117.196414, alt: -99 },
     rotation: { z: -4 },
     popup: "all"

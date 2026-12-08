@@ -90,7 +90,7 @@ function addDemoGraphic1() {
       radius: 300
     },
     model: {
-      url: "https://data.mars3d.cn/gltf/mars/man/walk.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/people/pedestrian.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 5,
       minimumPixelSize: 50,
       clampToGround: true
@@ -170,7 +170,7 @@ export async function startDrawGraphic() {
       radius: 300
     },
     model: {
-      url: "https://data.mars3d.cn/gltf/mars/man/walk.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/people/pedestrian.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 5,
       minimumPixelSize: 50,
       clampToGround: true

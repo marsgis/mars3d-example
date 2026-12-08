@@ -54,7 +54,7 @@ function map_onClockTick() {
 export function getGeojsonStart() {
   startRotate()
   // 获取演示数据并加载
-  mars3d.Util.fetchJson({ url: "https://data.mars3d.cn/file/geojson/areas/100000_full.json" })
+  mars3d.Util.fetchJson({ url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/areas/100000_full.json" })
     .then(function (json) {
       addDemoGraphics(json)
     })
@@ -79,7 +79,7 @@ function addDemoGraphics(geojson) {
 
   const arr = mars3d.Util.geoJsonToGraphics(geojson) // 解析geojson
   const lineMaterial = mars3d.MaterialUtil.createMaterial(mars3d.MaterialType.LineFlow, {
-    image: "https://data.mars3d.cn/img/textures/line-color-yellow.png",
+    image: "https://server.mars3d.cn/mars3d-server/file/image/textures/line-color-yellow.png",
     color: new Cesium.Color(255 / 255, 201 / 255, 38 / 255, 0.5),
     speed: 9
   })

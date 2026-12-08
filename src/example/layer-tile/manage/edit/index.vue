@@ -26,7 +26,7 @@ const options = reactive<GuiItem[]>([
     type: "input",
     field: "url",
     label: "图层URL",
-    value: "https://data.mars3d.cn/tile/dizhiChina/{z}/{x}/{y}.png",
+    value: "https://server.mars3d.cn/mars3d-server/xyz/china/dizhi/{z}/{x}/{y}?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     change(data) {
       onCheckedoutUrl(data)
       dataUpdate()

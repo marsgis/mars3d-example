@@ -80,7 +80,7 @@ function addDemoGraphics() {
       pixelOffset: new Cesium.Cartesian2(10, -25) // 偏移量
     },
     model: {
-      url: "https://data.mars3d.cn/gltf/mars/zhanji.glb",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/fighter.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 0.1,
       minimumPixelSize: 90
     }

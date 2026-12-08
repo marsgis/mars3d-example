@@ -25,7 +25,7 @@ export function onMounted(mapInstance) {
   const tilesetLayer = new mars3d.layer.TilesetLayer({
     type: "3dtiles",
     name: "校园",
-    url: "https://data.mars3d.cn/3dtiles/qx-xuexiao/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/qx-xuexiao/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     position: { alt: 279.0 },
     maximumScreenSpaceError: 1
   })
@@ -78,7 +78,7 @@ export function onMounted(mapInstance) {
   graphicLayer.on(mars3d.EventType.removeGraphic, removeFun)
 
   // 加载数据
-  const configUrl = "https://data.mars3d.cn/file/geojson/dth-xuexiao-fd.json"
+  const configUrl = "https://server.mars3d.cn/mars3d-server/file/vector/geojson/dth-xuexiao-fd.json"
   mars3d.Util.fetchJson({ url: configUrl })
     .then(function (result) {
       graphicLayer.loadGeoJSON(result)

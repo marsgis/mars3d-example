@@ -128,7 +128,7 @@ let stopAutoHeight = () => {}
 onMounted(() => {
   // 访问后端接口，取台风列表数据
   // url: "http://typhoon.nmc.cn/weatherservice/typhoon/jsons/list_default", //在线实时接口
-  const url = "https://data.mars3d.cn/file/apidemo/typhoon/list_2020.json"
+  const url = "https://server.mars3d.cn/mars3d-server/file/vector/apidata/typhoon/list_2020.json"
   fetchJson({ url }).then(function (data: any) {
     typhoonList.value = data.typhoonList.map((item: any) => ({
       id: item[0],
@@ -192,7 +192,7 @@ function selectOneTyphoon(item: typhoon) {
 // 访问后端接口，取单个台风轨迹数据
 function getPath(id) {
   // url: "http://typhoon.nmc.cn/weatherservice/typhoon/jsons/view_" + id, //在线实时接口
-  const url = "http://data.mars3d.cn/file/apidemo/typhoon/view_" + id + ".json"
+  const url = "https://server.mars3d.cn/mars3d-server/file/vector/apidata/typhoon/view_" + id + ".json"
   return fetchJson({ url }).then(function (data: any) {
     const newData = conversionPathData(data.typhoon) // 在Typhoon.js中
     return newData

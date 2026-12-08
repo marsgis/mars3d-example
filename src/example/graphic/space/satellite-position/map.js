@@ -176,7 +176,7 @@ function addSatellite() {
       interpolationAlgorithm: Cesium.LagrangePolynomialApproximation
     },
     model: {
-      url: "https://data.mars3d.cn/gltf/mars/weixin.gltf",
+      url: "https://server.mars3d.cn/mars3d-server/model/aircraft/satellite.glb?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       scale: 1,
       minimumPixelSize: 90
     },

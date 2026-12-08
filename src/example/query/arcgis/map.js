@@ -51,7 +51,7 @@ export function query(keyWords) {
 
 function showGeoJsonLayer() {
   queryMapserver = new mars3d.query.QueryArcServer({
-    url: "//server.mars3d.cn/arcgis/rest/services/mars/hfghss/MapServer/2",
+    url: "https://server.mars3d.cn/mars3d-server/arcgis/hefei/xiangmu/MapServer/0?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     popup: "all",
     pageSize: 6
   })
@@ -60,7 +60,7 @@ function showGeoJsonLayer() {
   geoJsonLayer = new mars3d.layer.GeoJsonLayer({
     symbol: {
       styleOptions: {
-        image: "https://data.mars3d.cn/img/marker/mark-blue.png",
+        image: "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-blue.png",
         scale: 1,
         scaleByDistance: true,
         scaleByDistance_far: 20000,
@@ -68,7 +68,7 @@ function showGeoJsonLayer() {
         scaleByDistance_near: 1000,
         scaleByDistance_nearValue: 1,
         clampToGround: true,
-        highlight: { type: "click", image: "https://data.mars3d.cn/img/marker/mark-red.png" },
+        highlight: { type: "click", image: "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-red.png" },
         label: {
           text: "{项目名称}",
           font_size: 25,

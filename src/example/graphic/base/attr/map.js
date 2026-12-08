@@ -41,7 +41,7 @@ function addDemoGraphic1() {
     name: "静态属性",
     position: [117.134078, 31.837297, 38.2],
     style: {
-      image: "https://data.mars3d.cn/img/marker/point-red.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/point-red.png",
       horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
       verticalOrigin: Cesium.VerticalOrigin.BOTTOM
     },
@@ -76,7 +76,7 @@ function addDemoGraphic2() {
     name: "ajax动态属性",
     position: [117.150802, 31.842468, 46],
     style: {
-      image: "https://data.mars3d.cn/img/marker/lace-red.png",
+      image: "https://server.mars3d.cn/mars3d-server/file/image/marker/lace-red.png",
       horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
       verticalOrigin: Cesium.VerticalOrigin.BOTTOM
     },
