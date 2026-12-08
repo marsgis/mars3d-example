@@ -1,5 +1,7 @@
 import * as mars3d from "mars3d"
 
+const JINGDIAN_URL = "https://server.mars3d.cn/mars3d-server/graphic/china/jingdian/data.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
+
 export let map // mars3d.Map三维地图对象
 
 // 需要覆盖config.json中地图属性参数（当前示例框架中自动处理合并）
@@ -10,16 +12,29 @@ export const mapOptions = {
 }
 
 // 初始化地图业务，生命周期钩子函数（必须）,框架在地图初始化完成后自动调用该函数
-export function onMounted(mapInstance) {
+export async function onMounted(mapInstance) {
   map = mapInstance // 记录map
+
+  const res = await mars3d.Util.fetchJson({ url: JINGDIAN_URL })
+  const geojson = {
+    type: "FeatureCollection",
+    features: res.data.map((item) => ({
+      type: "Feature",
+      geometry: { type: "Point", coordinates: item.position },
+      properties: {
+        ...item.attr,
+        text: item.attr["景区名称"],
+        province: item.attr["省级"],
+        city: "",
+        district: "",
+        address: item.attr["地址"]
+      }
+    }))
+  }
 
   // 创建矢量数据图层（业务数据图层）
   const busineDataLayer = new mars3d.layer.BusineDataLayer({
-    url: "https://data.mars3d.cn/file/apidemo/mudi-all.json",
-    dataColumn: "data", // 数据接口中对应列表所在的取值字段名
-    lngColumn: "lng",
-    latColumn: "lat",
-    altColumn: "z",
+    data: geojson,
     symbol: {
       type: "billboardP", // 对应是 mars3d.graphic.BillboardPrimitive
       styleOptions: {

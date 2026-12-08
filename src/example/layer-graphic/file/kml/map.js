@@ -140,7 +140,7 @@ export function showSafetyNotice() {
 
   graphicLayer = new mars3d.layer.KmlLayer({
     name: "海上安全警告",
-    url: "https://data.mars3d.cn/file/kml/NAVWARN.kmz",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/kml/bslx.kmz",
     popup: "{description}",
     center: { lat: 3.851186, lng: 110.508244, alt: 3510625, heading: 7, pitch: -74 },
     flyTo: true

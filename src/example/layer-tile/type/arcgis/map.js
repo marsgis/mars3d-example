@@ -152,10 +152,10 @@ export function addTileLayer() {
     url: "https://server.mars3d.cn/mars3d-server/arcgis/hefei/guihua/MapServer?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     // layerDefs: `{ 0: "用地编号 = 'R2'" }`,
 
-    // url: '//server.mars3d.cn/arcgis/rest/services/crs/ssjzw4326/MapServer',
-    // url: '//server.mars3d.cn/arcgis/rest/services/crs/ssjzw4490/MapServer', //大地2000地理坐标系
-    // url: '//server.mars3d.cn/arcgis/rest/services/crs/ssjzw4548/MapServer', //大地2000高斯投影坐标系
-    // url: '//server.mars3d.cn/arcgis/rest/services/crs/ssjzw2000/MapServer',  //大地2000高斯投影坐标系
+    // url: 'https://server.mars3d.cn/mars3d-server/arcgis/china/dizhi/MapServer?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd',
+    // url: 'https://server.mars3d.cn/mars3d-server/arcgis/china/dizhi/MapServer?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd', //大地2000地理坐标系
+    // url: 'https://server.mars3d.cn/mars3d-server/arcgis/china/dizhi/MapServer?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd', //大地2000高斯投影坐标系
+    // url: 'https://server.mars3d.cn/mars3d-server/arcgis/china/dizhi/MapServer?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd',  //大地2000高斯投影坐标系
     // usePreCachedTilesIfAvailable: false, //大地2000高斯投影坐标系时，如果是瓦片，请打开此参数
     highlight: {
       clampToGround: true,

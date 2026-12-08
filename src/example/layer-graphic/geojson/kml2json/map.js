@@ -112,7 +112,7 @@ export function showSafetyNotice() {
 
   graphicLayer = new Kml2JsonLayer({
     name: "海上安全警告",
-    url: "https://data.mars3d.cn/file/kml/NAVWARN.kmz",
+    url: "https://server.mars3d.cn/mars3d-server/file/vector/kml/bslx.kmz",
     symbol: function (attr, style, featue) {
       const geoType = featue.geometry?.type
       if (geoType === "Point") {

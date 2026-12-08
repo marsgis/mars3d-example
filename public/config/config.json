@@ -388,8 +388,8 @@
       "pid": 4020,
       "name": "教育设施点",
       "type": "wms",
-      "url": "//server.mars3d.cn/geoserver/mars/wms",
-      "layers": "mars:hfjy",
+      "url": "https://server.mars3d.cn/mars3d-server/wms/hefei/xiangmu?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
+      "layers": "xiangmu",
       "crs": "EPSG:4326",
       "parameters": {
         "transparent": "true",
@@ -404,8 +404,8 @@
       "pid": 4020,
       "name": "道路线",
       "type": "wms",
-      "url": "//server.mars3d.cn/geoserver/mars/wms",
-      "layers": "mars:hfdl",
+      "url": "https://server.mars3d.cn/mars3d-server/wms/hefei/guidao?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
+      "layers": "guidao",
       "crs": "EPSG:4326",
       "parameters": {
         "transparent": "true",
@@ -511,8 +511,8 @@
       "pid": 4010,
       "type": "arcgis",
       "name": "主要道路",
-      "url": "//server.mars3d.cn/arcgis/rest/services/mars/hefei/MapServer",
-      "layers": "24",
+      "url": "https://server.mars3d.cn/mars3d-server/arcgis/hefei/guidao/MapServer?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
+      "layers": "0",
       "highlight": {
         "type": "polyline",
         "color": "#2deaf7",
@@ -981,8 +981,8 @@
       "pid": 3070,
       "name": "教育设施点",
       "type": "wfs",
-      "url": "//server.mars3d.cn/geoserver/mars/ows",
-      "layer": "mars:hfjy",
+      "url": "https://server.mars3d.cn/mars3d-server/wfs/hefei/xiangmu?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
+      "layer": "xiangmu",
       "parameters": {
         "maxFeatures": 500
       },
@@ -1029,7 +1029,7 @@
       "pid": 3010,
       "type": "arcgis_wfs",
       "name": "兴趣点",
-      "url": "//server.mars3d.cn/arcgis/rest/services/mars/hefei/MapServer/1",
+      "url": "https://server.mars3d.cn/mars3d-server/arcgis/hefei/xiangmu/MapServer/0?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       "where": " 1=1 ",
       "minimumLevel": 15,
       "center": {
@@ -1081,7 +1081,7 @@
       "pid": 3010,
       "type": "arcgis_wfs",
       "name": "道路",
-      "url": "//server.mars3d.cn/arcgis/rest/services/mars/hefei/MapServer/28",
+      "url": "https://server.mars3d.cn/mars3d-server/arcgis/hefei/guidao/MapServer/0?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       "minimumLevel": 14,
       "symbol": {
         "type": "polylineP",

@@ -78,9 +78,7 @@ const value1 = ref<string>("车辆")
 const dataList = ref<any[]>([])
 
 mapWork.eventTarget.on("loadModelList", function (event: any) {
-  let jsonData = event.data
-  // 替换路径JSON内的mars3d_data路径
-  jsonData = JSON.parse(JSON.stringify(jsonData).replaceAll("{mars3d_data}", `//data.mars3d.cn`))
+  const jsonData = event.data
   const arrNewGroup = []
   plotDataJSON = {}
   for (let i = 0; i < jsonData.length; i++) {
@@ -99,6 +97,9 @@ mapWork.eventTarget.on("loadModelList", function (event: any) {
   }
   // 下拉框数据
   selectOptions.value = arrNewGroup
+  if (!plotDataJSON[value1.value]) {
+    value1.value = arrNewGroup[0]?.value ?? ""
+  }
   handleChange()
 })
 // 下拉框改变

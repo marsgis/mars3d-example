@@ -22,7 +22,7 @@ export function onMounted(mapInstance) {
   // 添加参考三维模型
   // const tiles3dLayer = new mars3d.layer.TilesetLayer({
   //   name: "合肥国家大学科技园",
-  //   url: "https://data.mars3d.cn/3dtiles/qx-hfdxy/tileset.json",
+  //   url: "https://server.mars3d.cn/mars3d-server/tileset/qx-teh/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
   //   position: { alt: 43.7 },
   //   maximumScreenSpaceError: 1
   // })

@@ -1,5 +1,19 @@
 import * as mars3d from "mars3d"
 
+const JINGDIAN_URL = "https://server.mars3d.cn/mars3d-server/graphic/china/jingdian/data.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd"
+
+async function getJingdianGeojson() {
+  const res = await mars3d.Util.fetchJson({ url: JINGDIAN_URL })
+  return {
+    type: "FeatureCollection",
+    features: res.data.map((item) => ({
+      type: "Feature",
+      geometry: { type: "Point", coordinates: item.position },
+      properties: { ...item.attr, text: item.attr["景区名称"] }
+    }))
+  }
+}
+
 export let map // mars3d.Map三维地图对象
 export let graphicLayer // 矢量图层对象
 
@@ -29,11 +43,11 @@ async function addDemoLayer1() {
   })
   map.addLayer(graphicLayer)
 
-  const res = await mars3d.Util.fetchJson({ url: "https://data.mars3d.cn/file/apidemo/mudi.json" })
+  const res = await mars3d.Util.fetchJson({ url: JINGDIAN_URL })
   for (let i = 0; i < res.data.length; i++) {
     const item = res.data[i]
     const label = new mars3d.graphic.BillboardPrimitive({
-      position: [item.lng, item.lat, item.z],
+      position: item.position,
       style: {
         image: "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-blue.png",
         horizontalOrigin: Cesium.HorizontalOrigin.CENTER,
@@ -52,7 +66,7 @@ async function addDemoLayer1() {
           distanceDisplayCondition: new Cesium.DistanceDisplayCondition(0.0, 80000)
         }
       },
-      attr: item
+      attr: { ...item.attr, text: item.attr["景区名称"] }
     })
     graphicLayer.addGraphic(label)
   }
@@ -60,16 +74,13 @@ async function addDemoLayer1() {
   bindLayerEvent(graphicLayer)
 }
 
-function addDemoLayer2() {
+async function addDemoLayer2() {
   const singleDigitPins = {}
+  const geojson = await getJingdianGeojson()
 
   // 创建矢量数据图层（业务数据图层）
   graphicLayer = new mars3d.layer.BusineDataLayer({
-    url: "https://data.mars3d.cn/file/apidemo/mudi.json",
-    dataColumn: "data", // 数据接口中对应列表所在的取值字段名
-    lngColumn: "lng",
-    latColumn: "lat",
-    altColumn: "z",
+    data: geojson,
     // 点的聚合配置
     cluster: {
       enabled: true,

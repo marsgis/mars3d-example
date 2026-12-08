@@ -74,7 +74,7 @@ export function addTileLayer() {
 
   // 方式2：在创建地球后调用addLayer添加图层(直接new对应type类型的图层类)
   tileLayer = new mars3d.layer.ArcGisLayer({
-    url: "//server.mars3d.cn/arcgis/rest/services/crs/ssjzw4490/MapServer", // 大地2000地理坐标系
+    url: "https://server.mars3d.cn/mars3d-server/arcgis/china/dizhi/MapServer?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd", // 大地2000地理坐标系
     highlight: {
       clampToGround: true,
       fill: true,

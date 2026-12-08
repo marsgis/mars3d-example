@@ -63,7 +63,7 @@ let tileLayer
 
 // 改wms请求的大小写
 // Cesium.Resource.ReplaceUrl = function (url) {
-//   if (this._url.startsWith("//server.mars3d.cn/geoserver/mars/wms")) {
+//   if (this._url.startsWith("https://server.mars3d.cn/mars3d-server/wms/hefei/")) {
 //     return url.replaceAll("bbox", "BBOX")
 //   } else {
 //     return url

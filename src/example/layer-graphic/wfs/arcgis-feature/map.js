@@ -15,7 +15,7 @@ export const mapOptions = {
     {
       name: "兴趣点",
       type: "arcgis_wfs",
-      url: "//server.mars3d.cn/arcgis/rest/services/mars/hefei/MapServer/1",
+      url: "https://server.mars3d.cn/mars3d-server/arcgis/hefei/xiangmu/MapServer/0?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       where: " 1=1 ",
       minimumLevel: 16,
       symbol: {
@@ -128,7 +128,7 @@ function addArcGisWFSLayer2() {
   // 一次性加载的wfs图层
   const wfsLayer = new mars3d.layer.ArcGisWfsSingleLayer({
     name: "合肥边界线",
-    url: "//server.mars3d.cn/arcgis/rest/services/mars/hefei/MapServer/41",
+    url: "https://server.mars3d.cn/mars3d-server/arcgis/hefei/jianzhuwu/MapServer/0?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     symbol: {
       type: "polyline",
       styleOptions: {

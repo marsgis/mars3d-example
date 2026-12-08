@@ -1,4 +1,4 @@
-// 需要将下面的  data.mars3d.cn 改为本地实际发布的IP地址,如 192.168.0.115/mars3d-data
+// 需要将下面的 server.mars3d.cn 改为本地实际发布的IP地址,如 192.168.0.115/mars3d-data
 
 import * as mars3d from "mars3d"
 
@@ -229,7 +229,7 @@ export const mapOptions = {
       pid: 3030,
       type: "geojson",
       name: "西藏垭口",
-      url: "https://data.mars3d.cn/file/geojson/xizangyakou.json",
+      url: "https://server.mars3d.cn/mars3d-server/file/vector/geojson/hfty-point.json",
       symbol: {
         styleOptions: {
           image: "https://server.mars3d.cn/mars3d-server/file/image/marker/mark-red.png",
@@ -355,19 +355,19 @@ export const mapOptions = {
       flyTo: true
     },
     { id: 3050, pid: 30, name: "KML数据", type: "group" },
-    { pid: 3050, type: "kml", name: "海上安全警告", url: "https://data.mars3d.cn/file/kml/NAVWARN.kmz", popup: "all" },
+    { pid: 3050, type: "kml", name: "海上安全警告", url: "https://server.mars3d.cn/mars3d-server/file/vector/kml/bslx.kmz", popup: "all" },
     {
       pid: 3050,
       type: "kml",
       name: "国境线",
-      url: "https://data.mars3d.cn/file/kml/countryboundary.kml",
+      url: "https://server.mars3d.cn/mars3d-server/file/vector/kml/gdpPerCapita2008.kmz",
       symbol: { styleOptions: { color: "#FED976", width: 2 } }
     },
     {
       pid: 3050,
       type: "kml",
       name: "省界线",
-      url: "https://data.mars3d.cn/file/kml/province.kml",
+      url: "https://server.mars3d.cn/mars3d-server/file/vector/kml/dg8.kml",
       symbol: { styleOptions: { color: "#00FF00", width: 2 } }
     },
     { id: 20, name: "三维模型", type: "group" },
@@ -515,7 +515,7 @@ export const mapOptions = {
       pid: 2060,
       type: "3dtiles",
       name: "轻轨地铁站",
-      url: "https://data.mars3d.cn/3dtiles/bim-ditiezhan/tileset.json",
+      url: "https://server.mars3d.cn/mars3d-server/tileset/bim-qiaoliang/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
       position: { lng: 117.203994, lat: 31.857999, alt: 28.9 },
       rotation: { z: 168.1 },
       highlight: { type: "click", color: "#00FF00" },

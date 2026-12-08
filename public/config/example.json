@@ -4168,28 +4168,6 @@
             ]
           },
           {
-            "name": "动态点",
-            "thumbnail": "layero-mapv-point-simple-animation.gif",
-            "main": "layer-other/mapv/point-simple-animation",
-            "api": "MapVLayer.html",
-            "developerShow": false,
-            "libs": [
-              "mars3d",
-              "mars3d-mapv"
-            ]
-          },
-          {
-            "name": "多层点(全国抖音用户态势)",
-            "thumbnail": "layero-mapv-point-simple-multi.gif",
-            "main": "layer-other/mapv/point-simple-multi",
-            "api": "MapVLayer.html",
-            "developerShow": false,
-            "libs": [
-              "mars3d",
-              "mars3d-mapv"
-            ]
-          },
-          {
             "name": "简单线",
             "thumbnail": "layero-mapv-polyline-simple.jpg",
             "main": "layer-other/mapv/polyline-simple",
@@ -4204,17 +4182,6 @@
             "name": "强度线",
             "thumbnail": "layero-mapv-polyline-intensity.jpg",
             "main": "layer-other/mapv/polyline-intensity",
-            "api": "MapVLayer.html",
-            "developerShow": false,
-            "libs": [
-              "mars3d",
-              "mars3d-mapv"
-            ]
-          },
-          {
-            "name": "动态线",
-            "thumbnail": "layero-mapv-polyline-intensity-animation.gif",
-            "main": "layer-other/mapv/polyline-intensity-animation",
             "api": "MapVLayer.html",
             "developerShow": false,
             "libs": [

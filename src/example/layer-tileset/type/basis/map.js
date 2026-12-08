@@ -494,7 +494,7 @@ export function showBimDitiezhanDemo() {
 
   tiles3dLayer = new mars3d.layer.TilesetLayer({
     name: "轻轨地铁站",
-    url: "https://data.mars3d.cn/3dtiles/bim-ditiezhan/tileset.json",
+    url: "https://server.mars3d.cn/mars3d-server/tileset/bim-qiaoliang/tileset.json?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     maximumScreenSpaceError: 16,
     position: { lng: 117.203994, lat: 31.857999, alt: 28.9 },
     rotation: { z: 168.1 },

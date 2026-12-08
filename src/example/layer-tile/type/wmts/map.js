@@ -72,17 +72,15 @@ export function addTileLayer() {
 
   // 方式2：在创建地球后调用addLayer添加图层(直接new对应type类型的图层类)
   tileLayer = new mars3d.layer.WmtsLayer({
-    url: "//server.mars3d.cn/geoserver/gwc/service/wmts",
-    layer: "mars:hfgh",
+    url: "https://server.mars3d.cn/mars3d-server/wmts/hefei/img?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
+    layer: "img",
     format: "image/png",
-    tileMatrixSetID: "EPSG:4326",
-    crs: "EPSG:4326",
     alpha: 0.8,
     minimumLevel: 1,
     maximumLevel: 14,
     minimumTerrainLevel: 1,
     maximumTerrainLevel: 14,
-    pickFeaturesUrl: "//server.mars3d.cn/geoserver/mars/wms",
+    pickFeaturesUrl: "https://server.mars3d.cn/mars3d-server/wms/hefei/img?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     popup: "all",
     highlight: {
       type: "wallP",

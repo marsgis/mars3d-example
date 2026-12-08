@@ -14,8 +14,8 @@ export const mapOptions = {
     {
       name: "合肥教育点",
       type: "wfs",
-      url: "//server.mars3d.cn/geoserver/mars/wfs",
-      layer: "mars:hfjy",
+      url: "https://server.mars3d.cn/mars3d-server/wfs/hefei/xiangmu?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
+      layer: "xiangmu",
       parameters: {
         // 支持所有wfs的参数
         maxFeatures: 500

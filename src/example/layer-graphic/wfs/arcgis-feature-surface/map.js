@@ -17,7 +17,7 @@ export function onMounted(mapInstance) {
 
   const graphicLayer = new mars3d.layer.ArcGisWfsLayer({
     name: "兴趣点",
-    url: "//server.mars3d.cn/arcgis/rest/services/mars/hefei/MapServer/1",
+    url: "https://server.mars3d.cn/mars3d-server/arcgis/hefei/xiangmu/MapServer/0?key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd",
     where: " NAME like '%大学%' ",
     minimumLevel: 15,
     symbol: {
