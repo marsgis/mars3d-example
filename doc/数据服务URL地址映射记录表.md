@@ -241,4 +241,4 @@ PBF：      https://server.mars3d.cn/mars3d-server/mvt/hefei/?key=mk_zYKA6rEBEgS
 
 ## 附件
 
-当前 功能示例 源码中的[config.json](..\public\config\config.json) 或 各对应示例的 map.js中，均已经替换，可以直接参考。
+当前 功能示例 源码中的[config.json](../public/config/config.json) 或 各对应示例的 map.js中，均已经替换，可以直接参考。
