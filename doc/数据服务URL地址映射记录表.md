@@ -11,6 +11,8 @@
 
 本通知适用于在项目中使用 Mars3D 公开演示数据（`data.mars3d.cn`）的开发者；只使用自建数据服务的项目不受影响。
 
+> 说明：本文档及示例工程只提供这一个演示 token，无需申请，可直接用于学习与演示；正式项目如需要数据服务，建议自行离线部署一套自己的服务，或使用 Mars3D Server 管理自己的数据。
+
 ---
 
 ## 一、需要迁移的地址
@@ -108,7 +110,8 @@ const url = `${server_origin}/mars3d-server/file/vector/geojson/areas/340000_ful
 - 需要 key：3DTiles、模型、地形、地质瓦片、WMS / WFS / WMTS / PBF / ArcGIS 服务；
 - 不需要 key：图片、视频、GeoJSON、CZML、SHP 等静态文件；
 - 地址已有其他查询参数时用 `&key=`，避免重复 `?`；
-- 示例工程内置了演示 token；正式项目请使用自己的 token，建议放在 `templateValues` 中统一配置，不要散落在业务代码里。
+- 本文档和示例工程只提供这一个演示 token，无需申请；建议放在 `templateValues` 中统一配置，不要散落在业务代码里；
+- 正式项目如需要自己的数据，建议自行离线部署一套数据服务，或使用 [Mars3D Server](http://mars3d.cn/product-server.html) 管理自己的数据。
 
 ## 五、模型地址：不能只换域名
 
@@ -160,8 +163,8 @@ const url = `${server_origin}/mars3d-server/file/vector/geojson/areas/340000_ful
 **Q4：旧数据在新服务里找不到怎么办？**
 部分历史数据（如部分 KML、个别业务 JSON）没有迁移到新服务，示例中已相应调整。如果你的项目依赖这些数据，请联系我们确认，不要继续引用旧域名。
 
-**Q5：token 从哪里获取？**
-示例工程内置了演示 token : `mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd`，可直接用于学习和演示。
+**Q5：token 需要申请吗？从哪里获取？**
+不需要申请。本文档和示例工程只提供这一个演示 token：`mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd`，可直接用于学习和演示。正式项目如需要自己的数据，建议自行离线部署一套数据服务，或使用 [Mars3D Server](http://mars3d.cn/product-server.html) 管理自己的数据。
 
 **Q6：配置里用的是 `{mars3d_data}`，直接把基址换成新域名可以吗？**
 不可以。旧占位符后面的路径也要按第三节逐条改写（如 `file/geojson/`、`gltf/`、`img/` 的目录都变了）。新配置建议改用 `{server_origin}`。
@@ -224,7 +227,7 @@ const url = `${server_origin}/mars3d-server/file/vector/geojson/areas/340000_ful
 
 ## 附录 B：新服务数据清单接口
 
-不确定新服务里有哪些数据、叫什么名字时，可直接请求以下清单（ `mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd` 是当前可用的实际 token）：
+不确定新服务里有哪些数据、叫什么名字时，可直接请求以下清单（`mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd` 即本文提供的演示 token，无需申请）：
 
 ```text
 三维瓦片： https://server.mars3d.cn/mars3d-server/tileset/?f=list&key=mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd
