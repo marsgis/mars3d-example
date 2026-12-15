@@ -11,7 +11,7 @@
 
 本通知适用于在项目中使用 Mars3D 公开演示数据（`data.mars3d.cn`）的开发者；只使用自建数据服务的项目不受影响。
 
-> 说明：本文档及示例工程只提供这一个演示 token，无需申请，可直接用于学习与演示；正式项目如需要数据服务，建议自行离线部署一套自己的服务，或使用 Mars3D Server 管理自己的数据。
+> 说明：本文档及示例工程只提供这一个演示 token : `mk_zYKA6rEBEgSYmZLbo3GAce3BFvHujckd`，无需额外申请（也不支持申请），可直接用于学习与演示；正式项目如需要数据服务，建议自行离线部署一套自己的服务，或使用 [Mars3D Server](https://server.mars3d.cn/docs/deploy/) 离线或内部管理自己的数据。
 
 ---
 
@@ -177,29 +177,13 @@ const url = `${server_origin}/mars3d-server/file/vector/geojson/areas/340000_ful
 
 | 旧路径（`gltf/` 后） | 新路径（`model/` 后） |
 | --- | --- |
-| `mars/feiji.glb` | `aircraft/airplane.glb` |
 | `mars/wrj.glb` | `aircraft/drone.glb`（无人机；个别示例改用 `vehicle/car.glb`） |
-| `sample/PointCloudWave/PointCloudWave.glb` | `aircraft/drone.glb`（点云飞机示例） |
-| `mars/zhanji.glb` | `aircraft/fighter.glb` |
-| `sample/launchvehicle/launchvehicle.glb` | `aircraft/launchvehicle.glb` |
 | `mars/qiche.gltf` | `vehicle/car.glb`（小汽车；部分飞机示例改用 `aircraft/ma700.glb`） |
-| `sample/GroundVehicle/GroundVehicle.glb` | `aircraft/ma700.glb` |
+| `mars/feiji.glb` | `aircraft/airplane.glb` |
 | `mars/MQ-9-Predator.glb` | `aircraft/mq9drone.glb` |
 | `mars/dajiang/dajiang.gltf` | `aircraft/multirotordrone.glb` |
 | `mars/weixin.gltf` | `aircraft/satellite.glb` |
 | `mars/leida.glb` | `aircraft/satelliteradarstation.glb` |
-| `mars/dikuai/c1.gltf` | `building/cityblockc1.glb` |
-| `mars/dikuai/c2.gltf` | `building/cityblockc2.glb` |
-| `mars/dikuai/c3.gltf` | `building/cityblockc3.glb` |
-| `mars/dikuai/d1.gltf` | `building/cityblockd1.glb` |
-| `imap/171112f22bf34b09a80dfe36b7a2c3ce/gltf/gltf2.gltf` | `building/commercialbuilding39.glb` |
-| `mars/floor/floor.glb` | `building/floorplan.glb` |
-| `mars/floor/top.glb` | `building/floortop.glb` |
-| `mars/shanghai/jinmaodasha/scene.gltf` | `building/jinmaotower.glb` |
-| `mars/shanghai/dongfangmingzhu/scene.gltf` | `building/orientalpearl.glb` |
-| `mars/shanghai/pudong/scene.gltf` | `building/shanghaipudong.glb` |
-| `mars/shanghai/shanghaizhongxin/scene.gltf` | `building/shanghaitower.glb` |
-| `mars/shanghai/huanqiujingrong/scene.gltf` | `building/worldfinancialcenter.glb` |
 | `mars/car/tufangche.glb` | `vehicle/earthmover.glb` |
 | `mars/car/wajueji.glb` | `vehicle/excavator.glb` |
 | `mars/firedrill/xiaofangche.gltf` | `vehicle/firetruck.glb` |
@@ -207,21 +191,10 @@ const url = `${server_origin}/mars3d-server/file/vector/geojson/areas/340000_ful
 | `mars/jingche/jingche.gltf` | `vehicle/policecar.glb` |
 | `mars/railway/bridge.glb` | `railway/bridgepier.glb` |
 | `mars/railway/jiazi.glb` | `railway/catenarymast.glb` |
-| `mars/train/body.glb` | `railway/highspeedcarriage.glb` |
-| `mars/train/heada.glb` | `railway/highspeedlocomotive.glb` |
-| `mars/railway/railway.glb` | `railway/railwayembankment.glb` |
-| `mars/taiyang/taiyang.gltf` | `energy/solarpanel.glb` |
-| `mars/tower/tower-500kV.glb` | `energy/transmissiontower500kv.glb` |
-| `mars/tower/tower-jyz.glb` | `energy/transmissiontowerjyz.glb` |
 | `mars/fengche.gltf` | `energy/windturbine.glb` |
 | `mars/man/walk.gltf` | `people/pedestrian.glb` |
 | `mars/man/running.glb` | `people/runningperson.glb` |
-| `imap/a64cb3926a024fd8bc2638da6f7ebe32/gltf/gltf2.gltf` | `ship/militaryequipment8.glb` |
-| `mars/zhamen.glb` | `ship/sluicegate.glb` |
-| `mars/sign.gltf` | `city/signboard.glb` |
-| `mars/zhui.glb` | `misc/cone.glb` |
-| `imap/de07d417d587494291daccb7670609fb/gltf/gltf2.gltf` | `plant/tree5.glb` |
-| `mars/sphere.gltf` | `example/sphere.glb` |
+| `sample/launchvehicle/launchvehicle.glb` | `aircraft/launchvehicle.glb` |
 
 > 表中未列出的模型，请用 `model/?f=tree` 接口按名称查找；找不到时请联系我们，不要猜测路径。
 
