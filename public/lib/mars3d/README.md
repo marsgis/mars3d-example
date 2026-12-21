@@ -83,29 +83,29 @@ Mars3D 是基于 [Cesium](https://cesium.com/cesiumjs/) 优化提升的三维地
 
 **Vue 基础项目** ｜ [在线体验](http://mars3d.cn/project/vue/)
 
-<img src="https://cdn.marsgis.cn/mars3d-product/template/mars3d-vue-project/1.jpg" width="420" alt="Vue 基础项目" />
+<img src="https://mars3d.cn/img/product/template/mars3d-vue-project/1.jpg" width="420" alt="Vue 基础项目" />
 
 **原生 JS 基础项目** ｜ [在线体验](http://mars3d.cn/project/es5/)
 
-<img src="https://cdn.marsgis.cn/mars3d-product/template/mars3d-es5-project/1.jpg" width="420" alt="原生 JS 基础项目" />
+<img src="https://mars3d.cn/img/product/template/mars3d-es5-project/1.jpg" width="420" alt="原生 JS 基础项目" />
 
 **React 基础项目** ｜ [在线体验](http://mars3d.cn/project/react/)
 
-<img src="https://cdn.marsgis.cn/mars3d-product/template/mars3d-react-project/1.jpg" width="420" alt="React 基础项目" />
+<img src="https://mars3d.cn/img/product/template/mars3d-react-project/1.jpg" width="420" alt="React 基础项目" />
 
 **APP 项目** ｜ [在线体验](http://mars3d.cn/project/app/)
 
-<img src="https://cdn.marsgis.cn/mars3d-product/template/mars3d-vue-app/1.jpg" width="420" alt="APP 项目" />
+<img src="https://mars3d.cn/img/product/template/mars3d-vue-app/1.jpg" width="420" alt="APP 项目" />
 
 ### 行业项目
 
 **工厂园区项目** ｜ [在线体验](http://mars3d.cn/project/vue-gcyq/)
 
-<img src="https://cdn.marsgis.cn/mars3d-product/template/mars3d-vue-gcyq/1.jpg" width="420" alt="工厂园区项目" />
+<img src="https://mars3d.cn/img/product/template/mars3d-vue-gcyq/1.jpg" width="420" alt="工厂园区项目" />
 
 **美丽乡村项目** ｜ [在线体验](http://mars3d.cn/project/vue-mlxc/)
 
-<img src="https://cdn.marsgis.cn/mars3d-product/template/mars3d-vue-mlxc/1.jpg" width="420" alt="美丽乡村项目" />
+<img src="https://mars3d.cn/img/product/template/mars3d-vue-mlxc/1.jpg" width="420" alt="美丽乡村项目" />
 
 ## 在线工具
 
